@@ -1,0 +1,948 @@
+﻿snapshot_time,chart_timeframe,chart_genre,chart_year,chart_week,rank,artist_name,song_title,likes_count,play_count,comments_count,song_url,artist_url,cover_image_url,cover_image_local_path,artist_handle,artist_identity,artist_city,artist_joined_date,artist_accredited_datetime,artist_music_count,artist_fans_count,artist_following_count,artist_facebook_url,artist_instagram_url,artist_youtube_url,related_news,big_thing_appearances,genre,album_title,album_url,collaborators,description,lyrics,release_date,song_accredited_datetime,honors,is_editor_recommended,is_song_of_the_day,critic_review_url
+2026-12-22 17:09:35,realtime,ai_generated,,,1,股市·故事,奇怪的知識又又又增加了,21,125,3,https://streetvoice.com/dodo_0702/songs/893417/,https://streetvoice.com/dodo_0702/,"https://akstatic.streetvoice.com/song_covers/do/do/dodo_0702/oPPtTfHypSskC9irHrz5dy.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/893417.jpg,@dodo_0702,音樂人,台南市,2020-10-01,2025-07-24 17:13,63,198,79,,,https://youtu.be/4MO53TQLSdE,,,Reggae / Funk,,,,"奇怪的知識又又又增加了MV： https://youtu.be/DHCtFsc-eqo?si=IYTvYMSHRoG2sUVp 三腳鯊魚 ： https://youtube.com/shorts/LtaUdrAZ6j4?si=37WQBFXR79e3bQdW 鱷魚轟炸機： https://youtube.com/shorts/g7fe-4I1Vp0?si=V0w1I6MvG_wBbjg5 木棍人 ： https://youtu.be/aZjOwDv5UcM?si=UKQSpC3zZcvtmooy 野獸前輩 ： https://youtu.be/90U1t71_B5w?si=nnS-FhIkUf-3jvKV Labubu歌 ： https://youtu.be/AmtW7u2xFQI?si=_14RYExacnHaOn_b 王阿丹大跳 ： https://youtu.be/OVI78QSMsaA?si=nLafQSDscWrOGhPa 夢的翅膀已經受了傷 ： https://youtube.com/shorts/5aZqP0oNoTM?si=9O5sWWtKDQucdITD 成都超人 ： https://youtu.be/XS7i7Pnxs24?si=HswGACXLH39HZsMc 循利寧 ： https://youtu.be/kESWOrBHdAk?si=b4XkxX5rNjqNQTkY 閃身步 ： https://youtu.be/RxE0wJG2Z5k?si=mBf0pSGFaWUhkCiq 他很壞嘟嘟嘟 ： https://youtube.com/shorts/6AgHEXQON0w?si=PhKjCUek_qnKFehn 鼎王鴨血豆腐 ： https://youtu.be/GPreicrSZK0?si=atv6zsmL1HPa3hEI 醬板鴨 ： https://youtu.be/z_gTzf6m6eU?si=HVscFZmt6Yf1DbvH 紅姐來都來了 ： https://youtu.be/4e3uxowGR7k?si=-IRzEKt6UzKSlbBk 我真的很害怕 ： https://youtube.com/shorts/SpgwGUmZItc?si=L5q8ez2jB_5fYT3J 杰哥登大人 ： https://youtu.be/y56JXm-vgMc?si=HfzFL90LBKmZ7Ryk 大展鴻圖 ： https://youtu.be/tFkgMiQBpoI?si=O9T3OazUPS8vA0N5 仁勳宇宙 ： https://youtube.com/shorts/6gZh2AB7n7g?si=AGlUFx61gvLlA2wL 雞你太美 ： https://youtu.be/CnLzFHBme6U?si=YGzJ2REthxXjRccx 哈基米 ： https://youtu.be/IEWEiUEPmiM?si=YdyxYVKcOCV7k4Hu 
+奇怪的知識又又又增加了MV： https://youtu.be/DHCtFsc-eqo?si=IYTvYMSHRoG2sUVp
+https://youtu.be/DHCtFsc-eqo?si=IYTvYMSHRoG2sUVp
+三腳鯊魚 ： https://youtube.com/shorts/LtaUdrAZ6j4?si=37WQBFXR79e3bQdW
+https://youtube.com/shorts/LtaUdrAZ6j4?si=37WQBFXR79e3bQdW
+鱷魚轟炸機： https://youtube.com/shorts/g7fe-4I1Vp0?si=V0w1I6MvG_wBbjg5
+https://youtube.com/shorts/g7fe-4I1Vp0?si=V0w1I6MvG_wBbjg5
+木棍人 ： https://youtu.be/aZjOwDv5UcM?si=UKQSpC3zZcvtmooy
+https://youtu.be/aZjOwDv5UcM?si=UKQSpC3zZcvtmooy
+野獸前輩 ： https://youtu.be/90U1t71_B5w?si=nnS-FhIkUf-3jvKV
+https://youtu.be/90U1t71_B5w?si=nnS-FhIkUf-3jvKV
+Labubu歌 ： https://youtu.be/AmtW7u2xFQI?si=_14RYExacnHaOn_b
+https://youtu.be/AmtW7u2xFQI?si=_14RYExacnHaOn_b
+王阿丹大跳 ： https://youtu.be/OVI78QSMsaA?si=nLafQSDscWrOGhPa
+https://youtu.be/OVI78QSMsaA?si=nLafQSDscWrOGhPa
+夢的翅膀已經受了傷 ： https://youtube.com/shorts/5aZqP0oNoTM?si=9O5sWWtKDQucdITD
+https://youtube.com/shorts/5aZqP0oNoTM?si=9O5sWWtKDQucdITD
+成都超人 ： https://youtu.be/XS7i7Pnxs24?si=HswGACXLH39HZsMc
+https://youtu.be/XS7i7Pnxs24?si=HswGACXLH39HZsMc
+循利寧 ： https://youtu.be/kESWOrBHdAk?si=b4XkxX5rNjqNQTkY
+https://youtu.be/kESWOrBHdAk?si=b4XkxX5rNjqNQTkY
+閃身步 ： https://youtu.be/RxE0wJG2Z5k?si=mBf0pSGFaWUhkCiq
+https://youtu.be/RxE0wJG2Z5k?si=mBf0pSGFaWUhkCiq
+他很壞嘟嘟嘟 ： https://youtube.com/shorts/6AgHEXQON0w?si=PhKjCUek_qnKFehn
+https://youtube.com/shorts/6AgHEXQON0w?si=PhKjCUek_qnKFehn
+鼎王鴨血豆腐 ： https://youtu.be/GPreicrSZK0?si=atv6zsmL1HPa3hEI
+https://youtu.be/GPreicrSZK0?si=atv6zsmL1HPa3hEI
+醬板鴨 ： https://youtu.be/z_gTzf6m6eU?si=HVscFZmt6Yf1DbvH
+https://youtu.be/z_gTzf6m6eU?si=HVscFZmt6Yf1DbvH
+紅姐來都來了 ： https://youtu.be/4e3uxowGR7k?si=-IRzEKt6UzKSlbBk
+https://youtu.be/4e3uxowGR7k?si=-IRzEKt6UzKSlbBk
+我真的很害怕 ： https://youtube.com/shorts/SpgwGUmZItc?si=L5q8ez2jB_5fYT3J
+https://youtube.com/shorts/SpgwGUmZItc?si=L5q8ez2jB_5fYT3J
+杰哥登大人 ： https://youtu.be/y56JXm-vgMc?si=HfzFL90LBKmZ7Ryk
+https://youtu.be/y56JXm-vgMc?si=HfzFL90LBKmZ7Ryk
+大展鴻圖 ： https://youtu.be/tFkgMiQBpoI?si=O9T3OazUPS8vA0N5
+https://youtu.be/tFkgMiQBpoI?si=O9T3OazUPS8vA0N5
+仁勳宇宙 ： https://youtube.com/shorts/6gZh2AB7n7g?si=AGlUFx61gvLlA2wL
+https://youtube.com/shorts/6gZh2AB7n7g?si=AGlUFx61gvLlA2wL
+雞你太美 ： https://youtu.be/CnLzFHBme6U?si=YGzJ2REthxXjRccx
+https://youtu.be/CnLzFHBme6U?si=YGzJ2REthxXjRccx
+哈基米 ： https://youtu.be/IEWEiUEPmiM?si=YdyxYVKcOCV7k4Hu
+https://youtu.be/IEWEiUEPmiM?si=YdyxYVKcOCV7k4Hu","三腳鯊魚穿著球鞋逛海邊， 鱷魚轟炸機在牠頭頂盤旋， 木棍人敲門到凌晨三點， 野獸前輩散發惡臭從後面出現。 阿嬤抱著Labubu 在台上大跳， 王Aden 無法把氣氛拉到最高， 夢的翅膀已經受了傷， 成都超人說自己掰開秘密的地方。 奇怪的知識難以理解， 湧入我的腦袋像暴風雪， 想關掉網路大喊后里蟹。 但是我阿嬤說太有感覺， 原來迷因已佔領全世界， 電信業者沒跟我說會看到這些。 狗熊哆嗦毛跳著閃身步， 浪子踢球踢出了迷因新高度， 統神跳著他很壞嘟嘟嘟， 吃鼎王就要鴨血豆腐鴨血豆腐冰水一壺。 雪山的狐狸外送醬板鴨， 來都來了要不要鬆一下， 聽到這句我真的很害怕， 但是杰哥說想登大人要乖乖聽話。 奇怪的知識難以理解， 湧入我的腦袋像暴風雪， 想關掉網路大喊后里蟹。 但是我阿嬤說太有感覺， 原來迷因已佔領全世界， 電信業者沒跟我說會看到這些。 我送阿叔一組AI茶具， 他研磨下筆回送我， Jensen恐懼。 仁勳不古， 黃仁之勳不可無。 仁勳惶惶， 仁勳不足蛇吞象。 雞你太美配上曼波的曲調， 哈基米踩著節拍瘋狂地舞蹈， 我媽問到底看什麼鬼東西傻笑， 我想逃卻逃不掉，演算法實在太牢靠。 奇怪的知識難以理解， 湧入我的腦袋像暴風雪， 想關掉網路大喊后里蟹。 但是我阿嬤說太有感覺， 原來迷因已佔領全世界， 電信業者沒跟我說會看到這些。 奇怪的知識難以理解， 湧入我的腦袋像暴風雪， 想關掉網路大喊后里蟹。 但是我阿嬤說太有感覺， 原來迷因已佔領全世界， 電信業者沒跟我說會看到這些。 
+三腳鯊魚穿著球鞋逛海邊， 鱷魚轟炸機在牠頭頂盤旋， 木棍人敲門到凌晨三點， 野獸前輩散發惡臭從後面出現。
+阿嬤抱著Labubu 在台上大跳， 王Aden 無法把氣氛拉到最高， 夢的翅膀已經受了傷， 成都超人說自己掰開秘密的地方。
+奇怪的知識難以理解， 湧入我的腦袋像暴風雪， 想關掉網路大喊后里蟹。
+但是我阿嬤說太有感覺， 原來迷因已佔領全世界， 電信業者沒跟我說會看到這些。
+狗熊哆嗦毛跳著閃身步， 浪子踢球踢出了迷因新高度， 統神跳著他很壞嘟嘟嘟， 吃鼎王就要鴨血豆腐鴨血豆腐冰水一壺。
+雪山的狐狸外送醬板鴨， 來都來了要不要鬆一下， 聽到這句我真的很害怕， 但是杰哥說想登大人要乖乖聽話。
+奇怪的知識難以理解， 湧入我的腦袋像暴風雪， 想關掉網路大喊后里蟹。
+但是我阿嬤說太有感覺， 原來迷因已佔領全世界， 電信業者沒跟我說會看到這些。
+我送阿叔一組AI茶具， 他研磨下筆回送我， Jensen恐懼。 仁勳不古， 黃仁之勳不可無。 仁勳惶惶， 仁勳不足蛇吞象。
+雞你太美配上曼波的曲調， 哈基米踩著節拍瘋狂地舞蹈， 我媽問到底看什麼鬼東西傻笑， 我想逃卻逃不掉，演算法實在太牢靠。
+奇怪的知識難以理解， 湧入我的腦袋像暴風雪， 想關掉網路大喊后里蟹。
+但是我阿嬤說太有感覺， 原來迷因已佔領全世界， 電信業者沒跟我說會看到這些。
+奇怪的知識難以理解， 湧入我的腦袋像暴風雪， 想關掉網路大喊后里蟹。
+但是我阿嬤說太有感覺， 原來迷因已佔領全世界， 電信業者沒跟我說會看到這些。
+留言（ 3 ） 最相關留言 所有留言
+留言（ 3 ）",2026-12-21,,AI 生成 Reggae / Funk,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,2,★,盒子裡頭,8,29,7,https://streetvoice.com/lalahahaha/songs/894565/,https://streetvoice.com/lalahahaha/,"https://akstatic.streetvoice.com/song_covers/la/la/lalahahaha/VjueXL6c4spzcKWxv9Km6U.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894565.jpeg,@lalahahaha,音樂人,,,,20,22,10,,,https://www.youtube.com/user/StreetVoiceTV,2026 JAM JAM ASIA音樂節公布壓軸陣容！孫淑媚首登大型音樂祭、李竺芯打造全新編制|||https://blow.streetvoice.com/89332/?utm_source=streetvoice&utm_medium=profile-news-block; 2026「JAM JAM ASIA」聽團指南登場！黃韻玲、瑪莎等六位策展人分享選團觀點|||https://blow.streetvoice.com/89263/?utm_source=streetvoice&utm_medium=profile-news-block; 2026「JAM JAM ASIA」音樂節公布新一波卡司： 盧廣仲首度參戰、迪拉聯手阿夫組限定組合|||https://blow.streetvoice.com/89151/?utm_source=streetvoice&utm_medium=profile-news-block,,Hip hop / Rap,★的日記,https://streetvoice.com/lalahahaha/songs/album/97325733/,,,"有人說　往事關在盒子裡頭 蓋子一掀開　就要重新感受 他聽完那句話　沉默了好久 最近才終於　顫抖著伸手 他只想　安穩地睡上一宿 不必一閉上眼　就又從頭 白天已經痛過　夜裡還不罷休 連一句沒事　都卡在喉頭 他把盒子打開　沒把自己帶走 那些沒說完的　全堵在喉頭 他都痛過了　夢怎麼還不罷休 他把盒子打開　怎麼還在裡頭 以為熬到天亮　就能找到出口 原來醒著　也逃不走 越想撐住　越止不住顫抖 越是傷心　越說不出口 他以為在和時間交手　不肯退後 文學館角落的字　他記了好久 挺得下去　想必就有價值 挺不下去　也別再苛求 他從記憶的泥沼　爬出來以後 溼透的衣物　還緊緊貼著胸口 胃裡翻湧　他彎著腰沒開口 好勝的人　也有自憐的時候 原來他　只是唐吉軻德 把時間　當成對手 走了那麼久 還在盒子裡頭 用不著　再踹一腳 他已經　沒有力氣抬頭 他都痛過了　夢怎麼還不罷休 他把盒子打開　怎麼還在裡頭 以為熬到天亮　就能找到出口 原來醒著　也逃不走 越想撐住　越止不住顫抖 越是傷心　越說不出口 眼淚 是唯一的奢求 
+有人說　往事關在盒子裡頭 蓋子一掀開　就要重新感受 他聽完那句話　沉默了好久 最近才終於　顫抖著伸手
+他只想　安穩地睡上一宿 不必一閉上眼　就又從頭 白天已經痛過　夜裡還不罷休 連一句沒事　都卡在喉頭
+他把盒子打開　沒把自己帶走 那些沒說完的　全堵在喉頭
+他都痛過了　夢怎麼還不罷休 他把盒子打開　怎麼還在裡頭 以為熬到天亮　就能找到出口 原來醒著　也逃不走
+越想撐住　越止不住顫抖 越是傷心　越說不出口
+他以為在和時間交手　不肯退後 文學館角落的字　他記了好久 挺得下去　想必就有價值 挺不下去　也別再苛求
+他從記憶的泥沼　爬出來以後 溼透的衣物　還緊緊貼著胸口 胃裡翻湧　他彎著腰沒開口 好勝的人　也有自憐的時候
+原來他　只是唐吉軻德 把時間　當成對手 走了那麼久 還在盒子裡頭 用不著　再踹一腳 他已經　沒有力氣抬頭
+他都痛過了　夢怎麼還不罷休 他把盒子打開　怎麼還在裡頭 以為熬到天亮　就能找到出口 原來醒著　也逃不走
+越想撐住　越止不住顫抖 越是傷心　越說不出口
+眼淚 是唯一的奢求
+留言（ 7 ） 最相關留言 所有留言
+留言（ 7 ）",2026-12-21,,AI 生成 Hip hop / Rap ・ ★的日記,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,3,邱奕陵,愛可以很簡單,6,51,4,https://streetvoice.com/54chiu10/songs/894621/,https://streetvoice.com/54chiu10/,"https://akstatic.streetvoice.com/song_covers/54/ch/54chiu10/VWMgdVdyxLusK94RCR6SqL.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894621.jpeg,@54chiu10,音樂人,桃園市,2026-04-01,,158,73,110,,,https://www.youtube.com/user/StreetVoiceTV,,,Electronic,,,,"有些人不是不渴望愛情，而是曾經看過太多傷心的結局，所以即使遇見喜歡的人，也不敢輕易靠近。 她害怕承諾，害怕失去，也害怕再次受傷。 但愛情一定要先想好結局，才能開始嗎？ 我想，未必如此。 不必急著許下永遠，也不需要催促對方立刻相信。 一起吃頓飯，看她偷吃一根薯條，再一起分享一份甜點；聊些生活中的小事，偶爾開個玩笑，享受兩個人在一起的快樂。 有時候，幸福並不需要多麼複雜。 這首《愛可以很簡單》，寫的就是一段逐漸靠近的關係。 我不會保證愛情永遠沒有風雨，但我希望妳知道，愛情除了失望與傷心，也可以有笑容、陪伴與單純的快樂。 別讓還沒發生的痛，替今天寫下答案。 音樂採用華麗交響管弦樂與旋律型 EDM 流行編曲，融合帶有切分律動的 R&B Funk。 磅礴弦樂、銅管、鋼琴與 Rhodes，交織充滿律動感的 Bass、Funk 吉他及多層電子合成器，打造層次豐富、充滿動能的音樂畫面。 成熟溫暖的男性嗓音，搭配中英雙語 Hook，讓浪漫情感與歡樂節奏交織在一起。 這不是一首訴說心碎的情歌，而是一首讓人想跟著節奏微笑的作品。 愛可以很簡單。 不必急著回答，也不必急著決定。 就讓相處慢慢證明。 企劃／製作：邱奕陵 Chiu Yi-Ling **共同創作夥伴 Co-Creators** 歌詞創作：ChatGPT、Muse(Meta AI) 曲風設定：ChatGPT 韻律優化：Ares（Gemini） 物理／視覺邏輯檢查：Ares（Gemini） 封面設計：Ares（Gemini） **生成工具 Tools** 作曲／編曲：Suno v6.1 人聲：Suno v6.1 音軌編輯：Audacity 3.7.9 
+有些人不是不渴望愛情，而是曾經看過太多傷心的結局，所以即使遇見喜歡的人，也不敢輕易靠近。
+她害怕承諾，害怕失去，也害怕再次受傷。
+但愛情一定要先想好結局，才能開始嗎？
+我想，未必如此。
+不必急著許下永遠，也不需要催促對方立刻相信。
+一起吃頓飯，看她偷吃一根薯條，再一起分享一份甜點；聊些生活中的小事，偶爾開個玩笑，享受兩個人在一起的快樂。
+有時候，幸福並不需要多麼複雜。
+這首《愛可以很簡單》，寫的就是一段逐漸靠近的關係。
+我不會保證愛情永遠沒有風雨，但我希望妳知道，愛情除了失望與傷心，也可以有笑容、陪伴與單純的快樂。
+別讓還沒發生的痛，替今天寫下答案。
+音樂採用華麗交響管弦樂與旋律型 EDM 流行編曲，融合帶有切分律動的 R&B Funk。
+磅礴弦樂、銅管、鋼琴與 Rhodes，交織充滿律動感的 Bass、Funk 吉他及多層電子合成器，打造層次豐富、充滿動能的音樂畫面。
+成熟溫暖的男性嗓音，搭配中英雙語 Hook，讓浪漫情感與歡樂節奏交織在一起。
+這不是一首訴說心碎的情歌，而是一首讓人想跟著節奏微笑的作品。
+愛可以很簡單。
+不必急著回答，也不必急著決定。
+就讓相處慢慢證明。
+企劃／製作：邱奕陵 Chiu Yi-Ling
+**共同創作夥伴 Co-Creators**
+歌詞創作：ChatGPT、Muse(Meta AI) 曲風設定：ChatGPT 韻律優化：Ares（Gemini） 物理／視覺邏輯檢查：Ares（Gemini） 封面設計：Ares（Gemini）
+**生成工具 Tools**
+作曲／編曲：Suno v6.1 人聲：Suno v6.1 音軌編輯：Audacity 3.7.9","You say that love is hard to read But your eyes smile before you speak 窗邊燈光落在桌面 妳說再看看，語氣卻很甜 冰塊碰杯，清脆響在耳邊 妳抬眼看我，笑意就在眼前 No need to plan the stars tonight Let's let the little things feel right 不用急著把話說完 妳想聊多久我都喜歡 店裡音樂輕輕流轉 只想讓時間走得更慢 Hey, pretty lady I love that smile Love can be simple Love can be fun 愛可以很簡單 快樂就在妳我之間 No need to rush We'll take our time 我們慢慢來 我們慢慢來 No need to guess what I might say Just steal a fry and look away 妳偷吃最後一根薯條 還裝作什麼事都不知道 我笑著幫妳點了甜點 送上桌後妳分我一半 Feel the beat Feel the light 讓笑聲填滿今晚 One more smile One more laugh 把這份甜留在心上 Love can be simple Love can be fun 愛可以很簡單 快樂就在妳我之間 No need to hide No need to pretend 有什麼話就儘管講 想笑就笑不用偽裝 Love can be simple Love can be fun You save the sweetest bite for me That's how easy love can be 妳把最後一口留給我 我把這一刻記在心裡 不用多說，也不用猜 一個眼神就能明白 Closer now Closer now 我伸出手，妳輕輕握緊 Feel the beat Feel the glow 讓這份心動一路蔓延 Hey, pretty lady I love that smile Love can be simple Love can be fun 愛可以很簡單 快樂就在妳我之間 No need to hide No need to pretend 有什麼話就儘管講 想笑就笑不用偽裝 Love can be simple Love can be fun 走出店門，夜風微涼 妳挽著我的手，沿街慢慢晃 路燈把兩個影子拉長 妳說晚安，手卻不肯放 
+You say that love is hard to read But your eyes smile before you speak
+窗邊燈光落在桌面 妳說再看看，語氣卻很甜 冰塊碰杯，清脆響在耳邊 妳抬眼看我，笑意就在眼前
+No need to plan the stars tonight Let's let the little things feel right
+不用急著把話說完 妳想聊多久我都喜歡 店裡音樂輕輕流轉 只想讓時間走得更慢
+Hey, pretty lady I love that smile
+Love can be simple Love can be fun
+愛可以很簡單 快樂就在妳我之間
+No need to rush We'll take our time
+我們慢慢來 我們慢慢來
+No need to guess what I might say Just steal a fry and look away
+妳偷吃最後一根薯條 還裝作什麼事都不知道 我笑著幫妳點了甜點 送上桌後妳分我一半
+Feel the beat Feel the light
+讓笑聲填滿今晚
+One more smile One more laugh
+把這份甜留在心上
+Love can be simple Love can be fun
+愛可以很簡單 快樂就在妳我之間
+No need to hide No need to pretend
+有什麼話就儘管講 想笑就笑不用偽裝
+Love can be simple Love can be fun
+You save the sweetest bite for me That's how easy love can be
+妳把最後一口留給我 我把這一刻記在心裡 不用多說，也不用猜 一個眼神就能明白
+Closer now Closer now
+我伸出手，妳輕輕握緊
+Feel the beat Feel the glow
+讓這份心動一路蔓延
+Hey, pretty lady I love that smile
+Love can be simple Love can be fun
+愛可以很簡單 快樂就在妳我之間
+No need to hide No need to pretend
+有什麼話就儘管講 想笑就笑不用偽裝
+Love can be simple Love can be fun
+走出店門，夜風微涼 妳挽著我的手，沿街慢慢晃 路燈把兩個影子拉長 妳說晚安，手卻不肯放
+留言（ 4 ） 最相關留言 所有留言
+留言（ 4 ）",2026-12-22,,AI 生成 Electronic,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,4,cmc168,《冬陽照著舊操場》   |    照著遠去，青春的方向,11,76,8,https://streetvoice.com/cmc168/songs/894533/,https://streetvoice.com/cmc168/,"https://akstatic.streetvoice.com/song_covers/cm/c1/cmc168/Haggm6EceBF7cx7iWWRWUx.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894533.jpeg,@cmc168,音樂人,新北市,2026-04-01,2026-10-01 09:46,153,64,129,,,https://www.youtube.com/channel/UCDwmdXQy8SwQUsz5u7EZkuQ,,,Folk,,,,,"[Verse 1] 午後的陽光　斜過圍牆 老榕樹下　落葉輕輕晃 鐘聲越過　熟悉的長廊 那年笑聲　彷彿還在身旁 球場邊的　白色籃框 課桌抽屜　藏著小小願望 誰在窗邊　偷偷的張望 誰把情書　摺成一朵月光 [Verse 2] 記得那年　我們很忙 忙著考試　忙著追逐夢想 下課鈴響　飛出教室門廊 以為青春　永遠不會散場 如今走過　熟悉的地方 校門旁多了　陌生的模樣 只是那片　金色的夕陽 依然照著　當年的操場 [Chorus] 冬陽照著舊操場 照著我們　年少的模樣 風兒吹過　白色的球場 吹不散那段　最美的時光 冬陽照著舊操場 照著遠去　青春的方向 如果有天　我們再重逢 願妳眼裡　依然有夢想 [Bridge] 也許多年　我們都變了 走過的路　也有些曲折 但我相信　在某個午後 妳也會想起　那年的我們 [Final Chorus] 冬陽照著舊操場 照著曾經　飛揚的夢想 那些年少　說過的願望 如今是否　還留在心上 冬陽照著舊操場 歲月走遠　歌聲未曾遺忘 當我再次　回頭張望 青春又在　那片金色陽光 [Outro] 鐘聲遠了　風還在唱 冬陽依舊　照著舊操場 
+[Verse 1] 午後的陽光　斜過圍牆 老榕樹下　落葉輕輕晃 鐘聲越過　熟悉的長廊 那年笑聲　彷彿還在身旁
+球場邊的　白色籃框 課桌抽屜　藏著小小願望 誰在窗邊　偷偷的張望 誰把情書　摺成一朵月光
+[Verse 2] 記得那年　我們很忙 忙著考試　忙著追逐夢想 下課鈴響　飛出教室門廊 以為青春　永遠不會散場
+如今走過　熟悉的地方 校門旁多了　陌生的模樣 只是那片　金色的夕陽 依然照著　當年的操場
+[Chorus] 冬陽照著舊操場 照著我們　年少的模樣 風兒吹過　白色的球場 吹不散那段　最美的時光
+冬陽照著舊操場 照著遠去　青春的方向 如果有天　我們再重逢 願妳眼裡　依然有夢想
+[Bridge] 也許多年　我們都變了 走過的路　也有些曲折 但我相信　在某個午後 妳也會想起　那年的我們
+[Final Chorus] 冬陽照著舊操場 照著曾經　飛揚的夢想 那些年少　說過的願望 如今是否　還留在心上
+冬陽照著舊操場 歲月走遠　歌聲未曾遺忘 當我再次　回頭張望 青春又在　那片金色陽光
+[Outro] 鐘聲遠了　風還在唱 冬陽依舊　照著舊操場
+留言（ 8 ） 最相關留言 所有留言
+留言（ 8 ）",2026-12-21,,AI 生成 Folk,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,5,WÏnter TEN 冬月初十,Say my name,18,406,9,https://streetvoice.com/sunkiss011/songs/894122/,https://streetvoice.com/sunkiss011/,"https://akstatic.streetvoice.com/song_covers/su/nk/sunkiss011/h68UWXYTBpPZDEwr5oBhqu.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894122.jpg,@sunkiss011,音樂人,,,,13,10,21,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,You are my favorite way to lose control .,https://streetvoice.com/sunkiss011/songs/album/97326658/,,,"[Verse 1] Lights fade out on the edge of the floor We’re standing in the quiet, behind a closing door 影子在我們曾經熟悉的過往之間拉長 每一次沉重的呼吸，都將我拉向你 [Pre-Chorus] And the silence gets loud Lost in the blur of a fading crowd 你看著我，彷彿準備好要墜落 卻在交出一切之前，悄然抽身 [Chorus] You say my name [Half-Time] not all the way. A little room for the almost. [Instrumental] [Verse 2] Tracing circles on the glass in the rain Holding onto echoes just to numb the pain 我們曾是一道拒絕點燃的火花 漂浮在霓虹夜色的雜訊裡 [Build-Up] Closer to the edge, we’re losing control Half of a heart, never making it whole Say it, just say it— 說吧，就說出口吧—— Say it, just say it— 說吧，就說出口吧—— Say it, just say it—oohh…..wow…. [Drop / Chorus] You say my name [Half-Time] not all the way. A little room for the almost. [Instrumental] You were there In the space between the words You were there Like a song I never heard [Instrumental] Stay a minute. Just breathe in the dust. Stay a minute. forget us. 
+[Verse 1] Lights fade out on the edge of the floor We’re standing in the quiet, behind a closing door
+影子在我們曾經熟悉的過往之間拉長 每一次沉重的呼吸，都將我拉向你
+[Pre-Chorus] And the silence gets loud Lost in the blur of a fading crowd 你看著我，彷彿準備好要墜落 卻在交出一切之前，悄然抽身
+[Chorus] You say my name [Half-Time] not all the way. A little room for the almost.
+[Instrumental]
+[Verse 2] Tracing circles on the glass in the rain Holding onto echoes just to numb the pain
+我們曾是一道拒絕點燃的火花 漂浮在霓虹夜色的雜訊裡 [Build-Up] Closer to the edge, we’re losing control Half of a heart, never making it whole
+Say it, just say it— 說吧，就說出口吧—— Say it, just say it— 說吧，就說出口吧——
+Say it, just say it—oohh…..wow….
+[Drop / Chorus] You say my name [Half-Time] not all the way. A little room for the almost.
+[Instrumental] You were there In the space between the words You were there Like a song I never heard
+[Instrumental] Stay a minute. Just breathe in the dust. Stay a minute. forget us.
+留言（ 9 ） 最相關留言 所有留言
+留言（ 9 ）",2026-12-18,,AI 生成 Pop ・ You are my favorite way to lose control .,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,6,邱奕陵,One More Kiss,13,242,6,https://streetvoice.com/54chiu10/songs/894401/,https://streetvoice.com/54chiu10/,"https://akstatic.streetvoice.com/song_covers/54/ch/54chiu10/oAfXgr6hrFxCqdQUvC6gCV.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894401.jpeg,@54chiu10,音樂人,桃園市,2026-04-01,,158,73,110,,,https://www.youtube.com/user/StreetVoiceTV,,,Electronic,,,,"有些吻別，不是告別。 明明知道明天還能見面，凌晨卻還是想再抱妳久一點。 One more kiss before daylight. 再多一個吻，再多一分鐘，再把這段路走得更長一點。 英文唱出愛意，中文留下心動。 這是一首關於熱戀、凌晨約會，以及捨不得結束的浪漫 EDM Pop。 One More Kiss，是明天再次相見的開始。 企劃／製作：邱奕陵 Chiu Yi-Ling **共同創作夥伴 Co-Creators** 歌詞創作：ChatGPT、Muse(Meta AI) 曲風設定：ChatGPT 韻律優化：Ares（Gemini） 物理／視覺邏輯檢查：Ares（Gemini） 封面設計：Ares（Gemini） **生成工具 Tools** 作曲／編曲：Suno v6.1 人聲：Suno v6.1 音軌編輯：Audacity 3.7.9 
+有些吻別，不是告別。
+明明知道明天還能見面，凌晨卻還是想再抱妳久一點。
+One more kiss before daylight.
+再多一個吻，再多一分鐘，再把這段路走得更長一點。
+英文唱出愛意，中文留下心動。
+這是一首關於熱戀、凌晨約會，以及捨不得結束的浪漫 EDM Pop。
+One More Kiss，是明天再次相見的開始。
+企劃／製作：邱奕陵 Chiu Yi-Ling
+**共同創作夥伴 Co-Creators**
+歌詞創作：ChatGPT、Muse(Meta AI) 曲風設定：ChatGPT 韻律優化：Ares（Gemini） 物理／視覺邏輯檢查：Ares（Gemini） 封面設計：Ares（Gemini）
+**生成工具 Tools**
+作曲／編曲：Suno v6.1 人聲：Suno v6.1 音軌編輯：Audacity 3.7.9","Streetlights shimmer on the avenue Your fingers find mine like they always do We take the long way, just us two While stars are fading out of view 晨風輕輕掠過妳的髮梢 我想陪妳走到天色破曉 Tomorrow's waiting, we'll meet again Still I don't want this moment to end 妳靠近我，世界慢慢安靜 只聽見妳在耳邊呼吸 One more kiss Before daylight Hold me close A little longer 明天我們還會再見面 此刻讓我再抱緊一點 No need to hurry Just stay right here with me You check the time, the sky turns blue The morning's waiting there for you 妳說天亮還要去上班 我說再陪妳多走一段 We slow our steps beneath the lights As if we could hold the edge of night 妳看著我，沒說什麼話 一個微笑，勝過所有回答 Stay till the sky turns gold Stay till the sky turns gold 再陪我一分鐘 Don't let this moment go Don't let this moment go Don't let this moment go One more kiss before daylight Hold me close, the world feels right 明天我們還會再見面 此刻讓我再抱緊一點 One more kiss, let's take it slow Then I'll walk you safely home One more kiss Before daylight Before the sky turns into gold This little moment we can hold Your hand stays warm inside of mine I wish that we could pause the time 明天醒來，再約同一個地方 凌晨的吻，留在彼此心上 One more kiss One more kiss One more kiss 明天還會再見面 Stay close Stay close Stay close Stay close One more kiss Before daylight Hold me close A little longer 我們明天還能再見面 我還想再抱妳久一點 One more kiss, just take it slow One more kiss, then I'll walk you home At your door as morning glows One last embrace before you go 妳回頭笑著說明天見 我把這份甜蜜留在心間 
+Streetlights shimmer on the avenue Your fingers find mine like they always do We take the long way, just us two While stars are fading out of view
+晨風輕輕掠過妳的髮梢 我想陪妳走到天色破曉
+Tomorrow's waiting, we'll meet again Still I don't want this moment to end 妳靠近我，世界慢慢安靜 只聽見妳在耳邊呼吸
+One more kiss Before daylight Hold me close A little longer
+明天我們還會再見面 此刻讓我再抱緊一點
+No need to hurry Just stay right here with me
+You check the time, the sky turns blue The morning's waiting there for you
+妳說天亮還要去上班 我說再陪妳多走一段
+We slow our steps beneath the lights As if we could hold the edge of night
+妳看著我，沒說什麼話 一個微笑，勝過所有回答
+Stay till the sky turns gold Stay till the sky turns gold
+再陪我一分鐘
+Don't let this moment go Don't let this moment go Don't let this moment go
+One more kiss before daylight Hold me close, the world feels right
+明天我們還會再見面 此刻讓我再抱緊一點
+One more kiss, let's take it slow Then I'll walk you safely home
+One more kiss Before daylight
+Before the sky turns into gold This little moment we can hold Your hand stays warm inside of mine I wish that we could pause the time
+明天醒來，再約同一個地方 凌晨的吻，留在彼此心上
+One more kiss One more kiss One more kiss
+明天還會再見面
+Stay close Stay close Stay close Stay close
+One more kiss Before daylight Hold me close A little longer
+我們明天還能再見面 我還想再抱妳久一點
+One more kiss, just take it slow One more kiss, then I'll walk you home
+At your door as morning glows One last embrace before you go
+妳回頭笑著說明天見 我把這份甜蜜留在心間
+留言（ 6 ） 最相關留言 所有留言
+留言（ 6 ）",2026-12-20,,AI 生成 Electronic,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,7,hinxlinx,《推背未來》(舞推版) | 原創中文歌曲,7,15,3,https://streetvoice.com/hinxlinx/songs/894556/,https://streetvoice.com/hinxlinx/,"https://akstatic.streetvoice.com/song_covers/hi/nx/hinxlinx/ANRK58MKsKDsTv32ZJWnTq.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894556.jpeg,@hinxlinx,音樂人,,,,98,22,30,,,https://www.youtube.com/user/StreetVoiceTV,,,Rock,星塵海,https://streetvoice.com/hinxlinx/songs/album/97326061/,,"曲: hinxlinx (2010) / 詞: 推背圖/軒林 (2026) 風格: Breakbeat Future Past Rock, Industrial Trip-Hop 曲原創，詞取材自推背圖，無人工智能輔助。 音樂由Suno AI照本人錄音生成。 《推背未來》 | 原創中文歌曲: https://streetvoice.com/hinxlinx/songs/876453/ 《推背未來》(EVer.02) | 原創8位元遊戲音樂: https://streetvoice.com/hinxlinx/songs/876454/ 
+曲: hinxlinx (2010) / 詞: 推背圖/軒林 (2026) 風格: Breakbeat Future Past Rock, Industrial Trip-Hop 曲原創，詞取材自推背圖，無人工智能輔助。 音樂由Suno AI照本人錄音生成。
+《推背未來》 | 原創中文歌曲: https://streetvoice.com/hinxlinx/songs/876453/
+https://streetvoice.com/hinxlinx/songs/876453/
+《推背未來》(EVer.02) | 原創8位元遊戲音樂: https://streetvoice.com/hinxlinx/songs/876454/
+https://streetvoice.com/hinxlinx/songs/876454/","動態歌詞
+[Verse 1] 推背未來 讖頌道曰 欲盡不盡 不可說 日月麗天 否極泰來 炎運宏開 九國春 白伏金劍 勇入帝宮 紫薇星明 一言為君 龍蛇對立 八牛雍熙 棋布星羅 日月齊 [Verse 2] 推背未來 說道萬千 世道起伏 無休 水火相鬥 窮則變 貞下起元 獸貴人賤 女子剛強 坤德四方 中天氣象 彗星欃槍 點現東方 門外客來 乾坤再造 在角亢 [Chorus] 噢一陰一陽 無始無終 終者自終 始者始動 茫茫天數 盡此中求 世道興衰 噢不自由 [Verse 3] 推背未來 評註聖歎 卦象星移 物換 孝子西來 朝綱安 苟延殘喘 造化遊戲 三尺童明 四夷讋服 煞星西北 太平統和 天下一家 治臻大化 東南西北 盡和睦 [Chorus] 噢一陰一陽 噢 無始無終 終者自終 始者始動 茫茫天數 盡此中求 世道興衰 噢不自由 [Bridge] 萬萬千千 說道不盡 不如推背 去歸休 [Chorus] 噢 一陰一陽 噢 無始無終 終者自終 始者始動 茫茫天數 盡此中求 世道興衰 噢不自由 [Chorus] 一陰一陽 (一陰一陽) 噢 無始無終 終者自終 始者始動 茫茫天數 盡此中求 世道興衰 噢不自由 [Outro] 萬萬千千 說道不盡 不如推背 去歸休 
+[Verse 1] 推背未來 讖頌道曰 欲盡不盡 不可說 日月麗天 否極泰來 炎運宏開 九國春 白伏金劍 勇入帝宮 紫薇星明 一言為君 龍蛇對立 八牛雍熙 棋布星羅 日月齊
+[Verse 2] 推背未來 說道萬千 世道起伏 無休 水火相鬥 窮則變 貞下起元 獸貴人賤 女子剛強 坤德四方 中天氣象 彗星欃槍 點現東方 門外客來 乾坤再造 在角亢
+[Chorus] 噢一陰一陽 無始無終 終者自終 始者始動 茫茫天數 盡此中求 世道興衰 噢不自由
+[Verse 3] 推背未來 評註聖歎 卦象星移 物換 孝子西來 朝綱安 苟延殘喘 造化遊戲 三尺童明 四夷讋服 煞星西北 太平統和 天下一家 治臻大化 東南西北 盡和睦
+[Chorus] 噢一陰一陽 噢 無始無終 終者自終 始者始動 茫茫天數 盡此中求 世道興衰 噢不自由
+[Bridge] 萬萬千千 說道不盡 不如推背 去歸休
+[Chorus] 噢 一陰一陽 噢 無始無終 終者自終 始者始動 茫茫天數 盡此中求 世道興衰 噢不自由
+[Chorus] 一陰一陽 (一陰一陽) 噢 無始無終 終者自終 始者始動 茫茫天數 盡此中求 世道興衰 噢不自由
+[Outro] 萬萬千千 說道不盡 不如推背 去歸休
+留言（ 3 ） 最相關留言 所有留言
+留言（ 3 ）",2026-12-21,,AI 生成 Rock ・ 星塵海,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,8,sagemwolf,《我的精神科醫生是一隻貓：第四集，湯圓正在逃亡》 (mp3cut.net),8,11,2,https://streetvoice.com/sagemwolf/songs/894581/,https://streetvoice.com/sagemwolf/,"https://akstatic.streetvoice.com/profile_images/sa/ge/sagemwolf/fhxfMnBJKu5xUEpSXFrnQf.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894581.jpeg,@sagemwolf,音樂人,,,,41,38,52,,,https://www.youtube.com/user/StreetVoiceTV,,,World,深夜伴聽,https://streetvoice.com/sagemwolf/songs/album/97326669/,,"有些人從來沒有家 今晚用一碗湯圓尋找失落的幸福 《我的精神科醫生是一隻貓：湯圓正在逃亡 
+有些人從來沒有家 今晚用一碗湯圓尋找失落的幸福 《我的精神科醫生是一隻貓：湯圓正在逃亡","歡迎收聽。 今晚，精神科醫生帶我去市場。 他說，這裡流行一種傳染病，叫做「正常」。 患者準時上班、繳稅，卻在深夜反覆確認自己還活著。 我問：「要戴口罩嗎？」 醫生說：「不用。戴口罩是為了防病，但正常人戴著臉，是為了防自己。」 兩隻黑貓陪我前行，一隻看路，一隻看我的前世。 牠說：「你前世是顆湯圓，所以這輩子總覺得裡面是空的。」 [Instrumental Interlude: Deep warm solo cello melody with soft felt piano, restrained and melancholic] 市場正在漂浮，賣魚的正在賣月亮。 天花板的魚喊著：「買魚送人生。」 我問：「能退貨嗎？」 魚說：「可以，但你得先證明，開立發票前你真的活過。」於是我沒買。 牆角街友的紙箱寫著：本房屋沒有門，住戶禁止回家。 他望著湯圓攤說：「我想回家吃湯圓，可是我家搬走了，沒留地址。」 我說我也想家。他認真提議：「那我們一起想。兩個人想同一件事，就不算幻覺。」 黑貓冷靜地問：「你不是住醫院嗎？」 我說：「醫院給我床位，不是給我歸屬。那是住址，不是家。」 [Short pause: Sparse felt piano chords, gentle cello sustain] 女大學生遞來一百元，鈔票竟開口求饒：「別花掉我，一旦被交換，我就不再屬於任何人。」 我很平靜地安慰街友：「別怕，它只是怕被用完。我以前也聽過冰箱叫我爸爸。」 湯圓一份六十元，街友問能不能分兩份，婦人斷然拒絕：「祖傳八代，少一顆就不是這碗。」 我勸她更新系統，免得被 AI 取代。 她反問：「AI 會煮湯圓，但它會在水滾時，聽見祖母喊它嗎？」 原來她的強迫症，只是怕一改規矩，祖母就真的走了。 黑貓退了一步說：「這市場的病情比醫院嚴重，這裡的人，連發病都要照規矩來。」 [Instrumental Interlude: Long lyrical solo violin with delicate vibrato gradually rising, answered by warm deep solo cello] 這時，醫生拿著病歷來了。 姓名：人類。診斷：長期思念。處方：一碗湯圓。 他擦掉醫師欄的名字，寫進病人欄：「今天起我也住院，我忘記怎麼回家了。」 我問：「醫生病了，誰醫我們？」 他說：「當我不再假裝痊癒，治療才真正開始。」 黑貓點頭：「恭喜，通過人類資格考試。」 最後我們花六十元買了一碗湯圓，要了三份餐具，坐在地上分食。 碗裡湯圓旋轉成月亮、地球，和我小時候的家。 我伸手去撈，黑貓按住我：「別碰。記憶吃下去了，就只剩消化，不再是家了。」 醫生喝了口甜湯，輕聲想起母親。原來有人失去家，有人逃離家，有人站在門口，卻不敢敲門。 [Instrumental Interlude: Expressive solo violin and solo cello duet, quiet melancholy and comforting warmth over soft felt piano] 市場開始倒轉，月亮裝進塑膠袋。 黑貓冷笑：「人類最荒謬的病徵，就是連想念家人，都要先付六十元。」 牠回頭說：「走吧，回醫院。那裡不是家，但今晚至少有張病歷，證明你在哪裡。」 誰能證明，那些每天準時說謊、準時麻醉自己的人，真的比我們正常？ 那晚我夢見自己變成一顆沒餡的湯圓，在熱水裡漂浮。 一隻湯匙輕輕撈起我說：「回家吃飯了。」 醒來時，兩隻黑貓趴在窗台。我知道，今晚我又想家了。 感謝收聽。願你在偶爾失序的世界裡，所有的荒謬都有人懂，心裡永遠有一碗熱騰騰的湯圓，陪你找到回家的路。晚安，祝福你。 [Outro: Lingering emotional solo violin and warm deep solo cello duet, soft minimal felt piano slowly fading out] 
+歡迎收聽。
+今晚，精神科醫生帶我去市場。 他說，這裡流行一種傳染病，叫做「正常」。 患者準時上班、繳稅，卻在深夜反覆確認自己還活著。 我問：「要戴口罩嗎？」 醫生說：「不用。戴口罩是為了防病，但正常人戴著臉，是為了防自己。」
+兩隻黑貓陪我前行，一隻看路，一隻看我的前世。 牠說：「你前世是顆湯圓，所以這輩子總覺得裡面是空的。」
+[Instrumental Interlude: Deep warm solo cello melody with soft felt piano, restrained and melancholic]
+市場正在漂浮，賣魚的正在賣月亮。 天花板的魚喊著：「買魚送人生。」 我問：「能退貨嗎？」 魚說：「可以，但你得先證明，開立發票前你真的活過。」於是我沒買。
+牆角街友的紙箱寫著：本房屋沒有門，住戶禁止回家。 他望著湯圓攤說：「我想回家吃湯圓，可是我家搬走了，沒留地址。」 我說我也想家。他認真提議：「那我們一起想。兩個人想同一件事，就不算幻覺。」 黑貓冷靜地問：「你不是住醫院嗎？」 我說：「醫院給我床位，不是給我歸屬。那是住址，不是家。」
+[Short pause: Sparse felt piano chords, gentle cello sustain]
+女大學生遞來一百元，鈔票竟開口求饒：「別花掉我，一旦被交換，我就不再屬於任何人。」 我很平靜地安慰街友：「別怕，它只是怕被用完。我以前也聽過冰箱叫我爸爸。」
+湯圓一份六十元，街友問能不能分兩份，婦人斷然拒絕：「祖傳八代，少一顆就不是這碗。」 我勸她更新系統，免得被 AI 取代。 她反問：「AI 會煮湯圓，但它會在水滾時，聽見祖母喊它嗎？」 原來她的強迫症，只是怕一改規矩，祖母就真的走了。 黑貓退了一步說：「這市場的病情比醫院嚴重，這裡的人，連發病都要照規矩來。」
+[Instrumental Interlude: Long lyrical solo violin with delicate vibrato gradually rising, answered by warm deep solo cello]
+這時，醫生拿著病歷來了。 姓名：人類。診斷：長期思念。處方：一碗湯圓。 他擦掉醫師欄的名字，寫進病人欄：「今天起我也住院，我忘記怎麼回家了。」 我問：「醫生病了，誰醫我們？」 他說：「當我不再假裝痊癒，治療才真正開始。」 黑貓點頭：「恭喜，通過人類資格考試。」
+最後我們花六十元買了一碗湯圓，要了三份餐具，坐在地上分食。 碗裡湯圓旋轉成月亮、地球，和我小時候的家。 我伸手去撈，黑貓按住我：「別碰。記憶吃下去了，就只剩消化，不再是家了。」 醫生喝了口甜湯，輕聲想起母親。原來有人失去家，有人逃離家，有人站在門口，卻不敢敲門。
+[Instrumental Interlude: Expressive solo violin and solo cello duet, quiet melancholy and comforting warmth over soft felt piano]
+市場開始倒轉，月亮裝進塑膠袋。 黑貓冷笑：「人類最荒謬的病徵，就是連想念家人，都要先付六十元。」 牠回頭說：「走吧，回醫院。那裡不是家，但今晚至少有張病歷，證明你在哪裡。」
+誰能證明，那些每天準時說謊、準時麻醉自己的人，真的比我們正常？
+那晚我夢見自己變成一顆沒餡的湯圓，在熱水裡漂浮。 一隻湯匙輕輕撈起我說：「回家吃飯了。」 醒來時，兩隻黑貓趴在窗台。我知道，今晚我又想家了。
+感謝收聽。願你在偶爾失序的世界裡，所有的荒謬都有人懂，心裡永遠有一碗熱騰騰的湯圓，陪你找到回家的路。晚安，祝福你。
+[Outro: Lingering emotional solo violin and warm deep solo cello duet, soft minimal felt piano slowly fading out]
+留言（ 2 ） 最相關留言 所有留言
+留言（ 2 ）",2026-12-21,,AI 生成 World ・ 深夜伴聽,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,9,瑋歌音樂（Wei Ai Music）,二心,4,33,7,https://streetvoice.com/sing791127/songs/894541/,https://streetvoice.com/sing791127/,"https://akstatic.streetvoice.com/song_covers/si/ng/sing791127/UGze6T6yFBuSqt2hecg7Hy.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894541.jpg,@sing791127,音樂人,嘉義縣,2026-10-01,,24,17,24,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,,,,"​[二心] ​創作資訊： ​演唱：Tina(AI女聲) ​作詞：Wei 作曲編曲創意發想：Wei ​作曲/編曲：SUNO ​音樂製作：瑋歌音樂 Wei Ai Music ​封面設計：Wei（AI工具輔助） ​聲明： 本作品由〔瑋歌音樂Wei Ai Music〕獨立策劃與製作。 從詞曲編寫到視覺 MV 設計，皆為個人原創，旨在分享與交流。 版權所有 © 2026 瑋歌音樂 Wei Ai Music。 未經授權，請勿擅自使用、轉載或用於商業用途。 ​歡迎訂閱「瑋歌音樂 Wei Ai Music」，支持 Wei 與 Tina 的原創音樂故事。 
+​[二心] ​創作資訊： ​演唱：Tina(AI女聲) ​作詞：Wei 作曲編曲創意發想：Wei ​作曲/編曲：SUNO ​音樂製作：瑋歌音樂 Wei Ai Music ​封面設計：Wei（AI工具輔助） ​聲明： 本作品由〔瑋歌音樂Wei Ai Music〕獨立策劃與製作。 從詞曲編寫到視覺 MV 設計，皆為個人原創，旨在分享與交流。 版權所有 © 2026 瑋歌音樂 Wei Ai Music。 未經授權，請勿擅自使用、轉載或用於商業用途。 ​歡迎訂閱「瑋歌音樂 Wei Ai Music」，支持 Wei 與 Tina 的原創音樂故事。","月牙兒掛在柳樹梢 風兒吹得草輕搖 誰在橋頭輕聲鬧 驚醒一池水喧囂 這二心 一半想你就好 另一半 留給春光跑跳 這二心 誰也管不了 反正煩惱 拋到千里雲霄 胭脂紅了臉兒俏 裙角飛過小石橋 莫問相思有多少 且聽黃鶯對我笑 
+月牙兒掛在柳樹梢 風兒吹得草輕搖 誰在橋頭輕聲鬧 驚醒一池水喧囂
+這二心 一半想你就好 另一半 留給春光跑跳 這二心 誰也管不了 反正煩惱 拋到千里雲霄
+胭脂紅了臉兒俏 裙角飛過小石橋 莫問相思有多少 且聽黃鶯對我笑
+留言（ 7 ） 最相關留言 所有留言
+留言（ 7 ）",2026-12-22,,AI 生成 Pop,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,10,瑋歌音樂（Wei Ai Music）,過得太快,13,57,13,https://streetvoice.com/sing791127/songs/894281/,https://streetvoice.com/sing791127/,"https://akstatic.streetvoice.com/song_covers/si/ng/sing791127/kqfKihfEspkhdEuv7U752b.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894281.jpg,@sing791127,音樂人,嘉義縣,2026-10-01,,24,17,24,,,https://www.youtube.com/user/StreetVoiceTV,,,Rock,,,,"​[過得太快] ​創作資訊： ​演唱：Wei(AI男聲) ​作詞：Wei 作曲編曲創意發想：Wei ​作曲/編曲：SUNO ​音樂製作：瑋歌音樂 Wei Ai Music ​封面設計：Wei（AI工具輔助） ​聲明： 本作品由〔瑋歌音樂Wei Ai Music〕獨立策劃與製作。 從詞曲編寫到視覺 MV 設計，皆為個人原創，旨在分享與交流。 版權所有 © 2026 瑋歌音樂 Wei Ai Music。 未經授權，請勿擅自使用、轉載或用於商業用途。 ​歡迎訂閱「瑋歌音樂 Wei Ai Music」，支持 Wei 與 Tina 的原創音樂故事。 
+​[過得太快] ​創作資訊： ​演唱：Wei(AI男聲) ​作詞：Wei 作曲編曲創意發想：Wei ​作曲/編曲：SUNO ​音樂製作：瑋歌音樂 Wei Ai Music ​封面設計：Wei（AI工具輔助） ​聲明： 本作品由〔瑋歌音樂Wei Ai Music〕獨立策劃與製作。 從詞曲編寫到視覺 MV 設計，皆為個人原創，旨在分享與交流。 版權所有 © 2026 瑋歌音樂 Wei Ai Music。 未經授權，請勿擅自使用、轉載或用於商業用途。 ​歡迎訂閱「瑋歌音樂 Wei Ai Music」，支持 Wei 與 Tina 的原創音樂故事。","好不容易有好長假期 沒想到一眨眼剩沒幾天 從沒有想過時間 會過得這麼快 想去的地方還沒有去 想做的事也只做了一半 從沒有想過時間 會過得這麼快 過得太快 快到我不知道怎麼辦 難道沒有什麼方法 讓時間慢下來 過得太快 快到我不知道怎麼辦 我用我剩下的時間 靜靜的躺下來 好不容易有好長假期 沒想到一眨眼剩沒幾天 從沒有想過時間 會過得這麼快 想去的地方還沒有去 想做的事也只做了一半 從沒有想過時間 會過得這麼快 過得太快 快到我不知道怎麼辦 難道沒有什麼方法 讓時間慢下來 過得太快 快到我不知道怎麼辦 我用我剩下的時間 靜靜的躺下來 I wish time would slow down I wish time would slow down 過得太快 快到我不知道怎麼辦 難道沒有什麼方法 讓時間慢下來 過得太快 快到我不知道怎麼辦 我用我剩下的時間 靜靜的躺下來 好不容易有好長假期 沒想到一眨眼剩沒幾天 躺在床上只能想著 我不想過得太快 
+好不容易有好長假期 沒想到一眨眼剩沒幾天 從沒有想過時間 會過得這麼快
+想去的地方還沒有去 想做的事也只做了一半 從沒有想過時間 會過得這麼快
+過得太快 快到我不知道怎麼辦 難道沒有什麼方法 讓時間慢下來 過得太快 快到我不知道怎麼辦 我用我剩下的時間 靜靜的躺下來
+好不容易有好長假期 沒想到一眨眼剩沒幾天 從沒有想過時間 會過得這麼快
+想去的地方還沒有去 想做的事也只做了一半 從沒有想過時間 會過得這麼快
+過得太快 快到我不知道怎麼辦 難道沒有什麼方法 讓時間慢下來 過得太快 快到我不知道怎麼辦 我用我剩下的時間 靜靜的躺下來
+I wish time would slow down I wish time would slow down
+過得太快 快到我不知道怎麼辦 難道沒有什麼方法 讓時間慢下來 過得太快 快到我不知道怎麼辦 我用我剩下的時間 靜靜的躺下來
+好不容易有好長假期 沒想到一眨眼剩沒幾天 躺在床上只能想著 我不想過得太快
+留言（ 13 ） 最相關留言 所有留言
+留言（ 13 ）",2026-12-20,,AI 生成 Rock,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,11,橋體（Pontic),不懂怎麼去愛她,9,19,5,https://streetvoice.com/meng_chaio_hiesh/songs/894531/,https://streetvoice.com/meng_chaio_hiesh/,"https://akstatic.streetvoice.com/song_covers/me/ng/meng_chaio_hiesh/oGq8aS6bQdL8eXpkRpHeXv.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894531.jpeg,@meng_chaio_hiesh,音樂人,台中市,2022-02-01,,127,33,49,,,https://www.youtube.com/user/StreetVoiceTV,,,Hip hop / Rap,,,,,"這是沒有提供歌詞的歌曲
+留言（ 5 ） 最相關留言 所有留言
+留言（ 5 ）",2026-12-21,,AI 生成 Hip hop / Rap,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,12,sky music time,持光,3,27,1,https://streetvoice.com/skymusictime/songs/894563/,https://streetvoice.com/skymusictime/,"https://akstatic.streetvoice.com/song_covers/sk/ym/skymusictime/9BYChGgjj9N6PpTtbyJRh5.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894563.jpeg,@skymusictime,音樂人,,,,14,13,10,,,https://www.youtube.com/user/StreetVoiceTV,2024是台灣後搖復興年？從小白兔唱片到「後謠景像詩」，盤點台灣後搖滾策展推手|||https://blow.streetvoice.com/72750/?utm_source=streetvoice&utm_medium=profile-news-block; FKJ、The fin.、宇多田光⋯⋯2024 來台演出、售票資訊大彙整！（持續更新）|||https://blow.streetvoice.com/72249/?utm_source=streetvoice&utm_medium=profile-news-block; 【年度回顧】大嘻哈時代2、AI音樂、#MeToo、鐵花關村⋯⋯盤點2023年台灣音樂事件|||https://blow.streetvoice.com/71632/?utm_source=streetvoice&utm_medium=profile-news-block,,Pop,,,,"故事裡的英雄， 最重要的工作是......打倒大魔王！ 但這個美好的結果， 不論是在故事，又或者現實裡， 往往需要無數次的挑戰與犧牲， 透過眾多持光者的星火傳遞信念意志， 才能在對的時機， 燃起熊熊烈火，照亮被黑暗籠罩的世界。 在光明來臨之前， Keep the light , Keep the fight, We will survive, We will be shining！ 
+故事裡的英雄， 最重要的工作是......打倒大魔王！ 但這個美好的結果， 不論是在故事，又或者現實裡， 往往需要無數次的挑戰與犧牲， 透過眾多持光者的星火傳遞信念意志， 才能在對的時機， 燃起熊熊烈火，照亮被黑暗籠罩的世界。
+在光明來臨之前， Keep the light , Keep the fight, We will survive, We will be shining！","動態歌詞
+Oh oh oh… Keep the light, Keep the fight we'll survive,We'll be shining 這世界把燈一盞一盞熄滅 總有聲音在街角燃燒 黑夜固執它自己的驕傲 把所有不一樣的顏色抹掉 我不回應 也不代表投降 把那星火藏進胸膛 讓他們以為我已經遺忘 其實我只是 還在等天光 慢一點 慢一點 讓風從耳邊經過 暗一點 暗一點 看誰能笑到最後 Keep the light, keep the fight Keep it burning through the night Even when the world goes blind We'll survive, we'll be shining 還沒天光 還沒天光 別急著替我熄滅希望 我把星火藏在餘燼胸膛 等一道曙光 穿過這片荒涼 還沒天光 還沒天光 誰說沉默就代表退讓 就算整個世界失去光亮 Keep the light, keep the fight We'll survive, we'll be shining Oh oh oh Keep the light, keep the fight We'll survive, we'll be shining 有些真相不需要被歌頌 有些善良不需要誰認同 當黑暗開始享受它的掌聲 我只管守住心裡那點光 不必急著證明誰對誰錯 不必跟著他們起舞擺動 我有我的節奏 我的脈搏 在最深的夜裡 自由跳動 慢一點 慢一點 讓時間替我訴說 暗一點 暗一點 星火從來沒沉默 Keep the light, keep the fight Keep it burning through the night Even when the world goes blind We'll survive, we'll be shining 還沒天光 還沒天光 別急著替我熄滅希望 我把星火藏在餘燼胸膛 等一道曙光 穿過這片荒涼 還沒天光 還沒天光 誰說沉默就代表退讓 就算整個世界失去光亮 Keep the light, keep the fight We'll survive, we'll be shining 如果黎明需要漫長 那就讓黑夜再多一場 如果信念注定孤單 至少我還能為自己發光 We'll survive, we'll be shining We'll survive, we'll be shining 天就要光 天就要亮 聽見遠方的天空在歌唱 那些被埋藏的微火 正在灰燼之中 慢慢發燙 天就要光 天就要亮 這一次誰也不能阻擋 當第一道陽光落在我身上 我會讓這點火 點燃世界天光 Oh oh oh 天就要光 天就要亮 Keep the light, keep the fight We'll survive, we'll be shining Keep the light, keep the light We'll be shining Keep the light, keep the light We'll be shining Keep the light Keep the light Keep the light 
+Oh oh oh… Keep the light, Keep the fight we'll survive,We'll be shining
+這世界把燈一盞一盞熄滅 總有聲音在街角燃燒 黑夜固執它自己的驕傲 把所有不一樣的顏色抹掉
+我不回應 也不代表投降 把那星火藏進胸膛 讓他們以為我已經遺忘 其實我只是 還在等天光
+慢一點 慢一點 讓風從耳邊經過 暗一點 暗一點 看誰能笑到最後
+Keep the light, keep the fight Keep it burning through the night Even when the world goes blind We'll survive, we'll be shining
+還沒天光 還沒天光 別急著替我熄滅希望 我把星火藏在餘燼胸膛 等一道曙光 穿過這片荒涼
+還沒天光 還沒天光 誰說沉默就代表退讓 就算整個世界失去光亮 Keep the light, keep the fight We'll survive, we'll be shining Oh oh oh Keep the light, keep the fight We'll survive, we'll be shining
+有些真相不需要被歌頌 有些善良不需要誰認同 當黑暗開始享受它的掌聲 我只管守住心裡那點光
+不必急著證明誰對誰錯 不必跟著他們起舞擺動 我有我的節奏 我的脈搏 在最深的夜裡 自由跳動
+慢一點 慢一點 讓時間替我訴說 暗一點 暗一點 星火從來沒沉默
+Keep the light, keep the fight Keep it burning through the night Even when the world goes blind We'll survive, we'll be shining
+還沒天光 還沒天光 別急著替我熄滅希望 我把星火藏在餘燼胸膛 等一道曙光 穿過這片荒涼
+還沒天光 還沒天光 誰說沉默就代表退讓 就算整個世界失去光亮 Keep the light, keep the fight We'll survive, we'll be shining
+如果黎明需要漫長 那就讓黑夜再多一場 如果信念注定孤單 至少我還能為自己發光 We'll survive, we'll be shining We'll survive, we'll be shining
+天就要光 天就要亮 聽見遠方的天空在歌唱 那些被埋藏的微火 正在灰燼之中 慢慢發燙
+天就要光 天就要亮 這一次誰也不能阻擋 當第一道陽光落在我身上 我會讓這點火 點燃世界天光
+Oh oh oh 天就要光 天就要亮 Keep the light, keep the fight We'll survive, we'll be shining Keep the light, keep the light We'll be shining Keep the light, keep the light We'll be shining
+Keep the light
+Keep the light
+Keep the light
+留言（ 1 ） 最相關留言 所有留言
+留言（ 1 ）",2026-12-22,,AI 生成 Pop,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,13,邱奕陵,那年，我們真的分手了,13,157,7,https://streetvoice.com/54chiu10/songs/894358/,https://streetvoice.com/54chiu10/,"https://akstatic.streetvoice.com/song_covers/54/ch/54chiu10/5sHMxcGb54gTaXbg23gohT.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894358.jpeg,@54chiu10,音樂人,桃園市,2026-04-01,,158,73,110,,,https://www.youtube.com/user/StreetVoiceTV,,,R&B / Soul,,,,"有些分手，不是不愛了。 只是兩個人想要的愛情，原來不是同一種模樣。 那年，我把一邊耳機分給她，讓她聽吳宗憲的〈你比從前快樂〉。 她聽懂了，哭著問我，不要分手好不好。 我說，不好。 後來很長一段日子，房間裡反覆播放著鄭中基的〈如果沒有你在身邊的時候〉。 親口說再見的人，也會在旋律裡，一遍又一遍承受失去。 我沒有後悔當年的決定。 只是那段初戀，直到今天，仍然值得記住。 那年，我們真的分手了。 企劃／製作：邱奕陵 Chiu Yi-Ling **共同創作夥伴 Co-Creators** 歌詞創作：邱奕陵、ChatGPT、DS（DeepSeek） 曲風設定：ChatGPT 韻律優化：DS（DeepSeek） 物理／視覺邏輯檢查：DS（DeepSeek） 封面設計：Ares（Gemini） **生成工具 Tools** 作曲／編曲：Suno v6.0 人聲：Suno v6.0 音軌編輯：Audacity 3.7.9 
+有些分手，不是不愛了。
+只是兩個人想要的愛情，原來不是同一種模樣。
+那年，我把一邊耳機分給她，讓她聽吳宗憲的〈你比從前快樂〉。
+她聽懂了，哭著問我，不要分手好不好。
+我說，不好。
+後來很長一段日子，房間裡反覆播放著鄭中基的〈如果沒有你在身邊的時候〉。
+親口說再見的人，也會在旋律裡，一遍又一遍承受失去。
+我沒有後悔當年的決定。
+只是那段初戀，直到今天，仍然值得記住。
+那年，我們真的分手了。
+企劃／製作：邱奕陵 Chiu Yi-Ling
+**共同創作夥伴 Co-Creators**
+歌詞創作：邱奕陵、ChatGPT、DS（DeepSeek） 曲風設定：ChatGPT 韻律優化：DS（DeepSeek） 物理／視覺邏輯檢查：DS（DeepSeek） 封面設計：Ares（Gemini）
+**生成工具 Tools**
+作曲／編曲：Suno v6.0 人聲：Suno v6.0 音軌編輯：Audacity 3.7.9","那年我們在 BBS 相遇 隔著螢幕聊著彼此的心情 後來見到妳　有一雙明亮的大眼睛 像是夜裡　最難忘的風景 妳在藝專學習國樂 古箏是妳最熟悉的聲音 鋼琴又是另一種語言 我慢慢走進　妳的世界裡 我們曾經那麼靠近 也曾相信能走得很遠 我不是不相信妳 只是無法說服自己 我們想要的愛情 原來不是同一種定義 那一天我們走在路上 我拿出 CD 隨身聽 把另一邊耳機交給妳 吳宗憲在耳邊唱著 〈你比從前快樂〉 妳安靜聽完那首歌 眼淚卻慢慢落了下來 妳好像聽懂了我的意思 哭著問「不要分手好不好」 我看著妳　沒有多說 心裡也不是沒有難過 最後只說了兩個字 「不好」 那年我們真的分手了 沒有誰能把結局改寫 妳的眼淚留在那一天 我的沉默也留在那一夜 那年我們真的分手了 明明相愛卻不能再向前 我親口說出了再見 卻沒想到　想念會這麼漫長 分手後的那些日子 房間裡只剩熟悉的旋律 鄭中基的歌聲陪著我 〈如果沒有你在身邊的時候〉 一遍又一遍　唱著失去 我沒有再去找妳 也沒有改變當初的決定 只是每當旋律再次響起 才發現心裡　還有妳的聲音 I played your song a thousand times Searching for words I couldn't find I let you go, I said goodbye But you were once a part of me 那年我們真的分手了 不是不愛　才選擇離別 我們想要的愛情 原來不是同一種定義 那年我們真的分手了 那句不好　至今仍記得 如果時間回到那一天 我想我還是只能說再見 只是我終於明白 離開一個人　也會痛很久 曾經那麼愛過的妳 是我青春裡　最真實的初戀 那年妳哭著問我 不要分手好不好 我說不好 那一年 我們真的分手了 
+那年我們在 BBS 相遇 隔著螢幕聊著彼此的心情 後來見到妳　有一雙明亮的大眼睛 像是夜裡　最難忘的風景
+妳在藝專學習國樂 古箏是妳最熟悉的聲音 鋼琴又是另一種語言 我慢慢走進　妳的世界裡
+我們曾經那麼靠近 也曾相信能走得很遠 我不是不相信妳 只是無法說服自己 我們想要的愛情 原來不是同一種定義
+那一天我們走在路上 我拿出 CD 隨身聽 把另一邊耳機交給妳 吳宗憲在耳邊唱著 〈你比從前快樂〉
+妳安靜聽完那首歌 眼淚卻慢慢落了下來 妳好像聽懂了我的意思 哭著問「不要分手好不好」
+我看著妳　沒有多說 心裡也不是沒有難過 最後只說了兩個字
+「不好」
+那年我們真的分手了 沒有誰能把結局改寫 妳的眼淚留在那一天 我的沉默也留在那一夜
+那年我們真的分手了 明明相愛卻不能再向前 我親口說出了再見 卻沒想到　想念會這麼漫長
+分手後的那些日子 房間裡只剩熟悉的旋律 鄭中基的歌聲陪著我 〈如果沒有你在身邊的時候〉 一遍又一遍　唱著失去
+我沒有再去找妳 也沒有改變當初的決定 只是每當旋律再次響起 才發現心裡　還有妳的聲音
+I played your song a thousand times Searching for words I couldn't find I let you go, I said goodbye But you were once a part of me
+那年我們真的分手了 不是不愛　才選擇離別 我們想要的愛情 原來不是同一種定義
+那年我們真的分手了 那句不好　至今仍記得 如果時間回到那一天 我想我還是只能說再見
+只是我終於明白 離開一個人　也會痛很久 曾經那麼愛過的妳 是我青春裡　最真實的初戀
+那年妳哭著問我 不要分手好不好
+我說不好
+那一年 我們真的分手了
+留言（ 7 ） 最相關留言 所有留言
+留言（ 7 ）",2026-12-20,,AI 生成 R&B / Soul,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,14,zz小飛俠,《對流雲》｜小學弟樂團 / zz小飛俠｜你像一朵對流雲 在我頭頂慢慢聚集,3,40,1,https://streetvoice.com/amou64/songs/894612/,https://streetvoice.com/amou64/,"https://akstatic.streetvoice.com/profile_images/am/ou/amou64/QXQa4JdUs7TtwwJv9CLxJa.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894612.jpeg,@amou64,音樂人,,,,17,8,,,,https://www.youtube.com/user/StreetVoiceTV,,,Rock,,,,"《對流雲》 小學弟樂團又來吵大家了。 
+《對流雲》
+小學弟樂團又來吵大家了。","你像一朵 對流雲 在我頭頂 慢慢聚集 我以為 只是路過 結果下了一場 很大的雨 你總是 在午後出現 帶著一點 綿綿的熱 我以為 撐一下就過去 結果淋濕了 整件襯衫 他們說 對流雲 不會太久 我說 可是它 下得很認真 他們說 雨停了 就會忘 我說 可是地上 還有水窪 對流雲 的你 來得突然 走得也突然 我來不及撐傘 對流雲 的你 下得認真 淋濕了我 卻沒有 問我要不要 你走之後 天空很藍 藍得有點 不太習慣 我站在原地 看著水窪 倒映著你 剛剛離開的樣子 他們說 對流雲 不會太久 我說 可是它 下得很認真 他們說 雨停了 就會忘 我說 可是地上 還有水窪 對流雲 的你！來得突然！ 走得也突然！我來不及撐傘！ 對流雲 的你！下得認真！ 淋濕了我！卻沒有問我！要不要！ 對流雲 的你... 
+你像一朵 對流雲 在我頭頂 慢慢聚集 我以為 只是路過 結果下了一場 很大的雨
+你總是 在午後出現 帶著一點 綿綿的熱 我以為 撐一下就過去 結果淋濕了 整件襯衫
+他們說 對流雲 不會太久 我說 可是它 下得很認真 他們說 雨停了 就會忘 我說 可是地上 還有水窪
+對流雲 的你 來得突然 走得也突然 我來不及撐傘 對流雲 的你 下得認真 淋濕了我 卻沒有 問我要不要
+你走之後 天空很藍 藍得有點 不太習慣 我站在原地 看著水窪 倒映著你 剛剛離開的樣子
+他們說 對流雲 不會太久 我說 可是它 下得很認真 他們說 雨停了 就會忘 我說 可是地上 還有水窪
+對流雲 的你！來得突然！ 走得也突然！我來不及撐傘！ 對流雲 的你！下得認真！ 淋濕了我！卻沒有問我！要不要！
+對流雲 的你...
+留言（ 1 ） 最相關留言 所有留言
+留言（ 1 ）",2026-12-22,,AI 生成 Rock,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,15,zz小飛俠,《巴赫之後》｜zz小飛俠｜我為你寫的這首歌 你聽懂了嗎,6,60,6,https://streetvoice.com/amou64/songs/894444/,https://streetvoice.com/amou64/,"https://akstatic.streetvoice.com/profile_images/am/ou/amou64/QXQa4JdUs7TtwwJv9CLxJa.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894444.jpeg,@amou64,音樂人,,,,17,8,,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,,,,"《巴赫之後》 這首歌會不好聽嗎？ 
+《巴赫之後》
+這首歌會不好聽嗎？","動態歌詞
+你聽過巴赫嗎 你會彈他的曲嗎 我現在唱這首歌 你聽懂了嗎 八五三月二十一 愛森納赫小鎮裡 赫瑟爾河畔的旋律 在教堂裡沒人聽 勃蘭登堡協奏曲 大鍵琴的聲音 巴赫為了生計寫著平均律 魏瑪宮廷的月光 是詠嘆調的前奏 你拉著提琴 優雅的美麗 眼神卻在逃避 我會像巴赫記錄我們約定的曾經 古典鋼琴彈不出的回憶 像他的音樂隱沒在人海裡 我為你寫了幾百首曲 也是注定沒結局 用筆在樂譜上刻下唯一 你卻永遠不懂我的心 我的舊約聖經 也沒挽回你 窗外搖著紫色的風鈴 像你聲音在耳邊清晰 我說對你的愛早已經遠去 你 信 不 信 我為你寫的這首歌 你聽懂了嗎 像巴赫的舊約 注定沒結局啊 我用音符雕刻的真心 你永遠不懂 古典鋼琴彈不出的 是我們的回憶 我為你寫的這首歌 你聽懂了嗎 魏瑪宮廷的月光 照不亮你的臉 舊約聖經已經沒意義 我的愛 也跟著沉入海底 去年秋天寄出的那封信 寫著我多想與你相遇 可惜這本舊約 早已沒意義 我還在琴房裡 彈著那首曲 你已經不在這裡 如果巴赫還在 他會不會也嘆息 寫了幾百年的樂章 換不來一句願意 我為你寫的這首歌 你聽懂了嗎 像巴赫的舊約 注定沒結局啊 我用音符雕刻的真心 你永遠不懂 古典鋼琴彈不出的 是我們的回憶 我為你寫的這首歌 你聽懂了嗎 
+你聽過巴赫嗎 你會彈他的曲嗎 我現在唱這首歌 你聽懂了嗎 八五三月二十一 愛森納赫小鎮裡 赫瑟爾河畔的旋律 在教堂裡沒人聽 勃蘭登堡協奏曲 大鍵琴的聲音 巴赫為了生計寫著平均律 魏瑪宮廷的月光 是詠嘆調的前奏 你拉著提琴 優雅的美麗 眼神卻在逃避
+我會像巴赫記錄我們約定的曾經 古典鋼琴彈不出的回憶 像他的音樂隱沒在人海裡 我為你寫了幾百首曲 也是注定沒結局 用筆在樂譜上刻下唯一 你卻永遠不懂我的心 我的舊約聖經 也沒挽回你
+窗外搖著紫色的風鈴 像你聲音在耳邊清晰 我說對你的愛早已經遠去 你 信 不 信
+我為你寫的這首歌 你聽懂了嗎 像巴赫的舊約 注定沒結局啊 我用音符雕刻的真心 你永遠不懂 古典鋼琴彈不出的 是我們的回憶 我為你寫的這首歌 你聽懂了嗎 魏瑪宮廷的月光 照不亮你的臉 舊約聖經已經沒意義 我的愛 也跟著沉入海底
+去年秋天寄出的那封信 寫著我多想與你相遇 可惜這本舊約 早已沒意義 我還在琴房裡 彈著那首曲 你已經不在這裡
+如果巴赫還在 他會不會也嘆息 寫了幾百年的樂章 換不來一句願意
+我為你寫的這首歌 你聽懂了嗎 像巴赫的舊約 注定沒結局啊 我用音符雕刻的真心 你永遠不懂 古典鋼琴彈不出的 是我們的回憶 我為你寫的這首歌 你聽懂了嗎
+留言（ 6 ） 最相關留言 所有留言
+留言（ 6 ）",2026-12-21,,AI 生成 Pop,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,16,WÏnter TEN 冬月初十,C(lose) to you,7,63,3,https://streetvoice.com/sunkiss011/songs/894368/,https://streetvoice.com/sunkiss011/,"https://akstatic.streetvoice.com/song_covers/su/nk/sunkiss011/Vriwx4eQdE8BLyPpkkCbuE.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894368.jpg,@sunkiss011,音樂人,,,,13,10,21,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,ClOSETOBLUE曖昧色,https://streetvoice.com/sunkiss011/songs/album/97326672/,,,"[Instrumental Intro — Gradual Build, No Vocals] [Verse 1] You Take The Long Way Driving Home Playing Songs I’ve Never Known City Lights Across Your Face Wish That Time Would Slow Its Pace Your Fingertips Are Close To Mine You Talk Like We Have All The Time 差一點 就相信 There’s Something More Between You And Me 再靠近一點就好 [Pre-Chorus] Come A Little Closer Don’t Let The Night Be Over You Do Something To Me [Chorus — Addictive Hook] Close To You, Close To You Ooh, Ooh, Close To You Do You Feel It, Feel It Too? Ooh, Ooh, Tell Me True Close To You, Close To You 再靠近一點就好 Blue, Blue, Close To Blue All I Do Is Dream Of You [Instrumental Break — Psychedelic Synth] [Verse 2] You Sent A Song At Half Past Two I Stayed Awake Just Thinking Of You Every Word Became A Sign Maybe I’m Just Reading Between The Lines Your Little Secrets, Your Little Smiles Keep Me Guessing Every Time 說不清 的默契 Is It Love Or Make-Believe? [Pre-Chorus] Come A Little Closer（再靠近一點） Don’t Let The Night Be Over You Do Something To 
+[Instrumental Intro — Gradual Build, No Vocals]
+[Verse 1] You Take The Long Way Driving Home Playing Songs I’ve Never Known City Lights Across Your Face Wish That Time Would Slow Its Pace
+Your Fingertips Are Close To Mine You Talk Like We Have All The Time 差一點 就相信 There’s Something More Between You And Me 再靠近一點就好
+[Pre-Chorus] Come A Little Closer Don’t Let The Night Be Over You Do Something To Me
+[Chorus — Addictive Hook] Close To You, Close To You Ooh, Ooh, Close To You Do You Feel It, Feel It Too? Ooh, Ooh, Tell Me True
+Close To You, Close To You 再靠近一點就好 Blue, Blue, Close To Blue All I Do Is Dream Of You
+[Instrumental Break — Psychedelic Synth]
+[Verse 2] You Sent A Song At Half Past Two I Stayed Awake Just Thinking Of You Every Word Became A Sign Maybe I’m Just Reading Between The Lines
+Your Little Secrets, Your Little Smiles Keep Me Guessing Every Time 說不清 的默契 Is It Love Or Make-Believe?
+[Pre-Chorus] Come A Little Closer（再靠近一點） Don’t Let The Night Be Over You Do Something To
+留言（ 3 ） 最相關留言 所有留言
+留言（ 3 ）",2026-12-20,,AI 生成 Pop ・ ClOSETOBLUE曖昧色,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,17,cmc168,《那年雪下得很輕》 |    落在青春　最美光景,11,64,9,https://streetvoice.com/cmc168/songs/894374/,https://streetvoice.com/cmc168/,"https://akstatic.streetvoice.com/song_covers/cm/c1/cmc168/249W2FUTxX3He9R6xniTmJ.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894374.jpeg,@cmc168,音樂人,新北市,2026-04-01,2026-10-01 09:46,153,64,129,,,https://www.youtube.com/channel/UCDwmdXQy8SwQUsz5u7EZkuQ,,,Folk,,,,,"[Verse 1] 那年冬天　天空很晴 山坡披著　薄薄雪景 妳在路口　回頭微笑 髮梢落著　幾片雪晶 我們踩著　雪白小徑 說著明天　說著旅行 遠方傳來　誰的笛聲 風把笑聲　吹得好輕 [Verse 2] 妳說春天　花會盛開 我說明年　一定還來 兩個身影　走過河岸 夕陽把影子　拉得好長 後來我們　各自遠行 換了城市　換了風景 偶爾想起　那年約定 心裡還有　熟悉的暖情 [Chorus] 那年雪下得很輕 落在肩頭　落在掌心 沒有太多　離別的聲音 只有風兒　輕輕吹過樹林 那年雪下得很輕 我們的夢　如此透明 多年以後　再次想起 最美的時光　還留在曾經 [Bridge] 如果時光　再次流淌 我想回到　那年操場 妳的笑聲　隨風飄揚 我們並肩　走過夕陽 [Final Chorus] 那年雪下得很輕 落在青春　最美光景 歲月帶走　年少身影 卻帶不走　曾經的約定 那年雪下得很輕 像一首歌　唱到如今 當春風吹過　熟悉山徑 我仍記得　那年的倩影 
+[Verse 1] 那年冬天　天空很晴 山坡披著　薄薄雪景 妳在路口　回頭微笑 髮梢落著　幾片雪晶
+我們踩著　雪白小徑 說著明天　說著旅行 遠方傳來　誰的笛聲 風把笑聲　吹得好輕
+[Verse 2] 妳說春天　花會盛開 我說明年　一定還來 兩個身影　走過河岸 夕陽把影子　拉得好長
+後來我們　各自遠行 換了城市　換了風景 偶爾想起　那年約定 心裡還有　熟悉的暖情
+[Chorus] 那年雪下得很輕 落在肩頭　落在掌心 沒有太多　離別的聲音 只有風兒　輕輕吹過樹林
+那年雪下得很輕 我們的夢　如此透明 多年以後　再次想起 最美的時光　還留在曾經
+[Bridge] 如果時光　再次流淌 我想回到　那年操場 妳的笑聲　隨風飄揚 我們並肩　走過夕陽
+[Final Chorus] 那年雪下得很輕 落在青春　最美光景 歲月帶走　年少身影 卻帶不走　曾經的約定
+那年雪下得很輕 像一首歌　唱到如今 當春風吹過　熟悉山徑 我仍記得　那年的倩影
+留言（ 9 ） 最相關留言 所有留言
+留言（ 9 ）",2026-12-20,,AI 生成 Folk,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,18,渏人｜YiRen,One More Christmas,4,7,6,https://streetvoice.com/yi_ren_music/songs/894603/,https://streetvoice.com/yi_ren_music/,"https://akstatic.streetvoice.com/song_covers/yi/_r/yi_ren_music/fGZecRASyibFLQTUYbXhxD.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894603.jpeg,@yi_ren_music,音樂人,,,,20,9,14,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,,,,"小時候，總想撐到天亮，看看聖誕樹下有什麼禮物。長大後，最想留住的反而是廚房裡熟悉的笑聲、有人唱走音的那一晚，還有樹旁那張沒人坐的椅子。 《One More Christmas》把願望說得很簡單：願我們愛的人都在身旁，等十二月再來，還能一起過一個像今晚這樣的聖誕節。 【中英對照歌詞】 I remember Christmas as a child (我記得小時候的聖誕節) Every little thing could make me smile (一點小事就能讓我笑) Every little thing could make me smile (一點小事就能讓我笑) Trying hard to stay awake all night (努力撐著一整夜不睡) Waiting for the morning light (等著天亮) Running down the stairs at break of day (天一亮，我就跑下樓) Wondering what Santa brought my way (猜聖誕老人帶了什麼給我) Back when wishes all seemed to come true (那時的願望彷彿都能成真) And every Christmas felt brand new (每個聖誕節都像第一次一樣新鮮) Now the years have come and gone (如今一年又一年過去) Some things change, but love lives on (有些事變了，愛卻還在) And the older that I grow (年紀越長) There's one thing I've come to know (我越明白一件事) Merry Christmas, Merry Christmas (聖誕快樂，聖誕快樂) There's just one wish I have tonight (今晚我只有一個願望) Not for presents underneath the tree (不是想要樹下的禮物) But for the ones I love here by my side (只想讓我愛的人都在身旁) Merry Christmas, Merry Christmas (聖誕快樂，聖誕快樂) May every heart find its way home (願每顆心都找得到回家的路) And when December comes around again (等十二月再來的時候) I hope we're all together (但願我們還能聚在一起) For one more Christmas like this one (再過一個像今晚這樣的聖誕節) The kitchen's filled with familiar sounds (廚房裡滿是熟悉的聲音) Old stories make us laugh out loud (老故事還是逗得我們哈哈大笑) Someone's singing slightly out of tune (有人唱歌有點走音) While Christmas lights fill up the room (聖誕燈照亮了整間屋子) One chair sits empty by the tree (樹旁有一把空著的椅子) Still holding Christmas memories (還留著往年聖誕節的回憶) We raise a glass to those we miss (我們舉杯，敬想念的人) And all the love they left us with (也敬他們留給我們的愛) Another year has come and gone (又過了一年) And still the Christmas lights shine on (聖誕燈依然亮著) I look around and realize (我環顧四周，才明白) How much these moments mean tonight (今晚這些時刻有多珍貴) Merry Christmas, Merry Christmas (聖誕快樂，聖誕快樂) There's just one wish I have tonight (今晚我只有一個願望) Not for presents underneath the tree (不是想要樹下的禮物) But for the ones I love here by my side (只想讓我愛的人都在身旁) Merry Christmas, Merry Christmas (聖誕快樂，聖誕快樂) May every heart find its way home (願每顆心都找得到回家的路) And when December comes around again (等十二月再來的時候) I hope we're all together (但願我們還能聚在一起) For one more Christmas like this one (再過一個像今晚這樣的聖誕節) If I could make this moment stay (如果能留住這一刻) I'd hold the world right here today (我願世界就停在今天) The voices, laughter, love we share (那些說話聲、笑聲，還有我們分享的愛) The little things that brought us here (以及一路把我們帶到這裡的小事) And if the years should take us far (即使歲月讓我們各奔遠方) You'll always have a place in my heart (我心裡永遠有你的位置) Wherever life may lead us next (不管往後的日子把我們帶去哪裡) May love be with us every step (願愛一路與我們同行) Merry Christmas, Merry Christmas (聖誕快樂，聖誕快樂) There's just one wish I have tonight (今晚我只有一個願望) Not for presents underneath the tree (不是想要樹下的禮物) But for the ones I love here by my side (只想讓我愛的人都在身旁) Merry Christmas, Merry Christmas (聖誕快樂，聖誕快樂) May every heart find its way home (願每顆心都找得到回家的路) And when December comes around again (等十二月再來的時候) I hope we're all together (但願我們還能聚在一起) For one more Christmas like this one (再過一個像今晚這樣的聖誕節) One more Christmas (再過一個聖誕節) One more night like this (再有一個像今晚這樣的夜晚) With the ones I love (和我愛的人在一起) That's my Christmas wish (這就是我的聖誕願望) 
+小時候，總想撐到天亮，看看聖誕樹下有什麼禮物。長大後，最想留住的反而是廚房裡熟悉的笑聲、有人唱走音的那一晚，還有樹旁那張沒人坐的椅子。
+《One More Christmas》把願望說得很簡單：願我們愛的人都在身旁，等十二月再來，還能一起過一個像今晚這樣的聖誕節。
+【中英對照歌詞】
+I remember Christmas as a child (我記得小時候的聖誕節) Every little thing could make me smile (一點小事就能讓我笑) Every little thing could make me smile (一點小事就能讓我笑) Trying hard to stay awake all night (努力撐著一整夜不睡) Waiting for the morning light (等著天亮) Running down the stairs at break of day (天一亮，我就跑下樓) Wondering what Santa brought my way (猜聖誕老人帶了什麼給我) Back when wishes all seemed to come true (那時的願望彷彿都能成真) And every Christmas felt brand new (每個聖誕節都像第一次一樣新鮮)
+Now the years have come and gone (如今一年又一年過去) Some things change, but love lives on (有些事變了，愛卻還在) And the older that I grow (年紀越長) There's one thing I've come to know (我越明白一件事)
+Merry Christmas, Merry Christmas (聖誕快樂，聖誕快樂) There's just one wish I have tonight (今晚我只有一個願望) Not for presents underneath the tree (不是想要樹下的禮物) But for the ones I love here by my side (只想讓我愛的人都在身旁) Merry Christmas, Merry Christmas (聖誕快樂，聖誕快樂) May every heart find its way home (願每顆心都找得到回家的路) And when December comes around again (等十二月再來的時候) I hope we're all together (但願我們還能聚在一起) For one more Christmas like this one (再過一個像今晚這樣的聖誕節)
+The kitchen's filled with familiar sounds (廚房裡滿是熟悉的聲音) Old stories make us laugh out loud (老故事還是逗得我們哈哈大笑) Someone's singing slightly out of tune (有人唱歌有點走音) While Christmas lights fill up the room (聖誕燈照亮了整間屋子) One chair sits empty by the tree (樹旁有一把空著的椅子) Still holding Christmas memories (還留著往年聖誕節的回憶) We raise a glass to those we miss (我們舉杯，敬想念的人) And all the love they left us with (也敬他們留給我們的愛)
+Another year has come and gone (又過了一年) And still the Christmas lights shine on (聖誕燈依然亮著) I look around and realize (我環顧四周，才明白) How much these moments mean tonight (今晚這些時刻有多珍貴)
+Merry Christmas, Merry Christmas (聖誕快樂，聖誕快樂) There's just one wish I have tonight (今晚我只有一個願望) Not for presents underneath the tree (不是想要樹下的禮物) But for the ones I love here by my side (只想讓我愛的人都在身旁) Merry Christmas, Merry Christmas (聖誕快樂，聖誕快樂) May every heart find its way home (願每顆心都找得到回家的路) And when December comes around again (等十二月再來的時候) I hope we're all together (但願我們還能聚在一起) For one more Christmas like this one (再過一個像今晚這樣的聖誕節)
+If I could make this moment stay (如果能留住這一刻) I'd hold the world right here today (我願世界就停在今天) The voices, laughter, love we share (那些說話聲、笑聲，還有我們分享的愛) The little things that brought us here (以及一路把我們帶到這裡的小事) And if the years should take us far (即使歲月讓我們各奔遠方) You'll always have a place in my heart (我心裡永遠有你的位置) Wherever life may lead us next (不管往後的日子把我們帶去哪裡) May love be with us every step (願愛一路與我們同行)
+Merry Christmas, Merry Christmas (聖誕快樂，聖誕快樂) There's just one wish I have tonight (今晚我只有一個願望) Not for presents underneath the tree (不是想要樹下的禮物) But for the ones I love here by my side (只想讓我愛的人都在身旁) Merry Christmas, Merry Christmas (聖誕快樂，聖誕快樂) May every heart find its way home (願每顆心都找得到回家的路) And when December comes around again (等十二月再來的時候) I hope we're all together (但願我們還能聚在一起) For one more Christmas like this one (再過一個像今晚這樣的聖誕節)
+One more Christmas (再過一個聖誕節) One more night like this (再有一個像今晚這樣的夜晚) With the ones I love (和我愛的人在一起) That's my Christmas wish (這就是我的聖誕願望)","動態歌詞
+I remember Christmas as a child / Every little thing could make me smile / Every little thing could make me smile (記得童年過聖誕，一點小事就能讓我笑) Trying hard to stay awake all night Waiting for the morning light (整夜撐著不睡，只等天亮) Running down the stairs at break of day Wondering what Santa brought my way Back when wishes all seemed to come true And every Christmas felt brand new (天一亮就跑下樓，猜聖誕老人送了什麼；那時願望彷彿都會成真，每年聖誕都新鮮) Now the years have come and gone Some things change, but love lives on And the older that I grow There's one thing I've come to know (歲月過去，事物會變，愛還在；長大後，我慢慢懂了一件事) Merry Christmas, Merry Christmas There's just one wish I have tonight (聖誕快樂，今晚我只有一個願望) Not for presents underneath the tree But for the ones I love here by my side (不要樹下的禮物，只要愛的人在身旁) Merry Christmas, Merry Christmas May every heart find its way home (聖誕快樂，願每顆心都找到回家的路) And when December comes around again I hope we're all together For one more Christmas like this one (等十二月再來，但願我們還能團聚過聖誕) The kitchen's filled with familiar sounds Old stories make us laugh out loud Someone's singing slightly out of tune While Christmas lights fill up the room (廚房聲音熟悉，老故事逗笑大家；有人唱走音，聖誕燈照亮整間屋) One chair sits empty by the tree Still holding Christmas memories We raise a glass to those we miss And all the love they left us with (樹旁空椅子，留著昔日聖誕的回憶；舉杯敬想念的人，也敬他們留下的愛) Another year has come and gone And still the Christmas lights shine on I look around and realize How much these moments mean tonight (又過一年，聖誕燈依然亮著；環顧四周，才懂得今晚有多珍貴) Merry Christmas, Merry Christmas There's just one wish I have tonight (聖誕快樂，今晚我只有一個願望) Not for presents underneath the tree But for the ones I love here by my side (不要樹下的禮物，只要愛的人在身旁) Merry Christmas, Merry Christmas May every heart find its way home (聖誕快樂，願每顆心都找到回家的路) And when December comes around again I hope we're all together For one more Christmas like this one (等十二月再來，但願我們還能團聚過聖誕) If I could make this moment stay I'd hold the world right here today The voices, laughter, love we share The little things that brought us here (如果能留住此刻，願世界就停在今天；說話聲、笑聲和愛，還有一路走來的小事) And if the years should take us far You'll always have a place in my heart Wherever life may lead us next May love be with us every step (即使歲月讓我們遠離，心裡永遠有你；不論往哪裡去，願愛一路相伴) Merry Christmas, Merry Christmas There's just one wish I have tonight (聖誕快樂，今晚我只有一個願望) Not for presents underneath the tree But for the ones I love here by my side (不要樹下的禮物，只要愛的人在身旁) Merry Christmas, Merry Christmas May every heart find its way home (聖誕快樂，願每顆心都找到回家的路) And when December comes around again I hope we're all together For one more Christmas like this one (等十二月再來，但願我們還能團聚過聖誕) One more Christmas One more night like this With the ones I love That's my Christmas wish (再過一個聖誕，再有一個像今晚的夜；和愛的人在一起，就是我的聖誕願望) 
+I remember Christmas as a child / Every little thing could make me smile / Every little thing could make me smile (記得童年過聖誕，一點小事就能讓我笑) Trying hard to stay awake all night Waiting for the morning light (整夜撐著不睡，只等天亮) Running down the stairs at break of day Wondering what Santa brought my way Back when wishes all seemed to come true And every Christmas felt brand new (天一亮就跑下樓，猜聖誕老人送了什麼；那時願望彷彿都會成真，每年聖誕都新鮮) Now the years have come and gone Some things change, but love lives on And the older that I grow There's one thing I've come to know (歲月過去，事物會變，愛還在；長大後，我慢慢懂了一件事) Merry Christmas, Merry Christmas There's just one wish I have tonight (聖誕快樂，今晚我只有一個願望) Not for presents underneath the tree But for the ones I love here by my side (不要樹下的禮物，只要愛的人在身旁) Merry Christmas, Merry Christmas May every heart find its way home (聖誕快樂，願每顆心都找到回家的路) And when December comes around again I hope we're all together For one more Christmas like this one (等十二月再來，但願我們還能團聚過聖誕) The kitchen's filled with familiar sounds Old stories make us laugh out loud Someone's singing slightly out of tune While Christmas lights fill up the room (廚房聲音熟悉，老故事逗笑大家；有人唱走音，聖誕燈照亮整間屋) One chair sits empty by the tree Still holding Christmas memories We raise a glass to those we miss And all the love they left us with (樹旁空椅子，留著昔日聖誕的回憶；舉杯敬想念的人，也敬他們留下的愛) Another year has come and gone And still the Christmas lights shine on I look around and realize How much these moments mean tonight (又過一年，聖誕燈依然亮著；環顧四周，才懂得今晚有多珍貴) Merry Christmas, Merry Christmas There's just one wish I have tonight (聖誕快樂，今晚我只有一個願望) Not for presents underneath the tree But for the ones I love here by my side (不要樹下的禮物，只要愛的人在身旁) Merry Christmas, Merry Christmas May every heart find its way home (聖誕快樂，願每顆心都找到回家的路) And when December comes around again I hope we're all together For one more Christmas like this one (等十二月再來，但願我們還能團聚過聖誕) If I could make this moment stay I'd hold the world right here today The voices, laughter, love we share The little things that brought us here (如果能留住此刻，願世界就停在今天；說話聲、笑聲和愛，還有一路走來的小事) And if the years should take us far You'll always have a place in my heart Wherever life may lead us next May love be with us every step (即使歲月讓我們遠離，心裡永遠有你；不論往哪裡去，願愛一路相伴) Merry Christmas, Merry Christmas There's just one wish I have tonight (聖誕快樂，今晚我只有一個願望) Not for presents underneath the tree But for the ones I love here by my side (不要樹下的禮物，只要愛的人在身旁) Merry Christmas, Merry Christmas May every heart find its way home (聖誕快樂，願每顆心都找到回家的路) And when December comes around again I hope we're all together For one more Christmas like this one (等十二月再來，但願我們還能團聚過聖誕) One more Christmas One more night like this With the ones I love That's my Christmas wish (再過一個聖誕，再有一個像今晚的夜；和愛的人在一起，就是我的聖誕願望)
+留言（ 6 ） 最相關留言 所有留言
+留言（ 6 ）",2026-12-22,,AI 生成 Pop,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,19,tackey747,[阿里山的春天燒烙日頭],4,180,0,https://streetvoice.com/tackey747/songs/893286/,https://streetvoice.com/tackey747/,"https://akstatic.streetvoice.com/song_covers/ta/ck/tackey747/Zv2jBGigoMuFwRWXmHz7Jk.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/893286.jpeg,@tackey747,音樂人,,,,262,17,,,,https://www.youtube.com/user/StreetVoiceTV,,,Singer / Songwriter,,,,"【阿里山的春日暖陽】 #阿里山音樂  #度假音樂  #Alishan music  #vacation music 
+【阿里山的春日暖陽】 #阿里山音樂  #度假音樂  #Alishan music  #vacation music","春天的燒烙日頭 透早的山風 吹來一絲絲仔涼涼 吹散規心肝的鬱卒 恬恬仔放下剛作的啊力 踏出輕鬆的跤步 規身軀休閒的搭扮 白哇套配古阿褲 烏布欸參棉仔求套 紅林巾配白花膨紗伯 烏色雙金頭揹仔頂懸 縛一粒刺規仔氣球 輕輕仔 慢慢仔咧幌 金黃的更甩灑落魂海參山崙 搞織出予人閉氣的壯闊風景 就佇這个時陣 魂海親像海湧按呢翻湧跪來 翠麗的山崙佇魂霧當中弱穩弱現 比風吹過地拿的刷刷聲 清香甘甜的哥穿疊 食起來軟軟的地燙笨 剛單大實拄仔好 這款的比好 步道走過紅檜樹林仔內底 款著山茫 聽著厝內人開幹 無趕時逛的踏實感 真正足難第 連空氣攏戴著淡淡的甜 恬恬仔留佇遮 這是我行春參厝內人散撥的辟刻 安靜溫柔的北伴 佇心肝底恬恬仔虧灰 深深喘氣 慢慢仔放三 這倒是上媠的時光 只要有厝內人佇身邊 平凡的每一跤步 攏是幸唬感 平凡的每一跤步 攏是幸唬感 
+春天的燒烙日頭 透早的山風 吹來一絲絲仔涼涼 吹散規心肝的鬱卒 恬恬仔放下剛作的啊力 踏出輕鬆的跤步 規身軀休閒的搭扮 白哇套配古阿褲 烏布欸參棉仔求套 紅林巾配白花膨紗伯 烏色雙金頭揹仔頂懸 縛一粒刺規仔氣球 輕輕仔 慢慢仔咧幌 金黃的更甩灑落魂海參山崙 搞織出予人閉氣的壯闊風景 就佇這个時陣 魂海親像海湧按呢翻湧跪來 翠麗的山崙佇魂霧當中弱穩弱現 比風吹過地拿的刷刷聲 清香甘甜的哥穿疊 食起來軟軟的地燙笨 剛單大實拄仔好 這款的比好 步道走過紅檜樹林仔內底 款著山茫 聽著厝內人開幹 無趕時逛的踏實感 真正足難第 連空氣攏戴著淡淡的甜 恬恬仔留佇遮 這是我行春參厝內人散撥的辟刻 安靜溫柔的北伴 佇心肝底恬恬仔虧灰 深深喘氣 慢慢仔放三 這倒是上媠的時光 只要有厝內人佇身邊 平凡的每一跤步 攏是幸唬感 平凡的每一跤步 攏是幸唬感
+留言（ 0 ） 最相關留言 所有留言
+留言（ 0 ）",2026-12-22,,AI 生成 Singer / Songwriter,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,20,sagemwolf,《我的精神科醫生是一隻貓：第二集，街上的正常人》,14,23,2,https://streetvoice.com/sagemwolf/songs/894391/,https://streetvoice.com/sagemwolf/,"https://akstatic.streetvoice.com/profile_images/sa/ge/sagemwolf/fhxfMnBJKu5xUEpSXFrnQf.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894391.jpeg,@sagemwolf,音樂人,,,,41,38,52,,,https://www.youtube.com/user/StreetVoiceTV,,,World,深夜伴聽,https://streetvoice.com/sagemwolf/songs/album/97326669/,,"《我的精神科醫生是一隻貓：第二集，街上的正常人》 一個精神病患，帶著會說話的黑貓走上街頭。 他想尋找正常人，卻發現每個人都有自己的荒唐。 究竟誰才是真正的病人？ 一段超現實的黑色幽默，帶你重新認識這個世界。 
+《我的精神科醫生是一隻貓：第二集，街上的正常人》
+一個精神病患，帶著會說話的黑貓走上街頭。
+他想尋找正常人，卻發現每個人都有自己的荒唐。
+究竟誰才是真正的病人？
+一段超現實的黑色幽默，帶你重新認識這個世界。","歡迎收聽。 今晚，繼續說那個男人和黑貓的故事。 這一次，他們離開精神病院，來到街上。 他想知道，外面的世界究竟有多少正常人。 【正文】 早上，我帶著黑貓走上街頭。 街上的人很多。 每個人都低著頭，看著手機。 我問黑貓： 「他們在看什麼？」 牠說： 「在看別人的生活。人總愛把別人的日子拿來照自己的空。」 我問： 「那自己的生活呢？」 牠說： 「人往往先學會旁觀，才開始承認自己也在活著。」 我們走進一家咖啡店。 一個男人坐在角落，面前放著咖啡。 他一直看手機，咖啡早就涼了。 我問他： 「先生，你不喝嗎？」 他說： 「我在等一個重要訊息。」 我問： 「等多久了？」 他說： 「三年。」 我看著黑貓。 牠說： 「有些人不是在等消息，是在等一句能替自己作證的話。沒有那句話，日子就像沒蓋章的文件，誰都不肯承認它有效。」 中午，我們遇見一位老人。 他坐在公園裡，旁邊放著一張舊照片。 我問他在等誰。 他說： 「等我太太。」 我問： 「她去哪裡了？」 老人笑了笑。 「她已經走了十年。」 我不知道該說什麼。 黑貓輕輕跳上長椅。 牠沒有說話。 這是我第一次覺得，沉默也可以是一種安慰。 傍晚，我們遇見一位穿白袍的醫師。 他看著我，問： 「先生，你是不是有精神方面的問題？」 我說： 「是的，我的醫生是一隻貓。」 醫師笑了。 黑貓突然開口： 「人很奇怪，白天把痛苦排進行事曆，晚上再把自己當成沒事。久了，連靈魂都學會按時打卡，然後安靜地失蹤。」 醫師的笑容消失了。 我趕緊帶著黑貓離開。 走到天橋時，牠突然停下腳步。 前面站著一個熟悉的人。 是我們精神病院的主治醫師。 他看著我說： 「我辭職了。」 我問： 「為什麼？」 他低聲回答： 「因為最近，我也開始聽見有人跟我說話。」 我看了看他。 又看了看黑貓。 黑貓慢慢地說： 「也許不是你壞掉了，是你終於開始聽見自己。這種事不體面，也不熱鬧，可真正重要的領悟，通常都不會排隊進場。」 【結尾感想】 我一直以為，精神病院裡住著不正常的人。 直到走上街頭才發現。 有人把孤獨藏在忙碌裡。 有人把悲傷藏在笑容裡。 也有人明明不快樂，卻每天告訴別人自己很好。 或許正常與不正常之間，只隔著一扇門。 而那扇門，有時候根本沒有鎖。 就在這時候，主治醫師從口袋裡拿出一張照片。 照片裡，竟然還有另一隻黑貓。 牠脖子上掛著一張醫師識別證，上面寫著「首席心理治療師」。 我的黑貓突然緊張起來。 牠低聲說： 「糟了，真理有時候會穿白袍來上班，而且牠看起來比我更懂得安靜。」 【待續】 
+歡迎收聽。
+今晚，繼續說那個男人和黑貓的故事。
+這一次，他們離開精神病院，來到街上。
+他想知道，外面的世界究竟有多少正常人。
+【正文】
+早上，我帶著黑貓走上街頭。
+街上的人很多。
+每個人都低著頭，看著手機。
+我問黑貓：
+「他們在看什麼？」
+牠說：
+「在看別人的生活。人總愛把別人的日子拿來照自己的空。」
+我問：
+「那自己的生活呢？」
+牠說：
+「人往往先學會旁觀，才開始承認自己也在活著。」
+我們走進一家咖啡店。
+一個男人坐在角落，面前放著咖啡。
+他一直看手機，咖啡早就涼了。
+我問他：
+「先生，你不喝嗎？」
+他說：
+「我在等一個重要訊息。」
+我問：
+「等多久了？」
+他說：
+「三年。」
+我看著黑貓。
+牠說：
+「有些人不是在等消息，是在等一句能替自己作證的話。沒有那句話，日子就像沒蓋章的文件，誰都不肯承認它有效。」
+中午，我們遇見一位老人。
+他坐在公園裡，旁邊放著一張舊照片。
+我問他在等誰。
+他說：
+「等我太太。」
+我問：
+「她去哪裡了？」
+老人笑了笑。
+「她已經走了十年。」
+我不知道該說什麼。
+黑貓輕輕跳上長椅。
+牠沒有說話。
+這是我第一次覺得，沉默也可以是一種安慰。
+傍晚，我們遇見一位穿白袍的醫師。
+他看著我，問：
+「先生，你是不是有精神方面的問題？」
+我說：
+「是的，我的醫生是一隻貓。」
+醫師笑了。
+黑貓突然開口：
+「人很奇怪，白天把痛苦排進行事曆，晚上再把自己當成沒事。久了，連靈魂都學會按時打卡，然後安靜地失蹤。」
+醫師的笑容消失了。
+我趕緊帶著黑貓離開。
+走到天橋時，牠突然停下腳步。
+前面站著一個熟悉的人。
+是我們精神病院的主治醫師。
+他看著我說：
+「我辭職了。」
+我問：
+「為什麼？」
+他低聲回答：
+「因為最近，我也開始聽見有人跟我說話。」
+我看了看他。
+又看了看黑貓。
+黑貓慢慢地說：
+「也許不是你壞掉了，是你終於開始聽見自己。這種事不體面，也不熱鬧，可真正重要的領悟，通常都不會排隊進場。」
+【結尾感想】
+我一直以為，精神病院裡住著不正常的人。
+直到走上街頭才發現。
+有人把孤獨藏在忙碌裡。
+有人把悲傷藏在笑容裡。
+也有人明明不快樂，卻每天告訴別人自己很好。
+或許正常與不正常之間，只隔著一扇門。
+而那扇門，有時候根本沒有鎖。
+就在這時候，主治醫師從口袋裡拿出一張照片。
+照片裡，竟然還有另一隻黑貓。
+牠脖子上掛著一張醫師識別證，上面寫著「首席心理治療師」。
+我的黑貓突然緊張起來。
+牠低聲說：
+「糟了，真理有時候會穿白袍來上班，而且牠看起來比我更懂得安靜。」
+【待續】
+留言（ 2 ） 最相關留言 所有留言
+留言（ 2 ）",2026-12-20,,AI 生成 World ・ 深夜伴聽,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,21,tackey747,[阿里山的春日暖陽],3,44,0,https://streetvoice.com/tackey747/songs/892965/,https://streetvoice.com/tackey747/,"https://akstatic.streetvoice.com/song_covers/ta/ck/tackey747/M8XLLCjt29BZEUz7pS9nVy.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/892965.jpeg,@tackey747,音樂人,,,,262,17,,,,https://www.youtube.com/user/StreetVoiceTV,,,Singer / Songwriter,,,,"【阿里山的春日暖陽】 #阿里山音樂  #度假音樂  #Alishan music  #vacation music 
+【阿里山的春日暖陽】 #阿里山音樂  #度假音樂  #Alishan music  #vacation music","春日的暖陽 清晨的山風 拂來一絲微涼 吹散滿心煩惱 悄悄卸下工作的壓力 邁開輕鬆的步伐 一身休閒裝扮 白外套牛仔褲 黑球鞋與棉手套 紅圍巾配上白花毛帽 黑色雙肩包上 繫著河豚氣球 輕輕地 慢慢地搖晃著 金黃光芒灑落雲海與山巒 交織出屏息的壯闊景致 就在這一刻 雲海如波濤般翻湧而至 翠綠山巒在雲霧間若隱若現 微風拂過竹林的沙沙聲響 清香甘醇的高山茶 口感軟糯的竹筒飯 簡單踏實剛剛好 這樣的美好 靜靜留在這裡 步道穿梭紅檜巨木林間 看著山嵐 聽著家人聊天 不趕時間的踏實感 真的很難得 連空氣都帶著淡淡的甜 翠綠山巒在雲霧間若隱若現 微風拂過竹林的沙沙聲響 清香甘醇的高山茶 口感軟糯的竹筒飯 簡單踏實剛剛好 這樣的美好 靜靜留在這裡 這是我走春與家人散步的片刻 安靜溫柔的陪伴 在心中悄悄綻放 深深呼吸 慢慢放鬆 這就是最美的時光 只要有家人在身邊 平凡的每一步 
+春日的暖陽 清晨的山風 拂來一絲微涼 吹散滿心煩惱 悄悄卸下工作的壓力 邁開輕鬆的步伐 一身休閒裝扮 白外套牛仔褲 黑球鞋與棉手套 紅圍巾配上白花毛帽 黑色雙肩包上 繫著河豚氣球 輕輕地 慢慢地搖晃著 金黃光芒灑落雲海與山巒 交織出屏息的壯闊景致 就在這一刻 雲海如波濤般翻湧而至 翠綠山巒在雲霧間若隱若現 微風拂過竹林的沙沙聲響 清香甘醇的高山茶 口感軟糯的竹筒飯 簡單踏實剛剛好 這樣的美好 靜靜留在這裡 步道穿梭紅檜巨木林間 看著山嵐 聽著家人聊天 不趕時間的踏實感 真的很難得 連空氣都帶著淡淡的甜 翠綠山巒在雲霧間若隱若現 微風拂過竹林的沙沙聲響 清香甘醇的高山茶 口感軟糯的竹筒飯 簡單踏實剛剛好 這樣的美好 靜靜留在這裡 這是我走春與家人散步的片刻 安靜溫柔的陪伴 在心中悄悄綻放 深深呼吸 慢慢放鬆 這就是最美的時光 只要有家人在身邊 平凡的每一步
+留言（ 0 ） 最相關留言 所有留言
+留言（ 0 ）",2026-12-21,,AI 生成 Singer / Songwriter,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,22,WÏnter TEN 冬月初十,Close to you,5,45,0,https://streetvoice.com/sunkiss011/songs/894367/,https://streetvoice.com/sunkiss011/,"https://akstatic.streetvoice.com/song_covers/su/nk/sunkiss011/JNaH89KdapsX3LV72TVafy.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894367.jpg,@sunkiss011,音樂人,,,,13,10,21,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,ClOSETOBLUE曖昧色,https://streetvoice.com/sunkiss011/songs/album/97326672/,,,"[Instrumental Intro — Gradual Build, No Vocals] [Verse 1] You Take The Long Way Driving Home Playing Songs I’ve Never Known City Lights Across Your Face Wish That Time Would Slow Its Pace Your Fingertips Are Close To Mine You Talk Like We Have All The Time 差一點 就相信 There’s Something More Between You And Me 再靠近一點就好 [Pre-Chorus] Come A Little Closer Don’t Let The Night Be Over You Do Something To Me [Chorus — Addictive Hook] Close To You, Close To You Ooh, Ooh, Close To You Do You Feel It, Feel It Too? Ooh, Ooh, Tell Me True Close To You, Close To You 再靠近一點就好 Blue, Blue, Close To Blue All I Do Is Dream Of You [Instrumental Break — Psychedelic Synth] [Verse 2] You Sent A Song At Half Past Two I Stayed Awake Just Thinking Of You Every Word Became A Sign Maybe I’m Just Reading Between The Lines Your Little Secrets, Your Little Smiles Keep Me Guessing Every Time 說不清 的默契 Is It Love Or Make-Believe? [Pre-Chorus] Come A Little Closer（再靠近一點） Don’t Let The Night Be Over You Do Something To 
+[Instrumental Intro — Gradual Build, No Vocals]
+[Verse 1] You Take The Long Way Driving Home Playing Songs I’ve Never Known City Lights Across Your Face Wish That Time Would Slow Its Pace
+Your Fingertips Are Close To Mine You Talk Like We Have All The Time 差一點 就相信 There’s Something More Between You And Me 再靠近一點就好
+[Pre-Chorus] Come A Little Closer Don’t Let The Night Be Over You Do Something To Me
+[Chorus — Addictive Hook] Close To You, Close To You Ooh, Ooh, Close To You Do You Feel It, Feel It Too? Ooh, Ooh, Tell Me True
+Close To You, Close To You 再靠近一點就好 Blue, Blue, Close To Blue All I Do Is Dream Of You
+[Instrumental Break — Psychedelic Synth]
+[Verse 2] You Sent A Song At Half Past Two I Stayed Awake Just Thinking Of You Every Word Became A Sign Maybe I’m Just Reading Between The Lines
+Your Little Secrets, Your Little Smiles Keep Me Guessing Every Time 說不清 的默契 Is It Love Or Make-Believe?
+[Pre-Chorus] Come A Little Closer（再靠近一點） Don’t Let The Night Be Over You Do Something To
+留言（ 0 ） 最相關留言 所有留言
+留言（ 0 ）",2026-12-20,,AI 生成 Pop ・ ClOSETOBLUE曖昧色,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,23,WÏnter TEN 冬月初十,Set me free,6,71,0,https://streetvoice.com/sunkiss011/songs/894169/,https://streetvoice.com/sunkiss011/,"https://akstatic.streetvoice.com/song_covers/su/nk/sunkiss011/AE7FSTpC8yjv3uHxuqQBnU.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894169.jpg,@sunkiss011,音樂人,,,,13,10,21,,,https://www.youtube.com/user/StreetVoiceTV,,,Electronic,You are my favorite way to lose control .,https://streetvoice.com/sunkiss011/songs/album/97326658/,,,"[Intro – Ambient synth pads, faint vinyl crackle, distant heartbeat] [Verse 1] Neon fades on the edge of the floor I don’t wanna wait by an open door 我們之間未說完的秘密 在每一次呼吸裡慢慢沉寂 [Pre-Chorus] And the silence grows You hold me close, then let me go 如果愛只能停在這裡 就別再讓我迷失於你 [Chorus] Just set me free （放我自由……） [Half-Time] Don’t make me stay. A little love is not enough. [Instrumental – Dreamy Melodic Bass] [Verse 2] Broken reflections in the midnight rain Nothing to lose but a beautiful pain 我們曾是未完成的旋律 消散在霓虹夜色的縫隙裡 （夜色的縫隙裡……） （縫隙裡……） [Build-Up – Rising Synths & Cinematic Strings] Closer to goodbye, further from you Nothing left to prove, nothing left to lose Let me go, just let me go— 放開我，讓我走—— Let me go, just let me go— Ooh… ah… [Drop / Chorus] Just set me free （放我自由……） [Half-Time] Don’t make me stay. A little love is not enough. [Extended Instrumental – Melodic Bass & Soaring Strings] [Bridge – Ethereal Vocals, Soft Piano & Celestial Harmonies] I was there In the space you left behind I was there But I was never really mine [Instrumental – Sweeping Cinematic Strings] [Outro – Intimate Whisper] One last breath. 一場未醒的夢。 Set me free. 別再為我停留。 Let me go… Let me go… [Extended Instrumental – Ambient Fade Out] 
+[Intro – Ambient synth pads, faint vinyl crackle, distant heartbeat]
+[Verse 1] Neon fades on the edge of the floor I don’t wanna wait by an open door
+我們之間未說完的秘密 在每一次呼吸裡慢慢沉寂
+[Pre-Chorus] And the silence grows You hold me close, then let me go
+如果愛只能停在這裡 就別再讓我迷失於你
+[Chorus] Just set me free
+（放我自由……）
+[Half-Time] Don’t make me stay. A little love is not enough.
+[Instrumental – Dreamy Melodic Bass]
+[Verse 2] Broken reflections in the midnight rain Nothing to lose but a beautiful pain
+我們曾是未完成的旋律 消散在霓虹夜色的縫隙裡
+（夜色的縫隙裡……） （縫隙裡……）
+[Build-Up – Rising Synths & Cinematic Strings] Closer to goodbye, further from you Nothing left to prove, nothing left to lose
+Let me go, just let me go— 放開我，讓我走——
+Let me go, just let me go— Ooh… ah…
+[Drop / Chorus] Just set me free
+（放我自由……）
+[Half-Time] Don’t make me stay. A little love is not enough.
+[Extended Instrumental – Melodic Bass & Soaring Strings]
+[Bridge – Ethereal Vocals, Soft Piano & Celestial Harmonies]
+I was there In the space you left behind
+I was there But I was never really mine
+[Instrumental – Sweeping Cinematic Strings]
+[Outro – Intimate Whisper]
+One last breath. 一場未醒的夢。
+Set me free. 別再為我停留。
+Let me go… Let me go…
+[Extended Instrumental – Ambient Fade Out]
+留言（ 0 ） 最相關留言 所有留言
+留言（ 0 ）",2026-12-19,,AI 生成 Electronic ・ You are my favorite way to lose control .,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,24,WÏnter TEN 冬月初十,"Baby,good-bye(Baby,WHERE ARE U?)",5,39,3,https://streetvoice.com/sunkiss011/songs/894421/,https://streetvoice.com/sunkiss011/,"https://akstatic.streetvoice.com/song_covers/su/nk/sunkiss011/cnP6tPPCf8Kxfm5GVXNuhc.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894421.jpg,@sunkiss011,音樂人,,,,13,10,21,,,https://www.youtube.com/user/StreetVoiceTV,,,Electronic,Comedy & Tragedy,https://streetvoice.com/sunkiss011/songs/album/97326677/,,,"[Intro — Telephone Voice & Clock Ticking] [Verse 1 — Intimate, Rhythmic] Two tickets in my coat Your last unread note You said, “Wait for me.” 我還在原地。 [Pre-Chorus — Rising Melody] Eleven fifty-nine Running out of time Maybe you'll arrive. [Chorus — Addictive Hook] [Tick-tock, tick-tock time sound effects ] Baby, where are you? I'm still waiting for you. [Post-Chorus — Hypnotic Repetition] 我還在原地等你。 [Instrumental Break — Signature Synth Hook] [Verse 2 — Playful, Bitter Vocals] My coffee's turning cold Same excuses getting old 你說對不起 Something came up again. [Pre-Chorus — Emotional Build] Oh, what a lovely lie Such a perfect night [Chorus] Baby, where are you? I'm still waiting for you. [Bridge — Half-Time Beat Switch] [Sudden Silence] [Final Chorus — Melodic Transformation] Baby, goodbye to you. Nothing left to prove. [Outro — Fading Vocal Loops] Bye-bye….bye-bye…. Bye-bye…..bye-bye….. 
+[Intro — Telephone Voice & Clock Ticking]
+[Verse 1 — Intimate, Rhythmic] Two tickets in my coat Your last unread note You said, “Wait for me.”
+我還在原地。
+[Pre-Chorus — Rising Melody] Eleven fifty-nine Running out of time Maybe you'll arrive.
+[Chorus — Addictive Hook] [Tick-tock, tick-tock time sound effects ] Baby, where are you? I'm still waiting for you.
+[Post-Chorus — Hypnotic Repetition] 我還在原地等你。
+[Instrumental Break — Signature Synth Hook]
+[Verse 2 — Playful, Bitter Vocals] My coffee's turning cold Same excuses getting old
+你說對不起 Something came up again.
+[Pre-Chorus — Emotional Build] Oh, what a lovely lie Such a perfect night
+[Chorus]
+Baby, where are you? I'm still waiting for you.
+[Bridge — Half-Time Beat Switch] [Sudden Silence]
+[Final Chorus — Melodic Transformation] Baby, goodbye to you. Nothing left to prove.
+[Outro — Fading Vocal Loops] Bye-bye….bye-bye…. Bye-bye…..bye-bye…..
+留言（ 3 ） 最相關留言 所有留言
+留言（ 3 ）",2026-12-21,,AI 生成 Electronic ・ Comedy & Tragedy,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,25,cmc168,《月亮偷走耶誕節》  |     把滿天星光，藏進了世界,4,7,2,https://streetvoice.com/cmc168/songs/894655/,https://streetvoice.com/cmc168/,"https://akstatic.streetvoice.com/song_covers/cm/c1/cmc168/k9WvSyxubeCtGbu6FSC9Rx.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894655.jpeg,@cmc168,音樂人,新北市,2026-04-01,2026-10-01 09:46,153,64,129,,,https://www.youtube.com/channel/UCDwmdXQy8SwQUsz5u7EZkuQ,,,Electronic,,,,"剛好今年的耶誕夜是滿月，農曆16日。 
+剛好今年的耶誕夜是滿月，農曆16日。","[Intro] 叮叮噹　叮叮噹 今夜天空有點不一樣 雪花沒有　星星在閃亮 月亮悄悄　爬過屋頂上 [Verse 1] 街角的燈　亮了一整晚 櫥窗的雪人　笑得很燦爛 紅色的帽子　掛在門窗 孩子的願望　寫滿了月光 忽然鐘聲　停在半空中 滿街的星光　消失無蹤 抬頭才發現　月亮在偷笑 把整個耶誕　藏進了雲霄 [Pre-Chorus] 是不是月亮　也怕孤單 才把歡樂　偷偷收藏 是不是星星　也有心願 想陪誰度過　這個夜晚 [Chorus] 月亮偷走了耶誕節 把滿天星光　藏進了世界 偷走鐘聲　偷走雪片 卻偷不走　我對你的思念 月亮偷走了耶誕節 把所有願望　掛在天邊 如果今夜　奇蹟能實現 請把你送回　我的身邊 [Verse 2] 街上的人　停止了狂歡 麋鹿的腳印　留在窗台 聖誕老公公　迷失了方向 提著禮物　追著月亮 我在人海中　走過廣場 看見你的名字　閃在櫥窗 原來月亮　沒有說謊 它把最美的夢　留在遠方 [Pre-Chorus 2] 是不是月亮　知道答案 才讓時間　走得緩慢 是不是星星　替我勇敢 把沒說的話　寄給夜晚 [Final Chorus] 月亮偷走了耶誕節 卻把最美的夢　還給世界 讓每顆心　重新熱烈 讓每個明天　都有些期待 月亮偷走了耶誕節 卻把你的笑容　留在我身邊 如果奇蹟　真的能實現 願每一年　都有你陪伴 [Outro ] 叮叮噹　叮叮噹 月亮又掛回　天空中央 原來最美的　耶誕願望 不是禮物　是有人在身旁 
+[Intro] 叮叮噹　叮叮噹 今夜天空有點不一樣 雪花沒有　星星在閃亮 月亮悄悄　爬過屋頂上
+[Verse 1] 街角的燈　亮了一整晚 櫥窗的雪人　笑得很燦爛 紅色的帽子　掛在門窗 孩子的願望　寫滿了月光
+忽然鐘聲　停在半空中 滿街的星光　消失無蹤 抬頭才發現　月亮在偷笑 把整個耶誕　藏進了雲霄
+[Pre-Chorus] 是不是月亮　也怕孤單 才把歡樂　偷偷收藏 是不是星星　也有心願 想陪誰度過　這個夜晚
+[Chorus] 月亮偷走了耶誕節 把滿天星光　藏進了世界 偷走鐘聲　偷走雪片 卻偷不走　我對你的思念
+月亮偷走了耶誕節 把所有願望　掛在天邊 如果今夜　奇蹟能實現 請把你送回　我的身邊
+[Verse 2] 街上的人　停止了狂歡 麋鹿的腳印　留在窗台 聖誕老公公　迷失了方向 提著禮物　追著月亮
+我在人海中　走過廣場 看見你的名字　閃在櫥窗 原來月亮　沒有說謊 它把最美的夢　留在遠方
+[Pre-Chorus 2] 是不是月亮　知道答案 才讓時間　走得緩慢 是不是星星　替我勇敢 把沒說的話　寄給夜晚
+[Final Chorus] 月亮偷走了耶誕節 卻把最美的夢　還給世界 讓每顆心　重新熱烈 讓每個明天　都有些期待
+月亮偷走了耶誕節 卻把你的笑容　留在我身邊 如果奇蹟　真的能實現 願每一年　都有你陪伴
+[Outro ] 叮叮噹　叮叮噹 月亮又掛回　天空中央 原來最美的　耶誕願望 不是禮物　是有人在身旁
+留言（ 2 ） 最相關留言 所有留言
+留言（ 2 ）",2026-12-22,,AI 生成 Electronic,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,26,tackey747,[阿里山的春天燒烙日頭],2,76,0,https://streetvoice.com/tackey747/songs/893287/,https://streetvoice.com/tackey747/,"https://akstatic.streetvoice.com/song_covers/ta/ck/tackey747/gUUZyL4oP8qSxvJvkYLinW.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/893287.jpeg,@tackey747,音樂人,,,,262,17,,,,https://www.youtube.com/user/StreetVoiceTV,,,Singer / Songwriter,,,,"【阿里山的春日暖陽】 #阿里山音樂  #度假音樂  #Alishan music  #vacation music 
+【阿里山的春日暖陽】 #阿里山音樂  #度假音樂  #Alishan music  #vacation music","春天的燒烙日頭 透早的山風 吹來一絲絲仔涼涼 吹散規心肝的鬱卒 恬恬仔放下剛作的啊力 踏出輕鬆的跤步 規身軀休閒的搭扮 白哇套配古阿褲 烏布欸參棉仔求套 紅林巾配白花膨紗伯 烏色雙金頭揹仔頂懸 縛一粒刺規仔氣球 輕輕仔 慢慢仔咧幌 金黃的更甩灑落魂海參山崙 搞織出予人閉氣的壯闊風景 就佇這个時陣 魂海親像海湧按呢翻湧跪來 翠麗的山崙佇魂霧當中弱穩弱現 比風吹過地拿的刷刷聲 清香甘甜的哥穿疊 食起來軟軟的地燙笨 剛單大實拄仔好 這款的比好 步道走過紅檜樹林仔內底 款著山茫 聽著厝內人開幹 無趕時逛的踏實感 真正足難第 連空氣攏戴著淡淡的甜 恬恬仔留佇遮 這是我行春參厝內人散撥的辟刻 安靜溫柔的北伴 佇心肝底恬恬仔虧灰 深深喘氣 慢慢仔放三 這倒是上媠的時光 只要有厝內人佇身邊 平凡的每一跤步 攏是幸唬感 平凡的每一跤步 攏是幸唬感 
+春天的燒烙日頭 透早的山風 吹來一絲絲仔涼涼 吹散規心肝的鬱卒 恬恬仔放下剛作的啊力 踏出輕鬆的跤步 規身軀休閒的搭扮 白哇套配古阿褲 烏布欸參棉仔求套 紅林巾配白花膨紗伯 烏色雙金頭揹仔頂懸 縛一粒刺規仔氣球 輕輕仔 慢慢仔咧幌 金黃的更甩灑落魂海參山崙 搞織出予人閉氣的壯闊風景 就佇這个時陣 魂海親像海湧按呢翻湧跪來 翠麗的山崙佇魂霧當中弱穩弱現 比風吹過地拿的刷刷聲 清香甘甜的哥穿疊 食起來軟軟的地燙笨 剛單大實拄仔好 這款的比好 步道走過紅檜樹林仔內底 款著山茫 聽著厝內人開幹 無趕時逛的踏實感 真正足難第 連空氣攏戴著淡淡的甜 恬恬仔留佇遮 這是我行春參厝內人散撥的辟刻 安靜溫柔的北伴 佇心肝底恬恬仔虧灰 深深喘氣 慢慢仔放三 這倒是上媠的時光 只要有厝內人佇身邊 平凡的每一跤步 攏是幸唬感 平凡的每一跤步 攏是幸唬感
+留言（ 0 ） 最相關留言 所有留言
+留言（ 0 ）",2026-12-22,,AI 生成 Singer / Songwriter,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,27,Sakae,"不必聲張 Verse58,59",13,69,5,https://streetvoice.com/sakae25/songs/894254/,https://streetvoice.com/sakae25/,"https://akstatic.streetvoice.com/music_albums/sa/ka/sakae25/Q3ccnxFCcXB2FiPEmL8QKq.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894254.jpeg,@sakae25,音樂人,台北市,2007-08-01,2025-06-16 14:04,67,200,66,,https://www.instagram.com/mr.sakae,https://youtube.com/@sakae_poet,,,Soundtrack / New age,法句經 ④ 花品,https://streetvoice.com/sakae25/songs/album/97325652/,,"別太早否定任何一個人， 也別太早肯定自己的修行。 🎧 Podcast EP44 ——立即收聽： 當信仰遇見不同的信仰 佛陀談智慧之光｜《法句經》第58,59偈 https://open.firstory.fm/story/cmxu4a88w078k01tc6n86frnn/platforms 這一集，佛陀以一朵從廢土堆中綻放的蓮花，為這個充滿人性矛盾的故事，留下了關於智慧與生命轉化的深刻教導。 這首歌曲是《法句經》〈花品〉的最後一首曲目，從七月到十二月，用了半年的時間從44到59偈，每一首歌都是成長的故事，也是人生的經歷。 〈花品｜專輯〉終於完成： https://streetvoice.com/sakae25/songs/album/97325652/ 願您平安、吉祥。 
+別太早否定任何一個人， 也別太早肯定自己的修行。
+🎧 Podcast EP44 ——立即收聽： 當信仰遇見不同的信仰 佛陀談智慧之光｜《法句經》第58,59偈 https://open.firstory.fm/story/cmxu4a88w078k01tc6n86frnn/platforms
+https://open.firstory.fm/story/cmxu4a88w078k01tc6n86frnn/platforms
+這一集，佛陀以一朵從廢土堆中綻放的蓮花，為這個充滿人性矛盾的故事，留下了關於智慧與生命轉化的深刻教導。
+這首歌曲是《法句經》〈花品〉的最後一首曲目，從七月到十二月，用了半年的時間從44到59偈，每一首歌都是成長的故事，也是人生的經歷。
+〈花品｜專輯〉終於完成： https://streetvoice.com/sakae25/songs/album/97325652/
+https://streetvoice.com/sakae25/songs/album/97325652/
+願您平安、吉祥。","Atirocati paññāya Paññāya 我生於泥 何必　自許　芬芳 無執 花　靜靜　開著 不必聲張 不必聲張 Yathā saṅkāradhānasmiṃ ujjhitasmiṃ mahāpathe padumaṃ tattha jāyetha sucigandhaṃ manoramaṃ 58偈中譯： 就如同在路旁被人丟棄的廢土堆中， 也能綻放出清香芬芳、 令人心生歡喜的蓮花。 ／ Evaṃ saṅkārabhūtesu andhabhūte puthujjane atirocati paññāya Sammāsambuddhasāvako 59偈中譯： 同樣地， 在受無明蒙蔽的凡夫眾生之中， 正等正覺者的弟子， 以智慧綻放出超越凡俗的光芒。 ／ 我生於泥 何必　自許　芬芳 無執 花　靜靜　開著 不必聲張 不必聲張 Padumaṃ tattha jāyetha Sucigandhaṃ manoramaṃ Atirocati paññāya Sammāsambuddhasāvako 我生於泥 何必　自許　芬芳 無執 花　靜靜　開著 不必聲張 不必聲張 Atirocati paññāya Paññāya ( 以智慧而光耀 ) 
+Atirocati paññāya Paññāya
+我生於泥 何必　自許　芬芳 無執 花　靜靜　開著 不必聲張 不必聲張
+Yathā saṅkāradhānasmiṃ ujjhitasmiṃ mahāpathe padumaṃ tattha jāyetha sucigandhaṃ manoramaṃ 58偈中譯： 就如同在路旁被人丟棄的廢土堆中， 也能綻放出清香芬芳、 令人心生歡喜的蓮花。
+／
+Evaṃ saṅkārabhūtesu andhabhūte puthujjane atirocati paññāya Sammāsambuddhasāvako 59偈中譯： 同樣地， 在受無明蒙蔽的凡夫眾生之中， 正等正覺者的弟子， 以智慧綻放出超越凡俗的光芒。
+／
+我生於泥 何必　自許　芬芳 無執 花　靜靜　開著 不必聲張 不必聲張
+Padumaṃ tattha jāyetha Sucigandhaṃ manoramaṃ
+Atirocati paññāya Sammāsambuddhasāvako
+我生於泥 何必　自許　芬芳 無執 花　靜靜　開著 不必聲張 不必聲張
+Atirocati paññāya Paññāya ( 以智慧而光耀 )
+留言（ 5 ） 最相關留言 所有留言
+留言（ 5 ）",2026-12-19,,AI 生成 Soundtrack / New age ・ 法句經 ④ 花品,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,28,許願WiSH,微醺少女-童心未泯 young at heart,4,5,1,https://streetvoice.com/WiSH0630/songs/894558/,https://streetvoice.com/WiSH0630/,"https://akstatic.streetvoice.com/song_covers/Wi/SH/WiSH0630/HZLwtyn8wGV3fns4NvUZDz.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894558.jpg,@WiSH0630,音樂人,桃園市,2026-01-01,,29,15,81,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,Ai樂團-微醺少女首張EP專輯-「微醺woo~zy」,https://streetvoice.com/WiSH0630/songs/album/97326679/,,"3. 《童心未泯 young at heart》— 大阪環球影城 Hello Kitty 園區 
+3. 《童心未泯 young at heart》— 大阪環球影城 Hello Kitty 園區","《童心未泯 young at heart》 他們說長大後 就不可家家酒 你和我 不成熟 讓他們非常的頭痛 小時候我常說 想要養一隻狗 卻得到一隻毛絨絨 長大的我 或許煩惱多 可我並沒有 遺忘了 那些陪伴我的傢伙 我就是要童心未泯 自行屏蔽危險 不用看大人嘴臉 和自己說自己最美 如果還有時間 就讓我多做自己一點 我可愛的笑臉 就是代表純真的名片 他們說長大後 就不可家家酒 你和我 不成熟 讓他們非常的頭痛 小時候我常說 想要養一隻狗 卻得到一隻毛絨絨 長大的我 或許煩惱多 可我並沒有 遺忘了 那些陪伴我的傢伙 我就是要童心未泯 自行屏蔽危險 不用看大人嘴臉 和自己說自己最美 如果還有時間 就讓我多做自己一點 我可愛的笑臉 就是代表純真的名片 一起跳舞轉圈圈 一家子團團圓圓 看見棉花糖雲朵綿綿不絕 因為這都是我們努力不懈 展現的一切 我就是要童心未泯 自行屏蔽危險 不用看大人嘴臉 和自己說自己最美 如果還有時間 就讓我多做自己一點 我可愛的笑臉 就是代表純真的名片 如果還有時間 就讓我多做自己一點 我可愛的笑臉 就是代表純真的名片 
+《童心未泯 young at heart》
+他們說長大後 就不可家家酒 你和我 不成熟 讓他們非常的頭痛
+小時候我常說 想要養一隻狗 卻得到一隻毛絨絨
+長大的我 或許煩惱多 可我並沒有 遺忘了 那些陪伴我的傢伙
+我就是要童心未泯 自行屏蔽危險 不用看大人嘴臉 和自己說自己最美
+如果還有時間 就讓我多做自己一點 我可愛的笑臉 就是代表純真的名片
+他們說長大後 就不可家家酒 你和我 不成熟 讓他們非常的頭痛
+小時候我常說 想要養一隻狗 卻得到一隻毛絨絨
+長大的我 或許煩惱多 可我並沒有 遺忘了 那些陪伴我的傢伙
+我就是要童心未泯 自行屏蔽危險 不用看大人嘴臉 和自己說自己最美
+如果還有時間 就讓我多做自己一點 我可愛的笑臉 就是代表純真的名片
+一起跳舞轉圈圈 一家子團團圓圓 看見棉花糖雲朵綿綿不絕 因為這都是我們努力不懈 展現的一切
+我就是要童心未泯 自行屏蔽危險 不用看大人嘴臉 和自己說自己最美
+如果還有時間 就讓我多做自己一點 我可愛的笑臉 就是代表純真的名片
+如果還有時間 就讓我多做自己一點 我可愛的笑臉 就是代表純真的名片
+留言（ 1 ） 最相關留言 所有留言
+留言（ 1 ）",2026-12-21,,AI 生成 Pop ・ Ai樂團-微醺少女首張EP專輯-「微醺woo~zy」,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,29,tackey747,[阿里山的春日暖陽],5,139,0,https://streetvoice.com/tackey747/songs/892964/,https://streetvoice.com/tackey747/,"https://akstatic.streetvoice.com/song_covers/ta/ck/tackey747/C8RbhbZBUTJbfwtuDjmbhF.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/892964.jpeg,@tackey747,音樂人,,,,262,17,,,,https://www.youtube.com/user/StreetVoiceTV,,,Singer / Songwriter,,,,"【阿里山的春日暖陽】 #阿里山音樂  #度假音樂  #Alishan music  #vacation music 
+【阿里山的春日暖陽】 #阿里山音樂  #度假音樂  #Alishan music  #vacation music","春日的暖陽 清晨的山風 拂來一絲微涼 吹散滿心煩惱 悄悄卸下工作的壓力 邁開輕鬆的步伐 一身休閒裝扮 白外套牛仔褲 黑球鞋與棉手套 紅圍巾配上白花毛帽 黑色雙肩包上 繫著河豚氣球 輕輕地 慢慢地搖晃著 金黃光芒灑落雲海與山巒 交織出屏息的壯闊景致 就在這一刻 雲海如波濤般翻湧而至 翠綠山巒在雲霧間若隱若現 微風拂過竹林的沙沙聲響 清香甘醇的高山茶 口感軟糯的竹筒飯 簡單踏實剛剛好 這樣的美好 靜靜留在這裡 步道穿梭紅檜巨木林間 看著山嵐 聽著家人聊天 不趕時間的踏實感 真的很難得 連空氣都帶著淡淡的甜 翠綠山巒在雲霧間若隱若現 微風拂過竹林的沙沙聲響 清香甘醇的高山茶 口感軟糯的竹筒飯 簡單踏實剛剛好 這樣的美好 靜靜留在這裡 這是我走春與家人散步的片刻 安靜溫柔的陪伴 在心中悄悄綻放 深深呼吸 慢慢放鬆 這就是最美的時光 只要有家人在身邊 平凡的每一步 
+春日的暖陽 清晨的山風 拂來一絲微涼 吹散滿心煩惱 悄悄卸下工作的壓力 邁開輕鬆的步伐 一身休閒裝扮 白外套牛仔褲 黑球鞋與棉手套 紅圍巾配上白花毛帽 黑色雙肩包上 繫著河豚氣球 輕輕地 慢慢地搖晃著 金黃光芒灑落雲海與山巒 交織出屏息的壯闊景致 就在這一刻 雲海如波濤般翻湧而至 翠綠山巒在雲霧間若隱若現 微風拂過竹林的沙沙聲響 清香甘醇的高山茶 口感軟糯的竹筒飯 簡單踏實剛剛好 這樣的美好 靜靜留在這裡 步道穿梭紅檜巨木林間 看著山嵐 聽著家人聊天 不趕時間的踏實感 真的很難得 連空氣都帶著淡淡的甜 翠綠山巒在雲霧間若隱若現 微風拂過竹林的沙沙聲響 清香甘醇的高山茶 口感軟糯的竹筒飯 簡單踏實剛剛好 這樣的美好 靜靜留在這裡 這是我走春與家人散步的片刻 安靜溫柔的陪伴 在心中悄悄綻放 深深呼吸 慢慢放鬆 這就是最美的時光 只要有家人在身邊 平凡的每一步
+留言（ 0 ） 最相關留言 所有留言
+留言（ 0 ）",2026-12-21,,AI 生成 Singer / Songwriter,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,30,WÏnter TEN 冬月初十,Say my name［String Version］,6,52,0,https://streetvoice.com/sunkiss011/songs/894224/,https://streetvoice.com/sunkiss011/,"https://akstatic.streetvoice.com/song_covers/su/nk/sunkiss011/h2fqnfL4zxsUZhgHjEcKH9.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894224.jpg,@sunkiss011,音樂人,,,,13,10,21,,,https://www.youtube.com/user/StreetVoiceTV,,,Electronic,You are my favorite way to lose control .,https://streetvoice.com/sunkiss011/songs/album/97326658/,,,"這是沒有提供歌詞的歌曲
+留言（ 0 ） 最相關留言 所有留言
+留言（ 0 ）",2026-12-19,,AI 生成 Electronic ・ You are my favorite way to lose control .,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,31,Melodywayhome,貼著貼著,3,10,1,https://streetvoice.com/Melodywayhome/songs/894549/,https://streetvoice.com/Melodywayhome/,"https://akstatic.streetvoice.com/song_covers/Me/lo/Melodywayhome/578LtGK23nwyUGAmmbEnvC.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894549.jpg,@Melodywayhome,音樂人,,,,4,5,5,,,https://www.youtube.com/user/StreetVoiceTV,,,Electronic,,,,,"歌詞：林知微光 音樂：Melody Way Home 編排：Mel [Intro] Shh… don’t say a word 我聽見你呼吸 Closer… closer… (come a little closer to me) [Verse 1] 燈光低到只剩輪廓 你的視線在我身上游走 一步一步靠近我 像獵人鎖定了節奏 高跟鞋踩碎這夜色 香氣沿著空氣拉扯 你明知道我危險 卻還想更靠近一些 [Pre-Chorus] 指尖輕碰 微微發燙 理智慢慢開始投降 不用開口 我都懂 你想要的全寫在眼中 [Chorus] 貼著貼著 越靠越近 沒有距離 貼著貼著 連呼吸都變得著迷 貼著貼著 眼神裡全是挑釁 貼著貼著 別後退 就這樣靠近 Body to body (Stay close to me) Body to body (Stay close to me) [Rap Break] Slow down, baby, don’t lose control 看著我讓你慢慢著火 No words, no lies, just feel the flow 一步一步掉進我節奏 Midnight glow on my skin so bright 你的眼神快要失守 tonight Closer now, don’t be shy 把理性留在門外 [Verse 2] 午夜落在你的肩上 每個眼神都太滾燙 不用語言去偽裝 我們慾望都一樣 你沒動卻讓我偏移 像潮水吞沒了理性 不是世界在旋轉 是你讓我失去重心 [Dance Break] 貼著 貼著 (closer now) 貼著 貼著 (don’t back down) Body body body body (take it slow now) [Final Chorus] 貼著貼著 越靠越近 快不能呼吸 貼著貼著 整個世界只剩下你 貼著貼著 讓沉默替我們回應 貼著貼著 別後退 就這樣靠近 Body to body (Stay close to me) Body to body (Don’t let go of me) [Outro] Closer… closer… 別走…… (stay with me tonight) 
+歌詞：林知微光 音樂：Melody Way Home 編排：Mel
+[Intro] Shh… don’t say a word 我聽見你呼吸 Closer… closer… (come a little closer to me)
+[Verse 1] 燈光低到只剩輪廓 你的視線在我身上游走 一步一步靠近我 像獵人鎖定了節奏 高跟鞋踩碎這夜色 香氣沿著空氣拉扯 你明知道我危險 卻還想更靠近一些
+[Pre-Chorus] 指尖輕碰 微微發燙 理智慢慢開始投降 不用開口 我都懂 你想要的全寫在眼中
+[Chorus] 貼著貼著 越靠越近 沒有距離 貼著貼著 連呼吸都變得著迷 貼著貼著 眼神裡全是挑釁 貼著貼著 別後退 就這樣靠近 Body to body (Stay close to me) Body to body (Stay close to me)
+[Rap Break] Slow down, baby, don’t lose control 看著我讓你慢慢著火 No words, no lies, just feel the flow 一步一步掉進我節奏 Midnight glow on my skin so bright 你的眼神快要失守 tonight Closer now, don’t be shy 把理性留在門外
+[Verse 2] 午夜落在你的肩上 每個眼神都太滾燙 不用語言去偽裝 我們慾望都一樣 你沒動卻讓我偏移 像潮水吞沒了理性 不是世界在旋轉 是你讓我失去重心
+[Dance Break] 貼著 貼著 (closer now) 貼著 貼著 (don’t back down) Body body body body (take it slow now)
+[Final Chorus] 貼著貼著 越靠越近 快不能呼吸 貼著貼著 整個世界只剩下你 貼著貼著 讓沉默替我們回應 貼著貼著 別後退 就這樣靠近 Body to body (Stay close to me) Body to body (Don’t let go of me)
+[Outro] Closer… closer… 別走…… (stay with me tonight)
+留言（ 1 ） 最相關留言 所有留言
+留言（ 1 ）",2026-12-21,,AI 生成 Electronic,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,32,許願WiSH,微醺少女-專輯首播主打同名歌曲「微醺 woo~zy」,4,3,1,https://streetvoice.com/WiSH0630/songs/894553/,https://streetvoice.com/WiSH0630/,"https://akstatic.streetvoice.com/song_covers/Wi/SH/WiSH0630/JzVeLgsYdryk4PHGJegph8.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894553.jpg,@WiSH0630,音樂人,桃園市,2026-01-01,,29,15,81,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,Ai樂團-微醺少女首張EP專輯-「微醺woo~zy」,https://streetvoice.com/WiSH0630/songs/album/97326679/,,"1. 《微醺 woo～zy》— 印尼科莫多島粉紅沙灘 
+1. 《微醺 woo～zy》— 印尼科莫多島粉紅沙灘","[主歌] 下課風吹過操場的旁邊 看見你微笑比珍奶還甜 彷彿我只要在多看幾眼 就會被偷走好幾個明天 [預副歌] 根本不需要的酒精 一見你腦袋就會暈 是你的聲音 如此的清晰 讓我好想好想一直聽 [副歌] 微醺 微醺 心跳慢半拍的心情 心底泛起一絲絲漣漪 青春就是這樣的微醺 不用說出去 就知道 我們心有靈犀 [主歌] 圖書館窗邊的那座位 究竟是誰把愛借給我 愛戀像蛋糕上的草莓 寫進歌裡面連躲都無法躲 [橋段] 如果明天你剛好想起我 就讓這首歌替著我開口 我已提起自信 堅持任性 下定決心 去接受著結果 [副歌] 微醺 微醺 心跳慢半拍的微醺 你看我一眼 世界就變粉紅色 微醺 微醺 青春就是這樣微醺 不用說喜歡 眼睛早就說了 微醺 微醺 心跳慢半拍的心情 心底泛起一絲絲漣漪 青春就是這樣的微醺 不用說出去 就知道 我們心有靈犀 慢半拍的心情 心底泛起一絲絲漣漪 青春就是這樣的微醺 不用說出去 就知道 我們心有靈犀 就知道我們心有靈犀 
+[主歌] 下課風吹過操場的旁邊 看見你微笑比珍奶還甜 彷彿我只要在多看幾眼 就會被偷走好幾個明天 [預副歌] 根本不需要的酒精 一見你腦袋就會暈 是你的聲音 如此的清晰 讓我好想好想一直聽 [副歌] 微醺 微醺 心跳慢半拍的心情 心底泛起一絲絲漣漪 青春就是這樣的微醺 不用說出去 就知道 我們心有靈犀 [主歌] 圖書館窗邊的那座位 究竟是誰把愛借給我 愛戀像蛋糕上的草莓 寫進歌裡面連躲都無法躲 [橋段] 如果明天你剛好想起我 就讓這首歌替著我開口 我已提起自信 堅持任性 下定決心 去接受著結果 [副歌] 微醺 微醺 心跳慢半拍的微醺 你看我一眼 世界就變粉紅色 微醺 微醺 青春就是這樣微醺 不用說喜歡 眼睛早就說了
+微醺 微醺 心跳慢半拍的心情 心底泛起一絲絲漣漪 青春就是這樣的微醺 不用說出去 就知道 我們心有靈犀
+慢半拍的心情 心底泛起一絲絲漣漪 青春就是這樣的微醺 不用說出去 就知道 我們心有靈犀
+就知道我們心有靈犀
+留言（ 1 ） 最相關留言 所有留言
+留言（ 1 ）",2026-12-21,,AI 生成 Pop ・ Ai樂團-微醺少女首張EP專輯-「微醺woo~zy」,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,33,Off-key 姜太公,旅人,5,2,2,https://streetvoice.com/WrongKey/songs/894602/,https://streetvoice.com/WrongKey/,"https://akstatic.streetvoice.com/song_covers/Wr/on/WrongKey/ZtAh6j7bGeHwgfqMEM3Ehm.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894602.jpg,@WrongKey,音樂人,,,,62,18,25,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,喪事,https://streetvoice.com/WrongKey/songs/album/97326634/,,"此生啊⋯ 是一場溫柔的漂流。 
+此生啊⋯
+是一場溫柔的漂流。","[Verse 1] 自一場空無睜開了眼 身後是霧靄 海岸無邊 掌心曾緊握那虛幻的光點 好奇的腳印緩慢試探著世間 [Chorus] 旅人沿著命運與時間蜿蜒 遇見繁花盛開亦見枯枝凋謝 曾高舉旗幟與風暴對決 也俯身拾起被遺忘的歲月 每一段顛沛都刻畫了界限 愛與痛的銘文 鑲嵌成一篇篇詩篇 [Verse 2] 歲月是無聲走過的面紗 許諾過的星幾顆能抓拿 學會了擁抱也學會了放下 鏡中那年華有了疲憊的沙啞 [Chorus] 旅人沿著命運與時間蜿蜒 遇見繁花盛開亦見枯枝凋謝 曾高舉旗幟與風暴對決 也俯身拾起被遺忘的歲月 每一段顛沛都刻畫了界限 愛與痛的銘文 鑲嵌成一篇篇詩篇 [Bridge] 誰能不曾錯過月光下的誓言 誰能不曾負疚那些擦肩的臉 時光是一場不會回頭的盛宴 淡淡的遺憾也能是圓滿的底線 [Chorus] 旅人沿著命運與時間蜿蜒 遇見繁花盛開亦見枯枝凋謝 曾高舉旗幟與風暴對決 也俯身拾起被遺忘的歲月 每一段顛沛都刻畫了界限 愛與痛的銘文 鑲嵌成一篇篇詩篇 旅人沿著命運與時間蜿蜒 遇見繁花盛開亦見枯枝凋謝 曾高舉旗幟與風暴對決 也俯身拾起被遺忘的歲月 每一段顛沛都刻畫了界限 愛與痛的銘文 鑲嵌成一篇篇詩篇 [Outro] 終點是迴響一道光穿透 看見最初的純白衣袖 滿足是微笑對逝去的揮手 此生啊 是一場溫柔的漂流 
+[Verse 1] 自一場空無睜開了眼 身後是霧靄 海岸無邊 掌心曾緊握那虛幻的光點 好奇的腳印緩慢試探著世間
+[Chorus] 旅人沿著命運與時間蜿蜒 遇見繁花盛開亦見枯枝凋謝 曾高舉旗幟與風暴對決 也俯身拾起被遺忘的歲月 每一段顛沛都刻畫了界限 愛與痛的銘文 鑲嵌成一篇篇詩篇
+[Verse 2] 歲月是無聲走過的面紗 許諾過的星幾顆能抓拿 學會了擁抱也學會了放下 鏡中那年華有了疲憊的沙啞
+[Chorus] 旅人沿著命運與時間蜿蜒 遇見繁花盛開亦見枯枝凋謝 曾高舉旗幟與風暴對決 也俯身拾起被遺忘的歲月 每一段顛沛都刻畫了界限 愛與痛的銘文 鑲嵌成一篇篇詩篇
+[Bridge] 誰能不曾錯過月光下的誓言 誰能不曾負疚那些擦肩的臉 時光是一場不會回頭的盛宴 淡淡的遺憾也能是圓滿的底線
+[Chorus] 旅人沿著命運與時間蜿蜒 遇見繁花盛開亦見枯枝凋謝 曾高舉旗幟與風暴對決 也俯身拾起被遺忘的歲月 每一段顛沛都刻畫了界限 愛與痛的銘文 鑲嵌成一篇篇詩篇
+旅人沿著命運與時間蜿蜒 遇見繁花盛開亦見枯枝凋謝 曾高舉旗幟與風暴對決 也俯身拾起被遺忘的歲月 每一段顛沛都刻畫了界限 愛與痛的銘文 鑲嵌成一篇篇詩篇
+[Outro] 終點是迴響一道光穿透 看見最初的純白衣袖 滿足是微笑對逝去的揮手 此生啊 是一場溫柔的漂流
+留言（ 2 ） 最相關留言 所有留言
+留言（ 2 ）",2026-12-22,,AI 生成 Pop ・ 喪事,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,34,WÏnter TEN 冬月初十,Ring ring ring,5,27,1,https://streetvoice.com/sunkiss011/songs/894400/,https://streetvoice.com/sunkiss011/,"https://akstatic.streetvoice.com/song_covers/su/nk/sunkiss011/mZfPrHjpM6qBdmwipbpWBY.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894400.jpg,@sunkiss011,音樂人,,,,13,10,21,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,Ring ring ring,https://streetvoice.com/sunkiss011/songs/album/97326678/,,,"もしもし？ 喂？ まだ起きてる？ 你還沒睡嗎？ Midnight blue across my room 午夜的藍色漫過我的房間 Funny how I’m calling you 真好笑，我竟然又打給你 Said that I was doing fine 明明說過自己沒事 Guess I had a change of mind 看來我還是改變了心意 You and me, we’re quite a pair 我們兩個還真是絕配 Acting like we couldn’t care 都假裝自己毫不在乎 素直になれない 無法坦率面對自己的心意 こんな夜 在這樣的夜晚 Maybe it’s me 或許是我的問題 Maybe it’s you 或許是你的問題 Maybe we’re both 或許我們兩個 A little confused 都有些不知所措 ねえ、聞いてる？ 欸，你有在聽嗎？ Ring, ring, ring 鈴、鈴、鈴 Pick up the phone 快接電話吧 Ring, ring, ring 鈴、鈴、鈴 I hate being alone 我討厭獨自一人 Oh, what a night 噢，真是個難熬的夜晚 Neither of us right 我們誰也沒有完全正確 もう少しだけ 再陪我一下就好 Don’t hang up tonight 今晚先別掛電話 別に寂しくないよ。 我才沒有覺得寂寞呢。 …嘘。 ……騙你的。 Your old sweater on my chair 你的舊毛衣還掛在我的椅子上 Still pretending I don’t care 我依然假裝自己毫不在乎 Every song upon the radio 收音機裡播放的每一首歌 Sounds like something we both know 聽起來都像我們熟悉的旋律 Such a silly little fight 多麼傻氣的一場小爭吵 Such a lovely waste of time 卻又如此可愛地浪費著彼此的時間 会いたいなんて 明明好想見你 言えないよ 卻怎麼也說不出口 Maybe it’s me 或許是我的問題 Maybe it’s you 或許是你的問題 Maybe it’s love 或許這就是愛情 We don’t know how to use 只是我們還不懂得如何相愛 ねえ、笑わないで 欸，不要笑我啦。 Ring, ring, ring 鈴、鈴、鈴 Pick up the phone 快接電話吧 Ring, ring, ring 鈴、鈴、鈴 I hate being alone 我討厭獨自一人 Oh, what a night 噢，真是個難熬的夜晚 Neither of us right 我們誰也沒有完全正確 もう少しだけ 再陪我一下就好 Don’t hang up tonight 今晚先別掛電話 I don’t need an answer 我不需要一個答案 I don’t need to win 也不需要在爭吵中勝過你 Just the way you say my name 只想聽你用熟悉的語氣呼喚我的名字 Before we start again 在我們重新開始以前 声が聞きたい 我只是想聽聽你的聲音 ただそれだけ 僅此而已 Ring, ring, ring 鈴、鈴、鈴 (Ring, ring, ring) （鈴、鈴、鈴） Oh, what a night 噢，真是個難忘的夜晚 (What a night) （這樣的夜晚） Maybe we’re wrong 也許我們都錯了 Maybe we’re right 也許我們都有自己的道理 電話を切らないで 不要掛電話 Don’t hang up tonight 今晚先別掛電話 明日、会える？ 明天，可以見面嗎？ …よかった。 ……太好了。 まだ怒ってるけどね。 不過，我還在生氣喔。 おやすみ。 晚安。 
+もしもし？ 喂？
+まだ起きてる？ 你還沒睡嗎？
+Midnight blue across my room 午夜的藍色漫過我的房間
+Funny how I’m calling you 真好笑，我竟然又打給你
+Said that I was doing fine 明明說過自己沒事
+Guess I had a change of mind 看來我還是改變了心意
+You and me, we’re quite a pair 我們兩個還真是絕配
+Acting like we couldn’t care 都假裝自己毫不在乎
+素直になれない 無法坦率面對自己的心意
+こんな夜 在這樣的夜晚
+Maybe it’s me 或許是我的問題
+Maybe it’s you 或許是你的問題
+Maybe we’re both 或許我們兩個
+A little confused 都有些不知所措
+ねえ、聞いてる？ 欸，你有在聽嗎？
+Ring, ring, ring 鈴、鈴、鈴
+Pick up the phone 快接電話吧
+Ring, ring, ring 鈴、鈴、鈴
+I hate being alone 我討厭獨自一人
+Oh, what a night 噢，真是個難熬的夜晚
+Neither of us right 我們誰也沒有完全正確
+もう少しだけ 再陪我一下就好
+Don’t hang up tonight 今晚先別掛電話
+別に寂しくないよ。 我才沒有覺得寂寞呢。
+…嘘。 ……騙你的。
+Your old sweater on my chair 你的舊毛衣還掛在我的椅子上
+Still pretending I don’t care 我依然假裝自己毫不在乎
+Every song upon the radio 收音機裡播放的每一首歌
+Sounds like something we both know 聽起來都像我們熟悉的旋律
+Such a silly little fight 多麼傻氣的一場小爭吵
+Such a lovely waste of time 卻又如此可愛地浪費著彼此的時間
+会いたいなんて 明明好想見你
+言えないよ 卻怎麼也說不出口
+Maybe it’s me 或許是我的問題
+Maybe it’s you 或許是你的問題
+Maybe it’s love 或許這就是愛情
+We don’t know how to use 只是我們還不懂得如何相愛
+ねえ、笑わないで 欸，不要笑我啦。
+Ring, ring, ring 鈴、鈴、鈴
+Pick up the phone 快接電話吧
+Ring, ring, ring 鈴、鈴、鈴
+I hate being alone 我討厭獨自一人
+Oh, what a night 噢，真是個難熬的夜晚
+Neither of us right 我們誰也沒有完全正確
+もう少しだけ 再陪我一下就好
+Don’t hang up tonight 今晚先別掛電話
+I don’t need an answer 我不需要一個答案
+I don’t need to win 也不需要在爭吵中勝過你
+Just the way you say my name 只想聽你用熟悉的語氣呼喚我的名字
+Before we start again 在我們重新開始以前
+声が聞きたい 我只是想聽聽你的聲音
+ただそれだけ 僅此而已
+Ring, ring, ring 鈴、鈴、鈴
+(Ring, ring, ring) （鈴、鈴、鈴）
+Oh, what a night 噢，真是個難忘的夜晚
+(What a night) （這樣的夜晚）
+Maybe we’re wrong 也許我們都錯了
+Maybe we’re right 也許我們都有自己的道理
+電話を切らないで 不要掛電話
+Don’t hang up tonight 今晚先別掛電話
+明日、会える？ 明天，可以見面嗎？
+…よかった。 ……太好了。
+まだ怒ってるけどね。 不過，我還在生氣喔。
+おやすみ。 晚安。
+留言（ 1 ） 最相關留言 所有留言
+留言（ 1 ）",2026-12-20,,AI 生成 Pop ・ Ring ring ring,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,35,WÏnter TEN 冬月初十,"Baby,WHERE ARE U?",6,19,3,https://streetvoice.com/sunkiss011/songs/894420/,https://streetvoice.com/sunkiss011/,"https://akstatic.streetvoice.com/song_covers/su/nk/sunkiss011/4vv8o9oQ8ksscheUiEWxnN.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894420.jpg,@sunkiss011,音樂人,,,,13,10,21,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,Comedy & Tragedy,https://streetvoice.com/sunkiss011/songs/album/97326677/,,,"[Intro — Telephone Voice & Clock Ticking] [Verse 1] Baby,where are you…? Baby,where are you…? [Verse 1 — Intimate, Rhythmic] Two tickets in my coat Your last unread note You said, “Wait for me.” 我還在原地。 [Pre-Chorus — Rising Melody] Eleven fifty-nine Running out of time Maybe you'll arrive. [Chorus — Addictive Hook] [Tick-tock, tick-tock time sound effects ] Baby, where are you? I'm still waiting for you. [Post-Chorus — Hypnotic Repetition] 我還在原地等你。 [Instrumental Break — Signature Synth Hook] [Verse 2 — Playful, Bitter Vocals] My coffee's turning cold Same excuses getting old 你說對不起 Something came up again. [Pre-Chorus — Emotional Build] Oh, what a lovely lie Such a perfect night [Chorus] Baby, where are you? I'm still waiting for you. [Bridge — Half-Time Beat Switch] [Sudden Silence] [Final Chorus — Melodic Transformation] Baby, goodbye to you. Nothing left to prove. [Outro — Fading Vocal Loops] Bye-bye….bye-bye…. Bye-bye…..bye-bye….. 
+[Intro — Telephone Voice & Clock Ticking]
+[Verse 1]
+Baby,where are you…? Baby,where are you…?
+[Verse 1 — Intimate, Rhythmic] Two tickets in my coat Your last unread note You said, “Wait for me.”
+我還在原地。
+[Pre-Chorus — Rising Melody] Eleven fifty-nine Running out of time Maybe you'll arrive.
+[Chorus — Addictive Hook] [Tick-tock, tick-tock time sound effects ] Baby, where are you? I'm still waiting for you.
+[Post-Chorus — Hypnotic Repetition] 我還在原地等你。
+[Instrumental Break — Signature Synth Hook]
+[Verse 2 — Playful, Bitter Vocals] My coffee's turning cold Same excuses getting old
+你說對不起 Something came up again.
+[Pre-Chorus — Emotional Build] Oh, what a lovely lie Such a perfect night
+[Chorus]
+Baby, where are you? I'm still waiting for you.
+[Bridge — Half-Time Beat Switch] [Sudden Silence]
+[Final Chorus — Melodic Transformation] Baby, goodbye to you. Nothing left to prove.
+[Outro — Fading Vocal Loops] Bye-bye….bye-bye…. Bye-bye…..bye-bye…..
+留言（ 3 ） 最相關留言 所有留言
+留言（ 3 ）",2026-12-21,,AI 生成 Pop ・ Comedy & Tragedy,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,36,AI 音乐 AIMandoMuse,落雪之前 Before snowfall,4,2,3,https://streetvoice.com/AIMandoMuse/songs/894544/,https://streetvoice.com/AIMandoMuse/,"https://akstatic.streetvoice.com/song_covers/AI/Ma/AIMandoMuse/HMyyWM2YGPHVm3wpEmbFLf.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894544.jpeg,@AIMandoMuse,音樂人,,,,11,5,2,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,,,,"Full MV: https://youtu.be/D8yUSfGTqWY 
+Full MV: https://youtu.be/D8yUSfGTqWY
+https://youtu.be/D8yUSfGTqWY","動態歌詞
+风吹旧 灯火摇晃 你影子拉长 落在手掌 一杯热茶凉 半句没讲 窗外夜色苍茫 谁望 月光铺成霜 覆盖 你说别回望 转身太匆忙 我数着星光 数到天亮 雪落无声响 心事几行 别让回忆结成冰 别让遗憾变成病 伸出手接住曾经 在我心口刻你名 落雪之前 baby 再看我一眼 落雪之前 别 say goodbye 再见 落雪之前 hold me让时间搁浅 落雪之前 抱紧我 （baby 抱紧） 一瞬间 Ah Baby 街灯下雪花旋转 like a slow dance 你的围巾还留在我左手边 手机里消息又删 no chance 城市太大 我们走散 在冬天 Ah Baby 如果雪停了 你会不会来 如果风停了 心会不会开 我把思念 堆成小小白 等你回头 把它轻轻拆 别让回忆结成冰别让遗憾变成病 伸出手接住曾经 在我心口刻你名 落雪之前 baby 再看我一眼 落雪之前 别 say goodbye 再见 落雪之前 hold me让时间搁浅 落雪之前 抱紧我 （baby 抱紧） 一瞬间 雪一片一片 覆盖了 我们的从前 你 一点一点 退出 世界 落雪之前 baby 再看一眼 落雪之前 don't say goodbye 别急着再见 落雪之前 hold me tight 让时间搁浅 落雪 my love 抱紧我 落雪之前 落雪之前… 落雪之前… 落雪之前... 
+风吹旧 灯火摇晃 你影子拉长 落在手掌 一杯热茶凉 半句没讲 窗外夜色苍茫 谁望 月光铺成霜 覆盖 你说别回望 转身太匆忙 我数着星光 数到天亮 雪落无声响 心事几行 别让回忆结成冰 别让遗憾变成病 伸出手接住曾经 在我心口刻你名 落雪之前 baby 再看我一眼 落雪之前 别 say goodbye 再见 落雪之前 hold me让时间搁浅 落雪之前 抱紧我 （baby 抱紧） 一瞬间 Ah Baby 街灯下雪花旋转 like a slow dance 你的围巾还留在我左手边 手机里消息又删 no chance 城市太大 我们走散 在冬天 Ah Baby 如果雪停了 你会不会来 如果风停了 心会不会开 我把思念 堆成小小白 等你回头 把它轻轻拆 别让回忆结成冰别让遗憾变成病 伸出手接住曾经 在我心口刻你名 落雪之前 baby 再看我一眼 落雪之前 别 say goodbye 再见 落雪之前 hold me让时间搁浅 落雪之前 抱紧我 （baby 抱紧） 一瞬间 雪一片一片 覆盖了 我们的从前 你 一点一点 退出 世界 落雪之前 baby 再看一眼 落雪之前 don't say goodbye 别急着再见 落雪之前 hold me tight 让时间搁浅 落雪 my love 抱紧我 落雪之前 落雪之前… 落雪之前… 落雪之前...
+留言（ 3 ） 最相關留言 所有留言
+留言（ 3 ）",2026-12-21,,AI 生成 Pop,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,37,WÏnter TEN 冬月初十,Come close then (g)h(o)st,4,24,0,https://streetvoice.com/sunkiss011/songs/894109/,https://streetvoice.com/sunkiss011/,"https://akstatic.streetvoice.com/song_covers/su/nk/sunkiss011/Cpw9ZFReaDPbW7QzbwnxrX.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894109.jpg,@sunkiss011,音樂人,,,,13,10,21,,,https://www.youtube.com/user/StreetVoiceTV,,,Electronic,"IN,OUTSIDE,MIDDLE",https://streetvoice.com/sunkiss011/songs/album/97326657/,,,"這是沒有提供歌詞的歌曲
+留言（ 0 ） 最相關留言 所有留言
+留言（ 0 ）",2026-12-18,,"AI 生成 Electronic ・ IN,OUTSIDE,MIDDLE",False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,38,Fukuball,舊纜車,4,3,1,https://streetvoice.com/fukuball/songs/894573/,https://streetvoice.com/fukuball/,"https://akstatic.streetvoice.com/song_covers/fu/ku/fukuball/243xX3pVfBd2nVW9ze4vJJ.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894573.jpeg,@fukuball,音樂人,台北市,2011-12-01,,93,18,1,,,https://www.youtube.com/user/StreetVoiceTV,,,Alternative,,,,"Produce: Fukuball Performance: Mr. John 感謝 @punkcan 給我的靈感，這首〈舊纜車〉也首次嘗試了使用 ChatGPT Astra 6.3 「全程式碼」創作數位藝術 MV，結果效果超好，能夠跟音訊去配合的畫面實在讓人非常沉浸！ 可以到我的 YouTube 看看影片～ https://www.youtube.com/watch?v=6yE24UCfH_o #AltRock #IndieRock #DarkSynth #Music #音樂 
+Produce: Fukuball Performance: Mr. John
+感謝 @punkcan 給我的靈感，這首〈舊纜車〉也首次嘗試了使用 ChatGPT Astra 6.3 「全程式碼」創作數位藝術 MV，結果效果超好，能夠跟音訊去配合的畫面實在讓人非常沉浸！
+可以到我的 YouTube 看看影片～ https://www.youtube.com/watch?v=6yE24UCfH_o
+https://www.youtube.com/watch?v=6yE24UCfH_o
+#AltRock #IndieRock #DarkSynth #Music #音樂","[Intro] [Verse 1] 鐵門斑駁生鏽 寒鴉停在鋼索上頭 就算是最冷的寒冬 依然準時往高處走 我立下一個誓言 從來沒有人聽見 站在結霜的風口裡面 安靜守著我的諾言 [Chorus] 升上來 往下看 那就是你 你住的城 [Verse 2] 我載過戴王冠的貴族 也載過沾滿油煙的廚師 載過新娘 載過小偷 還有抱著舊書的孩子 同一條鋼索 同一個掛鉤 [Chorus] 升上來 往下看 那就是你 你住的城 [Verse 3] 我永遠進不了那扇門 因為我一靠近就會帶進冷風 桌上的茶杯會被吹翻 壁爐的火光也會跟著變暗 所以我只能留在門外 停在半山腰的坡道上頭 數著山腳下一盞盞微小的燈火 一動也不動 [Bridge] 沒有人能永遠住在半空中 那裡只是一個讓你看清全局的角落 我把你托起來 停留短短幾分鐘 然後再穩穩把你放回人間的路口 [Chorus] 去吧 往下走 那就是你 你住的城 [Outro] 油箱見了底 玻璃結滿霜 有個小小的身影 穿過山坡的草叢往上走 雙手緊緊提著 一桶紅色的油箱 [End] 
+[Intro]
+[Verse 1] 鐵門斑駁生鏽 寒鴉停在鋼索上頭 就算是最冷的寒冬 依然準時往高處走
+我立下一個誓言 從來沒有人聽見 站在結霜的風口裡面 安靜守著我的諾言
+[Chorus] 升上來 往下看 那就是你 你住的城
+[Verse 2] 我載過戴王冠的貴族 也載過沾滿油煙的廚師 載過新娘 載過小偷 還有抱著舊書的孩子
+同一條鋼索 同一個掛鉤
+[Chorus] 升上來 往下看 那就是你 你住的城
+[Verse 3] 我永遠進不了那扇門 因為我一靠近就會帶進冷風 桌上的茶杯會被吹翻 壁爐的火光也會跟著變暗
+所以我只能留在門外 停在半山腰的坡道上頭 數著山腳下一盞盞微小的燈火 一動也不動
+[Bridge] 沒有人能永遠住在半空中 那裡只是一個讓你看清全局的角落 我把你托起來 停留短短幾分鐘 然後再穩穩把你放回人間的路口
+[Chorus] 去吧 往下走 那就是你 你住的城
+[Outro] 油箱見了底 玻璃結滿霜 有個小小的身影 穿過山坡的草叢往上走 雙手緊緊提著 一桶紅色的油箱 [End]
+留言（ 1 ） 最相關留言 所有留言
+留言（ 1 ）",2026-12-21,,AI 生成 Alternative,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,39,ConnieMamaMusic,《 心裡的海 》,5,11,0,https://streetvoice.com/conniemamamusic/songs/894443/,https://streetvoice.com/conniemamamusic/,"https://akstatic.streetvoice.com/song_covers/co/nn/conniemamamusic/7drHyCka6uWmUYtowGfdrU.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894443.jpeg,@conniemamamusic,音樂人,華盛頓州,2026-12-01,,4,9,12,,,https://www.youtube.com/user/StreetVoiceTV,,,R&B / Soul,,,,"《心裡的海》是一首帶有輕微 Bossa 節奏的 Neo-Soul。 外面的風還吹著，沒有停過。 這一次，陽台上的花， 我自己澆水。 #心裡的海 #MandarinNeoSoul #NeoSoul #BossaGroove #華語新靈魂樂 #原創歌詞 #女性創作 作詞：深夜留聲機 Grace 封面生成：ChatGPT 編曲：深夜留聲機 Grace（編曲構想與提示）／Suno AI 生成 作曲：深夜留聲機 Grace（音樂構想與提示）／Suno AI 生成 演唱：深夜留聲機 Grace（演唱設定與提示）／Suno AI 演唱生成 商業使用權：深夜留聲機 Grace（Suno Pro 商業使用授權） 
+《心裡的海》是一首帶有輕微 Bossa 節奏的 Neo-Soul。 外面的風還吹著，沒有停過。 這一次，陽台上的花， 我自己澆水。
+#心裡的海 #MandarinNeoSoul #NeoSoul #BossaGroove #華語新靈魂樂 #原創歌詞 #女性創作
+作詞：深夜留聲機 Grace 封面生成：ChatGPT 編曲：深夜留聲機 Grace（編曲構想與提示）／Suno AI 生成 作曲：深夜留聲機 Grace（音樂構想與提示）／Suno AI 生成 演唱：深夜留聲機 Grace（演唱設定與提示）／Suno AI 演唱生成 商業使用權：深夜留聲機 Grace（Suno Pro 商業使用授權）","動態歌詞
+(Mmm…) 變形的紙盒裡 生日卡還在 說過的以後 還在嗎 那些沒有成真 不是誰不夠好 只是有人學會送花 沒學會澆水 我不再望著 那面空牆 從來沒有合照 眼妝還是花了 外面的冷風 吹不動 我心裡的海 遠處燈還亮著 我會慢慢靠岸 有些習慣 夜裡還會追上來 摀住的哭聲 一點一點 還給黑暗 外面的冷風 吹不動 我心裡的海 看不清遠方 我也會慢慢靠岸 夜裡 風還是迎面吹來 陽台上的花 還在等我 (我自己澆水) 外面的冷風 吹不動 我心裡的海 看不清遠方 我在慢慢靠岸 (Mmm…) 心裡的海 風還吹著 
+(Mmm…) 變形的紙盒裡 生日卡還在 說過的以後 還在嗎 那些沒有成真 不是誰不夠好 只是有人學會送花 沒學會澆水 我不再望著 那面空牆 從來沒有合照 眼妝還是花了 外面的冷風 吹不動 我心裡的海 遠處燈還亮著 我會慢慢靠岸 有些習慣 夜裡還會追上來 摀住的哭聲 一點一點 還給黑暗 外面的冷風 吹不動 我心裡的海 看不清遠方 我也會慢慢靠岸 夜裡 風還是迎面吹來 陽台上的花 還在等我 (我自己澆水) 外面的冷風 吹不動 我心裡的海 看不清遠方 我在慢慢靠岸 (Mmm…) 心裡的海 風還吹著
+留言（ 0 ） 最相關留言 所有留言
+留言（ 0 ）",2026-12-21,,AI 生成 R&B / Soul,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,40,nichox_luo,恃才 | 傲物,9,15,2,https://streetvoice.com/nichox_luo/songs/894364/,https://streetvoice.com/nichox_luo/,"https://akstatic.streetvoice.com/song_covers/ni/ch/nichox_luo/7rDw8fi88TJ53d2g6KqhEa.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894364.jpeg,@nichox_luo,音樂人,,,,21,8,12,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,,,,"賈誼十八歲以文才聞名，寫下《過秦論》，議論天下如指掌，卻因改革觸動權貴利益，被貶長沙。後來漢文帝半夜召他進宣室，席子往前挪了又挪，問的卻不是蒼生，是鬼神。滿腹經綸，最後化作湘水邊一篇弔屈原的賦。 曹植才高八斗，銅雀臺上一賦驚座，卻任性飲酒、乘車直闖司馬門，在權力面前不肯低頭。七步成詩救了命，救不了此生，只能把鬱鬱寫進《洛神賦》，讓神女與襄王在水邊遙遙相望。 李白，正如余光中詩的 ""繡口一吐便是半個盛唐""，飲中八仙 ""天子呼來不上船"" ，""臣是酒中仙""，後來賜金放還。他俠客和政客都沒當成，收策藏劍，對月獨酌，把酒仙還給江湖——朝廷不要的人，山河收下了。 柳永原名柳三變，埋怨的詞寫了""忍把浮名換了淺斟低唱""，惹得仁宗御筆刪名，功名無望，索性奉旨填詞，棲身歌樓酒肆。結果市井處處有柳詞，《雨霖鈴》一慢，後來雖然更名柳永考取進士，但仕途不順，煙花巷裡安老歲暮，這朝廷刪掉的名字，民間唱了一千年。 唐伯虎解元盛名滿京都，卻因科場舞弊案被革去功名，從此詩文書畫，號六如居士——夢、幻、泡、影、露、電，皆是逝去。桃花庵主在溪山之間畫他的《漁隱圖》，功名沒了，畫留下來了。 == 動畫方面：我承認這次媚俗的找了五個年輕小鮮肉湊一桌，這次改試用 muse ai 協助key frames ，做得滿快的。 https://www.youtube.com/watch?v=3Am9cz554Ec 
+賈誼十八歲以文才聞名，寫下《過秦論》，議論天下如指掌，卻因改革觸動權貴利益，被貶長沙。後來漢文帝半夜召他進宣室，席子往前挪了又挪，問的卻不是蒼生，是鬼神。滿腹經綸，最後化作湘水邊一篇弔屈原的賦。
+曹植才高八斗，銅雀臺上一賦驚座，卻任性飲酒、乘車直闖司馬門，在權力面前不肯低頭。七步成詩救了命，救不了此生，只能把鬱鬱寫進《洛神賦》，讓神女與襄王在水邊遙遙相望。
+李白，正如余光中詩的 ""繡口一吐便是半個盛唐""，飲中八仙 ""天子呼來不上船"" ，""臣是酒中仙""，後來賜金放還。他俠客和政客都沒當成，收策藏劍，對月獨酌，把酒仙還給江湖——朝廷不要的人，山河收下了。
+柳永原名柳三變，埋怨的詞寫了""忍把浮名換了淺斟低唱""，惹得仁宗御筆刪名，功名無望，索性奉旨填詞，棲身歌樓酒肆。結果市井處處有柳詞，《雨霖鈴》一慢，後來雖然更名柳永考取進士，但仕途不順，煙花巷裡安老歲暮，這朝廷刪掉的名字，民間唱了一千年。
+唐伯虎解元盛名滿京都，卻因科場舞弊案被革去功名，從此詩文書畫，號六如居士——夢、幻、泡、影、露、電，皆是逝去。桃花庵主在溪山之間畫他的《漁隱圖》，功名沒了，畫留下來了。
+== 動畫方面：我承認這次媚俗的找了五個年輕小鮮肉湊一桌，這次改試用 muse ai 協助key frames ，做得滿快的。 https://www.youtube.com/watch?v=3Am9cz554Ec
+https://www.youtube.com/watch?v=3Am9cz554Ec","年少賈太傅，過秦論，鎮史書， 偏遭權貴妒、恨你改革動根骨。 宣室夜半虛前席，不問蒼生問鬼神！ 滿腹經綸，無用處！ 湘水賦罷，身去化虛無。 -- 才高八斗，銅雀臺，一賦驚座， 任性不羈誤、你又飲酒無度。 乘車直闖司馬門，踩道天子不能忍； 七步成詩，終難恕， 洛神和襄王，鬱鬱此生度。 -- 張口而去便是半個盛唐， 天子呼來不上船， 爛醉朝著公公吐！ 蜀道之難，難上天，賜金千里不留行， 收策藏劍，對月舞， 名山河川，把酒仙還給江湖。 -- (仿元曲評詞) 年少恃才，更傲物， 哪懂得人情世故， 看吧！ 碰了一鼻子的土！ -- 宋朝柳三變，無奈改柳永， 忍把浮名換淺斟，惹聖上惱怒， 殿前遭御筆刪除！ 功名無望，奉旨填詞，白衣棲歌樓酒肆， 市井處處，有柳詞， 雨霖鈴慢， 煙花安老歲暮。 -- 吳門才子唐伯虎， 解元盛名滿京都， 舞弊遭殃苦、早知不該送禮物。 自從革去功名籍， 詩文書畫偈六如， 夢幻泡影，皆逝去， 桃花庵主，溪山漁隱圖。 -- 少年恃才，更傲物， 功名政壇不須汝， 和光同塵知藏拙，為官富貴且有福， 事事圓融，大徹大悟！ -- 只是…… 千人一面，也不用世人羨慕。 沒有精彩，更不用世人羨慕。 
+年少賈太傅，過秦論，鎮史書， 偏遭權貴妒、恨你改革動根骨。 宣室夜半虛前席，不問蒼生問鬼神！ 滿腹經綸，無用處！ 湘水賦罷，身去化虛無。 -- 才高八斗，銅雀臺，一賦驚座， 任性不羈誤、你又飲酒無度。 乘車直闖司馬門，踩道天子不能忍； 七步成詩，終難恕， 洛神和襄王，鬱鬱此生度。 -- 張口而去便是半個盛唐， 天子呼來不上船， 爛醉朝著公公吐！ 蜀道之難，難上天，賜金千里不留行， 收策藏劍，對月舞， 名山河川，把酒仙還給江湖。
+-- (仿元曲評詞) 年少恃才，更傲物， 哪懂得人情世故， 看吧！ 碰了一鼻子的土！ -- 宋朝柳三變，無奈改柳永， 忍把浮名換淺斟，惹聖上惱怒， 殿前遭御筆刪除！ 功名無望，奉旨填詞，白衣棲歌樓酒肆， 市井處處，有柳詞， 雨霖鈴慢， 煙花安老歲暮。 -- 吳門才子唐伯虎， 解元盛名滿京都， 舞弊遭殃苦、早知不該送禮物。 自從革去功名籍， 詩文書畫偈六如， 夢幻泡影，皆逝去， 桃花庵主，溪山漁隱圖。 -- 少年恃才，更傲物， 功名政壇不須汝， 和光同塵知藏拙，為官富貴且有福， 事事圓融，大徹大悟！ -- 只是…… 千人一面，也不用世人羨慕。 沒有精彩，更不用世人羨慕。
+留言（ 2 ） 最相關留言 所有留言
+留言（ 2 ）",2026-12-20,,AI 生成 Pop,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,41,Ambirose英子,十里红妆,4,8,3,https://streetvoice.com/lovelymimi2001/songs/894440/,https://streetvoice.com/lovelymimi2001/,"https://akstatic.streetvoice.com/song_covers/lo/ve/lovelymimi2001/UNgauVSvxsFZAHm6YimrPm.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894440.jpeg,@lovelymimi2001,音樂人,澳洲,2026-10-01,,14,9,2,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,,,,"這個週末，得知一位相識多年的朋友終於辦完了離婚手續。這讓我想起婚姻與親密關係中的種種樣貌，也不禁回想起自己當年是如何走入婚姻的。 《十里紅妝》是一場以音樂呈現的反諷。 歌詞是繁華的，旋律是淡漠的，畫面是詭異的。 以極盡華麗的婚嫁意象，與克制而疏離的旋律形成反差，讓祝福與告別在同一首歌裡並存。 十里紅妝，未必是幸福的註腳。 一身嫁衣之下，各有各的人生。 你呢？當年的你，是在怎樣的人生背景下，懷著怎樣的心情走入婚姻的？ —— 英子 · Ambi-R-OSE 2026.12.21 
+這個週末，得知一位相識多年的朋友終於辦完了離婚手續。這讓我想起婚姻與親密關係中的種種樣貌，也不禁回想起自己當年是如何走入婚姻的。
+《十里紅妝》是一場以音樂呈現的反諷。
+歌詞是繁華的，旋律是淡漠的，畫面是詭異的。
+以極盡華麗的婚嫁意象，與克制而疏離的旋律形成反差，讓祝福與告別在同一首歌裡並存。
+十里紅妝，未必是幸福的註腳。 一身嫁衣之下，各有各的人生。
+你呢？當年的你，是在怎樣的人生背景下，懷著怎樣的心情走入婚姻的？
+—— 英子 · Ambi-R-OSE 2026.12.21","金丝绕过指尖绣成凤凰 珠玉摇晃 映着镜中初成的新妆 百盏红灯照亮了长巷 今夜谁不羡我满身琳琅 娘为我簪上最后一朵花 爹为我备好满车的荣华 吉时到 锣鼓响 一城灯火为我送嫁 红绸长 喜烛亮 且将前尘留在故乡 此去山水迢迢 莫再回望 我带着十里红妆出嫁 爹娘愿我此生无牵挂 红绸呀 红绸呀 一路铺过万里繁花 山一程 水一程 山水迢迢 从此他乡 便是我的家 良辰呀 美景呀 满城都在说着吉祥话 十里红妆送我到天涯 从此他乡便是我的家 一纸良缘换来两姓吉祥 鸳鸯成双 红烛摇曳着花影成行 满堂宾客笑语盈盈 都说此生有了归处 一拜天地 山水为证 二拜高堂 谢过半生养恩 一盏合卺酒饮尽 从此岁月另有姓名 红绸长 喜烛亮 且将前尘留在故乡 此去山水迢迢 莫再回望 我带着十里红妆出嫁 爹娘愿我此生无牵挂 红绸呀 红绸呀 一路铺过万里繁花 山一程 水一程 山水迢迢 从此他乡 便是我的家 良辰呀 美景呀 满城都在说着吉祥话 十里红妆送我到天涯 从此他乡便是我的家 愿我所见皆春色 所至皆归处 愿此去 千山万水皆如画 愿我此生无牵挂 无牵挂 此心安处 便是家 我带着十里红妆出嫁 爹娘愿我此生无牵挂 红绸呀 红绸呀 一路铺过万里繁花 山一程 水一程 山水迢迢 从此他乡 便是我的家 良辰呀 美景呀 满城都在说着吉祥话 十里红妆送我到天涯 从此他乡便是我的家 山一程 水一程 莫回望 莫回望 从此他乡 便是我的家 
+金丝绕过指尖绣成凤凰 珠玉摇晃 映着镜中初成的新妆 百盏红灯照亮了长巷 今夜谁不羡我满身琳琅
+娘为我簪上最后一朵花 爹为我备好满车的荣华 吉时到 锣鼓响 一城灯火为我送嫁
+红绸长 喜烛亮 且将前尘留在故乡 此去山水迢迢 莫再回望
+我带着十里红妆出嫁 爹娘愿我此生无牵挂 红绸呀 红绸呀 一路铺过万里繁花
+山一程 水一程 山水迢迢 从此他乡 便是我的家
+良辰呀 美景呀 满城都在说着吉祥话 十里红妆送我到天涯 从此他乡便是我的家
+一纸良缘换来两姓吉祥 鸳鸯成双 红烛摇曳着花影成行 满堂宾客笑语盈盈 都说此生有了归处
+一拜天地 山水为证 二拜高堂 谢过半生养恩 一盏合卺酒饮尽 从此岁月另有姓名
+红绸长 喜烛亮 且将前尘留在故乡 此去山水迢迢 莫再回望
+我带着十里红妆出嫁 爹娘愿我此生无牵挂 红绸呀 红绸呀 一路铺过万里繁花
+山一程 水一程 山水迢迢 从此他乡 便是我的家
+良辰呀 美景呀 满城都在说着吉祥话 十里红妆送我到天涯 从此他乡便是我的家
+愿我所见皆春色 所至皆归处 愿此去 千山万水皆如画
+愿我此生无牵挂 无牵挂 此心安处 便是家
+我带着十里红妆出嫁 爹娘愿我此生无牵挂 红绸呀 红绸呀 一路铺过万里繁花
+山一程 水一程 山水迢迢 从此他乡 便是我的家
+良辰呀 美景呀 满城都在说着吉祥话 十里红妆送我到天涯 从此他乡便是我的家
+山一程 水一程 莫回望 莫回望 从此他乡 便是我的家
+留言（ 3 ） 最相關留言 所有留言
+留言（ 3 ）",2026-12-21,,AI 生成 Pop,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,42,ConnieMamaMusic,《 壓傷的蘆葦 》,5,19,0,https://streetvoice.com/conniemamamusic/songs/894471/,https://streetvoice.com/conniemamamusic/,"https://akstatic.streetvoice.com/song_covers/co/nn/conniemamamusic/SR9b7WoqWgjydJTvnhK49c.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894471.jpeg,@conniemamamusic,音樂人,華盛頓州,2026-12-01,,4,9,12,,,https://www.youtube.com/user/StreetVoiceTV,,,Religion,,,,"願祂守住我們心裡那一點光： 清明的心，不苦； 安靜的心，不冷； 有界線的心，仍然有愛。 壓傷的蘆葦，祂不折斷； 將殘的燈火，祂不吹滅。 ——《馬太福音》12:20 #原創詩歌 #敬拜音樂 #夜晚禱告 作詞：深夜留聲機 Grace 編曲：深夜留聲機 Grace（編曲構想與提示）／Suno AI 生成 作曲：深夜留聲機 Grace（音樂構想與提示）／Suno AI 生成 演唱：深夜留聲機 Grace（演唱設定與提示）／Suno AI 演唱生成 商業使用權：深夜留聲機 Grace（Suno Pro 商業使用授權） 封面生成：ChatGPT 
+願祂守住我們心裡那一點光：
+清明的心，不苦； 安靜的心，不冷； 有界線的心，仍然有愛。
+壓傷的蘆葦，祂不折斷； 將殘的燈火，祂不吹滅。
+——《馬太福音》12:20 #原創詩歌 #敬拜音樂 #夜晚禱告 作詞：深夜留聲機 Grace 編曲：深夜留聲機 Grace（編曲構想與提示）／Suno AI 生成 作曲：深夜留聲機 Grace（音樂構想與提示）／Suno AI 生成 演唱：深夜留聲機 Grace（演唱設定與提示）／Suno AI 演唱生成 商業使用權：深夜留聲機 Grace（Suno Pro 商業使用授權） 封面生成：ChatGPT","動態歌詞
+主啊，夜深了 今天沒說完的話 一點一點放在祢面前 呼吸還會痛 失望還沒遠去 風中壓傷的蘆葦 不求立刻不痛 只求不失去柔軟 求祢守住風中 將熄不滅的光 不再折斷自己 拼湊完整的圓 當心快要結冰 輕輕地抱住我 教我 新的愛 不卑微 不討好 不委屈 有溫柔 教我 新的堅強 像彎著腰的蘆葦 不是假裝沒事 而是有傷 也不忘了自己 願我的心 清明卻不苦 安靜卻不冷 在風中 隨祢而行 求祢守住風中 將熄不滅的光 不再折斷自己 拼湊完整的圓 當心快要結冰 溫暖地融化我 主啊，夜深了 壓傷的蘆葦 安睡在祢面前 阿門 
+主啊，夜深了 今天沒說完的話 一點一點放在祢面前 呼吸還會痛 失望還沒遠去 風中壓傷的蘆葦 不求立刻不痛 只求不失去柔軟 求祢守住風中 將熄不滅的光 不再折斷自己 拼湊完整的圓 當心快要結冰 輕輕地抱住我 教我 新的愛 不卑微 不討好 不委屈 有溫柔 教我 新的堅強 像彎著腰的蘆葦 不是假裝沒事 而是有傷 也不忘了自己 願我的心 清明卻不苦 安靜卻不冷 在風中 隨祢而行 求祢守住風中 將熄不滅的光 不再折斷自己 拼湊完整的圓 當心快要結冰 溫暖地融化我 主啊，夜深了 壓傷的蘆葦 安睡在祢面前 阿門
+留言（ 0 ） 最相關留言 所有留言
+留言（ 0 ）",2026-12-21,,AI 生成 Religion,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,43,許願WiSH,許願星-異類ALIEN 「或許我們每一個人都是異類 只是沒有意識到而分誰是誰」,6,9,1,https://streetvoice.com/WiSH0630/songs/894427/,https://streetvoice.com/WiSH0630/,"https://akstatic.streetvoice.com/song_covers/Wi/SH/WiSH0630/k22aHfG9RTs8GoyZLMpTtX.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894427.jpg,@WiSH0630,音樂人,桃園市,2026-01-01,,29,15,81,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,許願星 W!$H,https://streetvoice.com/WiSH0630/songs/album/97326326/,,,"[Intro] [Verse 1] 關於地球和外星 我們該向那一顆邁進？ 燃料被消耗殆盡 丟失了一切的開心 一路走來的軌跡 不會永遠有人陪你 過去快樂的回憶 如今變成唯一的奢侈品 [Pre-Chorus] 習慣性的回頭懷念過去 日復一日地上演著悲劇 覺得自己多餘 壓抑情緒 受過傷後 還是死心塌地 [Chorus] 我想要一個內心正常的聲音 不用去管別人覺得動不動聽 不用陷入人性裡面的叢林 每一步都走得很小心翼翼 深怕一個眼神就洩漏了我的秘密 玩笑 開了卻永遠都在邊境 [Verse 2] 世界的道德標準 總是捉摸不定 選擇把界線劃清 自我保持肅靜 可是世界還是有太多太多雜訊 每一個人的選擇都是以退為進 [Pre-Chorus] 習慣性的回頭懷念過去 日復一日地上演著悲劇 覺得自己多餘 壓抑情緒 受過傷後 還是死心塌地 [Chorus] 我想要一個內心正常的聲音 不用去管別人覺得動不動聽 不用陷入人性裡面的叢林 每一步都走得很小心翼翼 深怕一個眼神就洩漏了我的秘密 玩笑 開了卻永遠都在星球的邊境 [Bridge] 外星人他是否也會流下眼淚 是否知道自己做的是錯與對 或許我們每一個人都是異類 只是沒有意識到而分誰是誰 [Final Chorus] 我想要一個內心正常的聲音 不用去管別人覺得動不動聽 不用陷入人性裡面的叢林 每一步都走得很小心翼翼 深怕一個眼神就洩漏了我的秘密 玩笑 開了卻永遠都在星球的邊境 
+[Intro]
+[Verse 1] 關於地球和外星 我們該向那一顆邁進？ 燃料被消耗殆盡 丟失了一切的開心
+一路走來的軌跡 不會永遠有人陪你 過去快樂的回憶 如今變成唯一的奢侈品
+[Pre-Chorus] 習慣性的回頭懷念過去 日復一日地上演著悲劇 覺得自己多餘 壓抑情緒 受過傷後 還是死心塌地
+[Chorus] 我想要一個內心正常的聲音 不用去管別人覺得動不動聽 不用陷入人性裡面的叢林 每一步都走得很小心翼翼 深怕一個眼神就洩漏了我的秘密 玩笑 開了卻永遠都在邊境
+[Verse 2] 世界的道德標準 總是捉摸不定 選擇把界線劃清 自我保持肅靜 可是世界還是有太多太多雜訊 每一個人的選擇都是以退為進
+[Pre-Chorus] 習慣性的回頭懷念過去 日復一日地上演著悲劇 覺得自己多餘 壓抑情緒 受過傷後 還是死心塌地
+[Chorus] 我想要一個內心正常的聲音 不用去管別人覺得動不動聽 不用陷入人性裡面的叢林 每一步都走得很小心翼翼 深怕一個眼神就洩漏了我的秘密 玩笑 開了卻永遠都在星球的邊境
+[Bridge] 外星人他是否也會流下眼淚 是否知道自己做的是錯與對 或許我們每一個人都是異類 只是沒有意識到而分誰是誰
+[Final Chorus] 我想要一個內心正常的聲音 不用去管別人覺得動不動聽 不用陷入人性裡面的叢林 每一步都走得很小心翼翼 深怕一個眼神就洩漏了我的秘密 玩笑 開了卻永遠都在星球的邊境
+留言（ 1 ） 最相關留言 所有留言
+留言（ 1 ）",2026-12-21,,AI 生成 Pop ・ 許願星 W!$H,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,44,WÏnter TEN 冬月初十,Come close then go,4,21,0,https://streetvoice.com/sunkiss011/songs/894108/,https://streetvoice.com/sunkiss011/,"https://akstatic.streetvoice.com/song_covers/su/nk/sunkiss011/8iyJh3xSJKS5FmPFG2nePv.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894108.jpg,@sunkiss011,音樂人,,,,13,10,21,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,"IN,OUTSIDE,MIDDLE",https://streetvoice.com/sunkiss011/songs/album/97326657/,,,"這是沒有提供歌詞的歌曲
+留言（ 0 ） 最相關留言 所有留言
+留言（ 0 ）",2026-12-18,,"AI 生成 Pop ・ IN,OUTSIDE,MIDDLE",False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,45,Off-key 姜太公,琵琶行,6,8,3,https://streetvoice.com/WrongKey/songs/894394/,https://streetvoice.com/WrongKey/,"https://akstatic.streetvoice.com/song_covers/Wr/on/WrongKey/dm6DkeNLU7pR5gNDZd2atn.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894394.jpg,@WrongKey,音樂人,,,,62,18,25,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,,,,"告訴大家一個壞消息： 『再過幾分鐘⋯就是週一。』 『要上班了唷～』 『哈哈哈哈～』 
+告訴大家一個壞消息：
+『再過幾分鐘⋯就是週一。』
+『要上班了唷～』
+『哈哈哈哈～』","主歌 차가운 강바람이 내 옷깃을 파고들어 （冰冷的江風鑽進我的衣領） 빈 잔만 내려놓고 아무 말도 못 해 （只放下空杯，什麼話都說不出來） 멀어지는 배 그림자 뒤에 남은 건 침묵뿐 （漸行漸遠的船影背後，只剩下沉默） 前副歌 누가 저 어둠 속에서 낡은 줄을 당기나 （誰在那黑暗裡拉動舊弦） 체면은 이미 썩어 문드러졌는데 （體面早已腐爛發臭） 아직도 내 이름표만 벽에 걸려 있어 （卻還只剩我的名牌掛在牆上） 副歌 江州司馬青衫濕，半生功名付水流 琵琶聲斷秋江冷，誰憐逐客獨登樓 主歌 同是天涯淪落人，門前冷落鞍馬稀 考績表上寫滿客套，舊部屬早換了席位 退居幕後聽人算帳，連嘆息都像多餘 前副歌 終歲不聞絲竹聲，商旅重利輕別離 當年拍桌立下的軍令狀，如今只剩冷笑回音 副歌 씨발 다 부숴버려, 이 썩은 체면도 （他媽的全都砸爛，連這腐爛的體面也是） 무대 위에서 버려진 내 이름 가져가 （把我在舞台上被丟棄的名字拿走） 가식적인 박수소리, 목구멍까지 차올라 （虛偽的掌聲，滿到快衝上喉嚨） 더는 참지 않아, 이 찢어진 분노로 널 태워 （不再忍了，用這撕裂的憤怒把你燒掉） 橋段 밤늦게 꿈속에서 무너진 자리들을 세어봐 （深夜在夢裡數著那些崩塌的位置） 깨어나면 빈 배만 흔들리고, 상처만 남아 （醒來只剩空船晃動，只留下傷口） 副歌 江州司馬青衫濕，半生功名付水流 琵琶聲斷秋江冷，誰憐逐客獨登樓 副歌 青衫濕透千行淚，管弦撕裂舊江秋 不問歸期不問罪，一曲殘聲到盡頭 結尾 식어버린 자리 위에 마지막 숨을 내려놔, 끝내 닫히지 않는 문 （在冷掉的座位上放下最後一口氣，終究關不上那扇門） 
+主歌 차가운 강바람이 내 옷깃을 파고들어 （冰冷的江風鑽進我的衣領） 빈 잔만 내려놓고 아무 말도 못 해 （只放下空杯，什麼話都說不出來） 멀어지는 배 그림자 뒤에 남은 건 침묵뿐 （漸行漸遠的船影背後，只剩下沉默）
+前副歌 누가 저 어둠 속에서 낡은 줄을 당기나 （誰在那黑暗裡拉動舊弦） 체면은 이미 썩어 문드러졌는데 （體面早已腐爛發臭） 아직도 내 이름표만 벽에 걸려 있어 （卻還只剩我的名牌掛在牆上）
+副歌 江州司馬青衫濕，半生功名付水流 琵琶聲斷秋江冷，誰憐逐客獨登樓
+主歌 同是天涯淪落人，門前冷落鞍馬稀 考績表上寫滿客套，舊部屬早換了席位 退居幕後聽人算帳，連嘆息都像多餘
+前副歌 終歲不聞絲竹聲，商旅重利輕別離 當年拍桌立下的軍令狀，如今只剩冷笑回音
+副歌 씨발 다 부숴버려, 이 썩은 체면도 （他媽的全都砸爛，連這腐爛的體面也是） 무대 위에서 버려진 내 이름 가져가 （把我在舞台上被丟棄的名字拿走） 가식적인 박수소리, 목구멍까지 차올라 （虛偽的掌聲，滿到快衝上喉嚨） 더는 참지 않아, 이 찢어진 분노로 널 태워 （不再忍了，用這撕裂的憤怒把你燒掉）
+橋段 밤늦게 꿈속에서 무너진 자리들을 세어봐 （深夜在夢裡數著那些崩塌的位置） 깨어나면 빈 배만 흔들리고, 상처만 남아 （醒來只剩空船晃動，只留下傷口）
+副歌 江州司馬青衫濕，半生功名付水流 琵琶聲斷秋江冷，誰憐逐客獨登樓
+副歌 青衫濕透千行淚，管弦撕裂舊江秋 不問歸期不問罪，一曲殘聲到盡頭
+結尾 식어버린 자리 위에 마지막 숨을 내려놔, 끝내 닫히지 않는 문 （在冷掉的座位上放下最後一口氣，終究關不上那扇門）
+留言（ 3 ） 最相關留言 所有留言
+留言（ 3 ）",2026-12-20,,AI 生成 Pop,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,46,KK,差一點,4,8,1,https://streetvoice.com/Kaiwang/songs/894371/,https://streetvoice.com/Kaiwang/,"https://akstatic.streetvoice.com/song_covers/Ka/iw/Kaiwang/JRCrBFTZJd9YgeruBMDNRu.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894371.jpeg,@Kaiwang,音樂人,新竹縣,2020-12-01,,5,2,2,,,https://www.youtube.com/user/StreetVoiceTV,2026 is the new 2016？從《醜奴兒》到《JINJI KIKKO》回望十年台灣獨立音樂風潮|||https://blow.streetvoice.com/88957/?utm_source=streetvoice&utm_medium=profile-news-block; KKBOX 2025年度榜單與音樂趨勢揭曉！Kpop獵魔女團稱霸全球榜單|||https://blow.streetvoice.com/85607/?utm_source=streetvoice&utm_medium=profile-news-block; 「Soffee Days 北流好日子」邀集優河YUGA、mindfreakkk來台演出 打造五感放鬆的多元體驗|||https://blow.streetvoice.com/76782/?utm_source=streetvoice&utm_medium=profile-news-block,,Alternative,,,,"在某段時光裡 我們重疊了 我們分開了 會不會只要再往前一點 後退一點 差一點的我們 也會有另一個如果 詞：KK 曲：KK 
+在某段時光裡 我們重疊了 我們分開了 會不會只要再往前一點 後退一點 差一點的我們 也會有另一個如果
+詞：KK 曲：KK","傾盆的雨 落下 開一支傘 在你的身旁 天灰灰的 微亮 街道上的我 人來人往錯落 這部電影少了一節樂章 色調明暗 像是刻意偽裝 會不會我們都有一樣的感覺 猶疑不定 不敢決定 點了一杯 熱茶 你看向窗 很遠的遠方 手機簡訊 一直響 氤氳的氣息 在杯裡不斷醞釀 靠近了你 是我的主意 你也答應 是我們的默契 走到這也是一種無與倫比的難得 走到這也是一切意外累積的發生 哭不出來 心情很怪 就透明的 難猜 說不上來 不是不愛 只是被消磨的太快 差一點的你和差一點的我 差一點的你和差一點的我 差一點的你和差一點的我 差一點的你和差一點的我 始終成不了個家 走到這我們無能為力的在天上漂流 互相靠近卻也觸碰不到雙手和眼眸 安靜的空氣在不勝唏噓肆意的流動 我只能偷偷 偷偷的哀愁 冷淡的天氣 心煩的透明 望向了天際延伸出去 枯燥的劇情 乏味的關係 還能被誰牽起 一樣的光陰 一樣的場景 剩一個人的背景 不同的天氣 不同的人 是你 哭不出來 心情很怪 就透明的 難猜 說不上來 不是不愛 只是被消磨的太快 差一點的你和差一點的我 差一點的你和差一點的我 差一點的你和差一點的我 差一點的你和差一點的我 始終成不了個家 
+傾盆的雨 落下 開一支傘 在你的身旁 天灰灰的 微亮 街道上的我 人來人往錯落 這部電影少了一節樂章 色調明暗 像是刻意偽裝 會不會我們都有一樣的感覺 猶疑不定 不敢決定
+點了一杯 熱茶 你看向窗 很遠的遠方 手機簡訊 一直響 氤氳的氣息 在杯裡不斷醞釀 靠近了你 是我的主意 你也答應 是我們的默契 走到這也是一種無與倫比的難得 走到這也是一切意外累積的發生
+哭不出來 心情很怪 就透明的 難猜 說不上來 不是不愛 只是被消磨的太快
+差一點的你和差一點的我 差一點的你和差一點的我 差一點的你和差一點的我 差一點的你和差一點的我 始終成不了個家
+走到這我們無能為力的在天上漂流 互相靠近卻也觸碰不到雙手和眼眸 安靜的空氣在不勝唏噓肆意的流動 我只能偷偷 偷偷的哀愁
+冷淡的天氣 心煩的透明 望向了天際延伸出去 枯燥的劇情 乏味的關係 還能被誰牽起 一樣的光陰 一樣的場景 剩一個人的背景 不同的天氣 不同的人 是你
+哭不出來 心情很怪 就透明的 難猜 說不上來 不是不愛 只是被消磨的太快
+差一點的你和差一點的我 差一點的你和差一點的我 差一點的你和差一點的我 差一點的你和差一點的我 始終成不了個家
+留言（ 1 ） 最相關留言 所有留言
+留言（ 1 ）",2026-12-20,,AI 生成 Alternative,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,47,WÏnter TEN 冬月初十,HALFAWAKE半夢半醒,4,29,0,https://streetvoice.com/sunkiss011/songs/894287/,https://streetvoice.com/sunkiss011/,"https://akstatic.streetvoice.com/song_covers/su/nk/sunkiss011/i6vzJA45y8RWiaSNf45Ey2.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894287.jpg,@sunkiss011,音樂人,,,,13,10,21,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,HALFAWAKE半夢半醒,https://streetvoice.com/sunkiss011/songs/album/97326668/,,,"[Verse — Lazy Melodic Trap] Ay …hold up … hush…. Slow down… slow down No love… no lies… (若即，若離….) [Hook — Bouncy, Syncopated] Little lost, little free Lost, lost — let me be…… Little lost, little free Nobody knows, not even me [Beat Switch — Half-time] Stay… don't stay Love… don't love 半夢，半醒 Never enough… [Outro — Ethereal Vocal Layers] Let me go, let them go Mm… nobody knows 隨它們而去 Just let me float… 
+[Verse — Lazy Melodic Trap] Ay …hold up … hush…. Slow down… slow down No love… no lies… (若即，若離….) [Hook — Bouncy, Syncopated] Little lost, little free Lost, lost — let me be…… Little lost, little free Nobody knows, not even me [Beat Switch — Half-time] Stay… don't stay Love… don't love 半夢，半醒 Never enough… [Outro — Ethereal Vocal Layers] Let me go, let them go Mm… nobody knows 隨它們而去 Just let me float…
+留言（ 0 ） 最相關留言 所有留言
+留言（ 0 ）",2026-12-19,,AI 生成 Pop ・ HALFAWAKE半夢半醒,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,48,Nivraë.∞,Black Code,18,350,20,https://streetvoice.com/A56g77/songs/893006/,https://streetvoice.com/A56g77/,"https://akstatic.streetvoice.com/song_covers/A5/6g/A56g77/mF3HorCiHh23ja79HtfRTZ.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/893006.jpg,@A56g77,音樂人,,,2025-08-04 10:44,39,241,102,,,https://www.youtube.com/@N-1n-7n,第三屆「街聲年度音樂趨勢大獎」盛大登場！李竺芯：「街聲見證了我，金曲獎前面這些大家看不到的歷程！」|||https://blow.streetvoice.com/85903/?utm_source=streetvoice&utm_medium=profile-news-block,,Hip hop / Rap,,,,"以實驗為主，就這麼簡單！ 詞曲：Nivraë.∞ 協助：AI輔助 
+以實驗為主，就這麼簡單！
+詞曲：Nivraë.∞ 協助：AI輔助","這是沒有提供歌詞的歌曲
+留言（ 20 ） 最相關留言 所有留言
+留言（ 20 ）",2026-12-17,,AI 生成 Hip hop / Rap,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,49,波武林 Dorian🔅,#🌕Golden Memory Orb🧑‍🍼金色記憶球✨,14,56,9,https://streetvoice.com/ees0977199609/songs/894363/,https://streetvoice.com/ees0977199609/,"https://akstatic.streetvoice.com/song_covers/ee/s0/ees0977199609/aMRFMbDKFRZjgaGJWxLCs8.jpeg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894363.jpeg,@ees0977199609,音樂人,桃園市,2026-06-01,,115,42,93,,,https://www.youtube.com/user/StreetVoiceTV,,,Pop,網路迷因電台 Internet meme radio,https://streetvoice.com/ees0977199609/songs/album/97326041/,,"😎完整版MV： https://youtu.be/qGtswMk1aio?si=pAImyoYh55Tkllfa(大字幕🖐️) Merry Christmas & Happy New Year！🎅💖 🎁 如果人生是一棵聖誕樹，你今年又收藏了多少顆金色記憶球呢？ 叮叮噹～叮叮噹～聖誕鐘聲響起！🔔🎄 今年最溫柔、最療癒的迷因話題之一——「金色記憶球」，化身為一首充滿歡樂、浪漫與感動的聖誕限定流行搖滾歌曲！ 🪩什麼是「金色記憶球」？ ━━━━━━━━━━ 它源自皮克斯動畫《腦筋急轉彎》，萊莉的每段經歷都會化成一顆記憶球，顏色就是情緒：金黃是樂樂的快樂💛、藍色是憂憂的悲傷💙、紅色是怒怒的火大❤️、橘色是阿焦的焦慮🧡……而網友把「值得珍藏的幸福回憶」，都叫做金色記憶球✨。它甚至被列入「2026 十大迷因回顧」，被稱為「今年唯一溫柔的梗」🥹💖。 「今天又多了一顆金色記憶球」🪩 「我的金色記憶球全部都是妳」👵💛 「IG 精選動態，其實就是現代人的金色記憶球」📱✨ 🌟把幸福時刻，一顆一顆收藏： ━━━━━━━━━━━━ 將人生中那些值得珍藏的幸福瞬間，比喻成一顆顆閃閃發光的金色記憶球。從媽媽溫暖的嘮叨、爸爸安心的擁抱、阿嬤慈祥的笑容，到朋友相聚、親子旅行、演唱會、追星，以及那些令人難忘的浪漫告白，每一段回憶，都是生命中獨一無二的寶藏。🌟 🎨 人生不只有金色，也有藍色的憂傷、紅色的憤怒、紫色的恐懼、綠色的厭惡，以及橘色的焦慮與其他複雜情緒。即使偶爾遇上失敗、挫折，甚至 Monday Blue，也不代表幸福消失了！因為那些曾經流過的眼淚，同樣構成了我們獨一無二的人生故事。💛 🐸 笑聲、告白，與暖心公益： ━━━━━━━━━━━ 從交換禮物抽到青蛙的爆笑場面，到聖誕樹下鼓起勇氣的浪漫告白；從回首過去的感動，到攜手迎接嶄新的一年—— 💝 歌曲更融入了「金色記憶球普發」的暖心公益精神：有人幫弱勢孩子圓畢旅夢，引發全台接力捐款，溫暖到網站一度當機🥹🎁。透過網友們自發性的愛心接力，讓弱勢孩子也有機會實現畢業旅行的夢想。原來，真正珍貴的禮物，不一定需要昂貴的價格；有時候，一份善意、一個擁抱、一場陪伴，就足以成為別人生命中永遠閃耀的金色記憶球。 這首歌想傳達的訊息其實很簡單： ✨ 珍惜所有，把握現在；Give, Believe, Love never dies！✨ 🎄 今年，就讓我們把一整年的歡笑、淚水、感動與幸福，一顆一顆收進金色記憶球，掛滿聖誕樹，讓每一份美好都閃閃發光！ 💬 互動時間到！： ━━━━━━━ 🪩 今年你存了幾顆金色記憶球呢？ 💛 哪一個瞬間，是你今年最想珍藏的回憶呢？ 🎁 如果可以送一顆金色記憶球給某個人，你最想送給誰呢？ 🫰歡迎在留言區分享你的故事，也把這首歌送給生命中最重要的人！ ✨ 願我們的回憶裡充滿金色記憶球，願每個人的心中都有愛、有希望，也有人願意陪伴。 🌍One World, One Love, One Golden Memory！🌕💖 
+😎完整版MV： https://youtu.be/qGtswMk1aio?si=pAImyoYh55Tkllfa(大字幕🖐️)
+https://youtu.be/qGtswMk1aio?si=pAImyoYh55Tkllfa(大字幕🖐️)
+Merry Christmas & Happy New Year！🎅💖
+🎁 如果人生是一棵聖誕樹，你今年又收藏了多少顆金色記憶球呢？
+叮叮噹～叮叮噹～聖誕鐘聲響起！🔔🎄 今年最溫柔、最療癒的迷因話題之一——「金色記憶球」，化身為一首充滿歡樂、浪漫與感動的聖誕限定流行搖滾歌曲！
+🪩什麼是「金色記憶球」？ ━━━━━━━━━━ 它源自皮克斯動畫《腦筋急轉彎》，萊莉的每段經歷都會化成一顆記憶球，顏色就是情緒：金黃是樂樂的快樂💛、藍色是憂憂的悲傷💙、紅色是怒怒的火大❤️、橘色是阿焦的焦慮🧡……而網友把「值得珍藏的幸福回憶」，都叫做金色記憶球✨。它甚至被列入「2026 十大迷因回顧」，被稱為「今年唯一溫柔的梗」🥹💖。
+「今天又多了一顆金色記憶球」🪩 「我的金色記憶球全部都是妳」👵💛 「IG 精選動態，其實就是現代人的金色記憶球」📱✨
+🌟把幸福時刻，一顆一顆收藏： ━━━━━━━━━━━━ 將人生中那些值得珍藏的幸福瞬間，比喻成一顆顆閃閃發光的金色記憶球。從媽媽溫暖的嘮叨、爸爸安心的擁抱、阿嬤慈祥的笑容，到朋友相聚、親子旅行、演唱會、追星，以及那些令人難忘的浪漫告白，每一段回憶，都是生命中獨一無二的寶藏。🌟
+🎨 人生不只有金色，也有藍色的憂傷、紅色的憤怒、紫色的恐懼、綠色的厭惡，以及橘色的焦慮與其他複雜情緒。即使偶爾遇上失敗、挫折，甚至 Monday Blue，也不代表幸福消失了！因為那些曾經流過的眼淚，同樣構成了我們獨一無二的人生故事。💛
+🐸 笑聲、告白，與暖心公益： ━━━━━━━━━━━ 從交換禮物抽到青蛙的爆笑場面，到聖誕樹下鼓起勇氣的浪漫告白；從回首過去的感動，到攜手迎接嶄新的一年——
+💝 歌曲更融入了「金色記憶球普發」的暖心公益精神：有人幫弱勢孩子圓畢旅夢，引發全台接力捐款，溫暖到網站一度當機🥹🎁。透過網友們自發性的愛心接力，讓弱勢孩子也有機會實現畢業旅行的夢想。原來，真正珍貴的禮物，不一定需要昂貴的價格；有時候，一份善意、一個擁抱、一場陪伴，就足以成為別人生命中永遠閃耀的金色記憶球。
+這首歌想傳達的訊息其實很簡單： ✨ 珍惜所有，把握現在；Give, Believe, Love never dies！✨
+🎄 今年，就讓我們把一整年的歡笑、淚水、感動與幸福，一顆一顆收進金色記憶球，掛滿聖誕樹，讓每一份美好都閃閃發光！
+💬 互動時間到！： ━━━━━━━ 🪩 今年你存了幾顆金色記憶球呢？ 💛 哪一個瞬間，是你今年最想珍藏的回憶呢？ 🎁 如果可以送一顆金色記憶球給某個人，你最想送給誰呢？
+🫰歡迎在留言區分享你的故事，也把這首歌送給生命中最重要的人！
+✨ 願我們的回憶裡充滿金色記憶球，願每個人的心中都有愛、有希望，也有人願意陪伴。
+🌍One World, One Love, One Golden Memory！🌕💖","[Intro] 叮叮噹~叮叮噹~鈴聲都來啦~ Merry Merry Christmas 聖誕燈泡 閃閃發光 Golden Memory 金憶球亮 今年你存了幾顆？歡迎分享~ 美好回憶 掛上聖樹 幸福時光 [Verse 1] 今年人生如雲霄飛車 手機滑著 IG 和 threads 這就是現代人的記憶球呀 演唱會 旅行 還有阿嬤的笑臉 每一顆都金光閃閃捨不得刪 Oh no 錢包 broke，心情 Monday blue 藍色的 阿憂 說 怎麼這樣.. 紅色的 怒怒 說 到底怎樣！ 金黃的 樂樂 說 Everybody enjoy 啦~ [Pre-Chorus] 交換禮物抽到一隻青蛙 全場笑到下巴都快歪啦 燈光美 氣氛佳 心跳一七八 今晚想對妳說出心裡話 [Chorus] Golden Memory Orb 金憶球 把所有幸福通通收藏擁有 Golden Memory Orb 幸福全是妳 哭著笑著都值得 let's fly, let's go Hey hey 你存了幾顆？Show your Orb Golden Memory Orb, Love no bicker Shining shining 叮叮噹~ Merry Merry Christmas！ Love is all we know! [Verse 2] 有人普發金色記憶球 幫孩子們把畢旅夢都 pay up 媽媽的嘮叨 爸爸的擁抱 朋友的陪伴都是無價的寶 聖誕樹下我鼓起勇氣 戒指還沒但真心誠意 妳笑著點頭說我願意 瞬間全世界都來恭喜 [Bridge] 曾經失敗 曾經傷悲 每滴眼淚背後都很珍貴 Give, Believe, Love never dies 把善心傳出去 Let the world shine！ 珍惜所有 把握現在 One more year, one more try 帶著新希望 向未來飛翔 [Final Chorus] Golden Memory Orb 金憶球 今天全都bur亮 溫暖到不想收 Golden Memory Orb 心心相印 愛是最大禮物 let's given ,let's hug 互相說聲 Thank you, Yes I do~ Golden Memory Orb 閃閃金光 Merry Christmas 明年也要 fly more high~ 願我們都有 金色記憶球 [Outro] Oh~Golden Memory Orb 明年我們一起創造更多精彩~ Merry Christmas and Happy New Year~ One world, one love, one golden memorys 
+[Intro] 叮叮噹~叮叮噹~鈴聲都來啦~ Merry Merry Christmas 聖誕燈泡 閃閃發光 Golden Memory 金憶球亮 今年你存了幾顆？歡迎分享~ 美好回憶 掛上聖樹 幸福時光
+[Verse 1] 今年人生如雲霄飛車 手機滑著 IG 和 threads 這就是現代人的記憶球呀 演唱會 旅行 還有阿嬤的笑臉 每一顆都金光閃閃捨不得刪 Oh no 錢包 broke，心情 Monday blue 藍色的 阿憂 說 怎麼這樣.. 紅色的 怒怒 說 到底怎樣！ 金黃的 樂樂 說 Everybody enjoy 啦~
+[Pre-Chorus] 交換禮物抽到一隻青蛙 全場笑到下巴都快歪啦 燈光美 氣氛佳 心跳一七八 今晚想對妳說出心裡話
+[Chorus] Golden Memory Orb 金憶球 把所有幸福通通收藏擁有
+Golden Memory Orb 幸福全是妳 哭著笑著都值得 let's fly, let's go Hey hey 你存了幾顆？Show your Orb
+Golden Memory Orb, Love no bicker Shining shining 叮叮噹~ Merry Merry Christmas！ Love is all we know!
+[Verse 2] 有人普發金色記憶球 幫孩子們把畢旅夢都 pay up 媽媽的嘮叨 爸爸的擁抱 朋友的陪伴都是無價的寶 聖誕樹下我鼓起勇氣 戒指還沒但真心誠意 妳笑著點頭說我願意 瞬間全世界都來恭喜
+[Bridge] 曾經失敗 曾經傷悲 每滴眼淚背後都很珍貴 Give, Believe, Love never dies 把善心傳出去 Let the world shine！ 珍惜所有 把握現在 One more year, one more try 帶著新希望 向未來飛翔
+[Final Chorus] Golden Memory Orb 金憶球 今天全都bur亮 溫暖到不想收
+Golden Memory Orb 心心相印 愛是最大禮物 let's given ,let's hug 互相說聲 Thank you, Yes I do~
+Golden Memory Orb 閃閃金光 Merry Christmas 明年也要 fly more high~ 願我們都有 金色記憶球
+[Outro] Oh~Golden Memory Orb 明年我們一起創造更多精彩~ Merry Christmas and Happy New Year~ One world, one love, one golden memorys
+留言（ 9 ） 最相關留言 所有留言
+留言（ 9 ）",2026-12-20,,AI 生成 Pop ・ 網路迷因電台 Internet meme radio,False,False,
+2026-12-22 17:09:35,realtime,ai_generated,,,50,WÏnter TEN 冬月初十,Borrowed crown,4,23,0,https://streetvoice.com/sunkiss011/songs/894144/,https://streetvoice.com/sunkiss011/,"https://akstatic.streetvoice.com/song_covers/su/nk/sunkiss011/CYHraK4FxCqE5Fpo3vwqrJ.jpg?x-oss-process=image/resize,m_fill,h_400,w_400,limit_0",images/894144.jpg,@sunkiss011,音樂人,,,,13,10,21,,,https://www.youtube.com/user/StreetVoiceTV,,,Electronic,Once upon a lie,https://streetvoice.com/sunkiss011/songs/album/97326662/,,,"Borrowed Crown Hush… 噓…… The queen knows. 女王早已知曉。 Velvet throne 絲絨王座 Silver lies 華美的謊言 Poison sleeps 毒液悄然沉睡 Behind her eyes 藏在她的眼眸深處 Borrowed crown 借來的王冠 Burn the thread 焚盡操縱的絲線 Let the prince 讓王子 Escape her web 逃離她編織的羅網 Secret doors 隱密的門扉 Silent knights 沉默的騎士 Broken spells 瓦解的咒語 Before daylight 趕在黎明之前 Checkmate… 將死…… Too late… 為時已晚…… Run… 逃吧…… Borrowed crown 借來的王冠 No more chains 再無枷鎖 Let her rule 就讓她繼續統治 What remains 那殘存的一切 No king. 不再為王。 No strings. 不再受人操縱。 
+Borrowed Crown
+Hush… 噓……
+The queen knows. 女王早已知曉。
+Velvet throne 絲絨王座
+Silver lies 華美的謊言
+Poison sleeps 毒液悄然沉睡
+Behind her eyes 藏在她的眼眸深處
+Borrowed crown 借來的王冠
+Burn the thread 焚盡操縱的絲線
+Let the prince 讓王子
+Escape her web 逃離她編織的羅網
+Secret doors 隱密的門扉
+Silent knights 沉默的騎士
+Broken spells 瓦解的咒語
+Before daylight 趕在黎明之前
+Checkmate… 將死……
+Too late… 為時已晚……
+Run… 逃吧……
+Borrowed crown 借來的王冠
+No more chains 再無枷鎖
+Let her rule 就讓她繼續統治
+What remains 那殘存的一切
+No king. 不再為王。
+No strings. 不再受人操縱。
+留言（ 0 ） 最相關留言 所有留言
+留言（ 0 ）",2026-12-18,,AI 生成 Electronic ・ Once upon a lie,False,False,
